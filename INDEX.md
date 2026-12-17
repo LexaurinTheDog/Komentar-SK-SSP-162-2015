@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 162/2015 Z. z., Správny súdny poriadok
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 162/2015 Z. z., Správny súdny poriadok
 - [01-prva-cast-prva-hlava-zakladne-ustanovenia.md](01-prva-cast-prva-hlava-zakladne-ustanovenia.md) — Prvá časť — Všeobecné ustanovenia, Prvá hlava — Základné ustanovenia (§ 1 – § 5)
 - [02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md](02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md) — Prvá časť — Všeobecné ustanovenia, Druhá hlava — Právomoc a príslušnosť správnych súdov (§ 6 – § 18)

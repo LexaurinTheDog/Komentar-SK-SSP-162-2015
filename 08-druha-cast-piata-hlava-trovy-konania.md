@@ -69,6 +69,11 @@ Odsek 2 dáva správnemu súdu právomoc priznané oslobodenie kedykoľvek poča
 > *a) existujú dôvody hodné osobitného zreteľa,*
 > *b) bolo rozhodnutie orgánu verejnej správy alebo opatrenie orgánu verejnej správy zrušené z dôvodu podľa § 206 ods. 5.*
 
+**Judikatúra (z miestnych zdrojov) — § 167**
+
+- <a name="jud-sk-130625"></a>*NS SR* [7Sžsk/9/2018](https://www.nsud.sk/data/att/421/523357.9f587a.pdf#page=9) — 2019-06-26, PDF, s. 9 · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-9-2018.md)
+  > „Na priznanie náhrady trov však nepostačuje podľa § 167 ods. 1 SSP úspech v konaní, ale zákon vyžaduje tiež účelnosť vynaložených trov.“
+
 **Výklad:**
 
 Kľúčové ustanovenie zakotvuje princíp zodpovednosti za výsledok (úspech vo veci) ako základné kritérium náhrady trov konania medzi žalobcom a žalovaným. Odsek 1 stanovuje pravidlo, že úspešnému žalobcovi patrí voči žalovanému právo na náhradu dôvodne vynaložených trov, a to v rozsahu zodpovedajúcom miere jeho úspechu – teda buď úplnú, alebo len čiastočnú náhradu, ak bol úspešný len sčasti.
