@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 162/2015 Z. z., Správny súdny poriadok
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Správny súdny poriadok (SSP)** — procesný kódex, podľa ktorého konajú a rozhodujú slovenské správne súdy (krajské správne súdy a Najvyšší správny súd Slovenskej republiky). SSP nadobudol účinnosť 1. júla 2016 a nahradil dovtedajšiu piatu časť Občianskeho súdneho poriadku (správne súdnictvo). Zákon má päť častí: **Všeobecné ustanovenia** (§ 1 – § 23 — právomoc, príslušnosť, organizácia súdov), **Konanie pred správnym súdom** (§ 25 – § 176 — všeobecné ustanovenia o konaní, priebeh, dokazovanie, rozhodnutia, trovy), **Osobitné ustanovenia o jednotlivých konaniach** (§ 177 – § 241a — správna žaloba všeobecná, vo veciach správneho trestania, sociálnych veciach, azylu a zaistenia), **Konania vo veciach verejnej správy** (§ 242 – § 437 — nečinnosť, iný zásah, volebné veci, územná samospráva, politické práva, kompetenčná žaloba a iné) a **Opravné prostriedky** (§ 438 – § 495 — kasačná sťažnosť, obnova konania).
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zákona stiahnutého zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **12. 6. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje **doslovné znenie každého ustanovenia** a **vecný výklad** — judikatúra, kazuistika a systematické zásady budú doplnené v samostatných nasledujúcich fázach, rovnako ako u sesterského komentára k Trestnému zákonu (300/2005).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zákona stiahnutého zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **12. 6. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje **doslovné znenie každého ustanovenia** a **vecný výklad**.
 
 ## Základné údaje o predpise
 
