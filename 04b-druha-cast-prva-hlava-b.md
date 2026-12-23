@@ -534,6 +534,11 @@ Ak dožiadaný súd nemôže úkon vykonať, môže dožiadanie postúpiť iném
 >
 > *(3) Dôvodom na vylúčenie sudcu správneho súdu nie sú okolnosti, ktoré spočívajú v procesnom postupe sudcu a v jeho rozhodovacej činnosti.*
 
+**Judikatúra (z miestnych zdrojov) — § 87**
+
+- <a name="jud-sk-126015"></a>*NS SR* [6Ndz/1/2020](https://www.nsud.sk/data/att/44a/512183.5edf23.pdf#page=2) — 2020-06-02, PDF, s. 2 · [karta rozhodnutia](judikatura/NS-SR-6Ndz-1-2020.md)
+  > „Účelom právnej úpravy ustanovenej v citovanej právnej norme § 87 SSP je prispieť k nestrannému prejednaniu veci, k nezaujatému prístupu súdu, k účastníkom alebo k ich zástupcom a tiež predísť možnosti neobjektívneho rozhodovania.“
+
 **Výklad:**
 
 Ustanovenie vymedzuje dôvody vylúčenia sudcu správneho súdu z prejednávania a rozhodovania veci, ktoré sú kľúčovou zárukou nestrannosti súdneho rozhodovania. Generálnym dôvodom je existencia odôvodnených pochybností o nezaujatosti sudcu vyplývajúca z jeho pomeru k veci, k účastníkom konania, ich zástupcom alebo k osobám zúčastneným na konaní; osobitným dôvodom je predchádzajúca účasť sudcu na veci ako zamestnanca orgánu verejnej správy, ktorého rozhodnutie je predmetom súdneho prieskumu.

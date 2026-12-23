@@ -58,6 +58,11 @@ Legitimácia prokurátora a zainteresovanej verejnosti podľa odsekov 2 a 3 pred
 >
 > *(7) Ak sa správny súd nestotožní s tvrdením opomenutého účastníka, vo veci ďalej koná.*
 
+**Judikatúra (z miestnych zdrojov) — § 179**
+
+- <a name="jud-sk-133755"></a>*NS SR* [7Sžsk/14/2017](https://www.nsud.sk/data/att/d5a/534558.21cc70.pdf#page=8) — 2018-11-27, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-14-2017.md)
+  > „V prvom rade kasačný súd konštatuje, že podaná žaloba nie je žalobou opomenutého účastníka podľa § 179 SSP, pretože jej základnou podmienkou je, že žalobca tvrdí, že mu rozhodnutie orgánu verejnej správy nebolo doručené vôbec.“
+
 **Výklad:**
 
 Ustanovenie rieši osobitnú procesnú situáciu osoby, s ktorou sa v administratívnom konaní malo konať ako s účastníkom, no orgán verejnej správy jej vydané rozhodnutie alebo opatrenie nedoručil. Podľa odseku 1 správny súd v prvom rade preveruje dve skutočnosti — dôvodnosť tvrdenia o opomenutí a to, či od vydania napadnutého aktu neuplynula objektívna trojročná lehota. Ak sú obe podmienky splnené, súd nerozhoduje vo veci samej, ale uznesením uloží orgánu verejnej správy povinnosť doručiť opomenutému účastníkovi už vydané rozhodnutie alebo opatrenie.
