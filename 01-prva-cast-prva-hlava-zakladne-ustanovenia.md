@@ -30,6 +30,15 @@ Ustanovenie vymedzuje dvojaký predmet úpravy: (a) organizačno-kompetenčnú s
 
 Odsek 1 stanovuje generálnu klauzulu súdnej ochrany v oblasti verejnej správy — správny súd chráni subjektívne práva aj právom chránené záujmy (širšia kategória než len formálne práva). Odsek 2 definuje štyri základné formy zásahu orgánu verejnej správy, proti ktorým možno žiadať ochranu: **rozhodnutie**, **opatrenie**, **nečinnosť** a **iný zásah** — tieto pojmy sú bližšie definované v nasledujúcom § 3 a každému z nich zodpovedá samostatný typ správnej žaloby v Tretej a Štvrtej časti zákona (všeobecná správna žaloba, žaloba proti nečinnosti, žaloba proti inému zásahu).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/140/2023](https://obcan.justice.sk/content/public/item/f8125165-f8b4-4d8b-96e9-5ca70bc18421) — 30. 7. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-140-2023.md)
+  > „Vychádzajúc z generálnej klauzuly, najvyšší správny súd ďalej konštatuje, že v zásade súdnemu prieskumu zákonnosti rozhodnutí verejnej správy podliehajú všetky rozhodnutia, a rovnako aj zo samotného znenia § 7 písm. e/ SSP vyplýva, že zo súdneho prieskumu sú vylúčené len také rozhodnutia, u ktorých je vylúčená akákoľvek možnosť zasiahnutia do subjektívnych práv účastníka konania.“
+  >
+  > „Z uvedenej právnej úpravy jednoznačne vyplýva, že účelom správneho súdneho poriadku zákonodarcom sledovaným je zabezpečiť ochranu subjektívnych práv a oprávnených záujmov fyzických a právnických osôb, do ktorých podľa tvrdenia žalobcu bolo zasiahnuté nezákonným rozhodnutím alebo opatrením orgánu verejnej správy.“
+- *NSS SR* [6Ssk/74/2023](https://obcan.justice.sk/content/public/item/6a2372c2-8a69-4780-a286-170c363cdc3e) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-74-2023.md)
+  > „Podľa najvyššieho správneho súdu tak z článku 12 ods. 1 základného nariadenia vyplýva subjektívne právo zamestnanca, aby podliehal právnym predpisom štátu, v ktorom zvyčajne vykonáva činnosť jeho zamestnávateľ (t. j. vysielajúceho štátu), ak sú splnené tam uvedené podmienky. Zároveň potom rovnaké subjektívne právo má aj zamestnávateľ tohto zamestnanca, a ochrany tohto subjektívneho práva sa môže domáhať aj správnou žalobou podľa § 2 ods. 2 a § 177 ods. 1 SSP.“
+
 ### § 3 — Vymedzenie pojmov
 
 > **§ 3**

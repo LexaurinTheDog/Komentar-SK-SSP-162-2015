@@ -20,6 +20,13 @@ O kasačnej sťažnosti rozhoduje Najvyšší správny súd Slovenskej republiky
 
 Legislatívna skratka „kasačný súd“ sa používa v celej hlave a odlišuje funkciu Najvyššieho správneho súdu v konaní o kasačnej sťažnosti od jeho iných právomocí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [14Skž/1/2024](https://obcan.justice.sk/content/public/item/ff371210-54a8-4814-b909-8c94b5b084b4) — 18. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-14Skž-1-2024.md)
+  > „Kasačnou sťažnosťou je teda možné napadnúť len rozhodnutie vydané správnym súdom (do 31.05.2023 krajské súdy, od 01.06.2023 správne súdy podľa § 10 SSP), nie však rozhodnutia samotného kasačného súdu - a contrario § 438 ods. 1 SSP“
+- *NSS SR* [6Svk/5/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 3. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-5-2023.md)
+  > „Kasačný súd je v kasačnom konaní viazaný nielen rozsahom a dôvodmi kasačnej sťažnosti, ale i predmetom napadnutého rozhodnutia, ktorým sa vymedzuje podstata a zameranie kasačného prieskumu (§ 438 ods. 1, § 454 SSP) s ohľadom na samotný účel opravného prostriedku.“
+
 ### § 439 — Prípustnosť kasačnej sťažnosti
 
 > **§ 439**
@@ -58,6 +65,15 @@ Tretiu skupinu tvorí vecné vylúčenie podľa odseku 4, ktoré sa týka rozhod
 
 Súhrnne teda prípustnosť kasačnej sťažnosti nezávisí len od formálnej existencie právoplatného rozhodnutia, ale aj od druhu rozhodnutia, dôvodov, o ktoré sa sťažnosť opiera, a od povahy veci, v ktorej bolo rozhodnutie vydané.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Spv/1/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Spv-1-2021.md)
+  > „Úprava prípustnosť kasačnej sťažnosti je v správnom súdnom poriadku koncipovaná ako všeobecné pravidlo (§ 439 ods. 1 SSP ) obmedzené negatívnou enumeráciou obsiahnutou v ust. § 439 ods.2 SSP .“
+  >
+  > „Podľa názoru kasačného súdu je uznesenie o nariadení znaleckého dokazovania a ustanovení znalca potrebné považovať za uznesenie, ktorým sa upravuje priebeh konania.“
+- *NSS SR* [1Sfk/28/2022](https://obcan.justice.sk/content/public/item/5acd07b9-a0e3-4dd0-aafa-da01f564276d) — 29. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-28-2022.md)
+  > „Podmienky prípustnosti kasačnej sťažnosti sú upravené v § 439 SSP; naopak v § 440 SSP sú upravené dôvody podania kasačnej sťažnosti. Nesprávne právne posúdenie veci a porušenie práva na spravodlivý proces zo strany krajského súdu nie sú podmienkami prípustnosti kasačnej sťažnosti podľa § 439 SSP, ale v zmysle § 440 SSP sú dôvodmi, ktorými možno odôvodniť kasačnú sťažnosť.“
+
 ### § 440 — Dôvody kasačnej sťažnosti
 
 > **Dôvody kasačnej sťažnosti**
@@ -85,6 +101,15 @@ Ustanovenie taxatívne vymedzuje desať dôvodov, o ktoré jedine možno kasačn
 Zaradenie dôvodu podľa písmena h) — odklon od ustálenej rozhodovacej praxe kasačného súdu — zdôrazňuje zjednocujúcu funkciu Najvyššieho správneho súdu; kasačná sťažnosť tu neslúži len na ochranu práv účastníka v konkrétnej veci, ale aj na zabezpečenie jednotnosti judikatúry.
 
 Odsek 2 stanovuje kvalifikované požiadavky na vymedzenie dôvodov podľa písmen g) až i): sťažovateľ musí konkrétne označiť, ktoré právne posúdenie veci považuje za nesprávne, a musí uviesť, v čom spočíva nesprávnosť. Zákon výslovne zakazuje nahradiť toto vymedzenie odkazom na skoršie podania sťažovateľa pred správnym súdom — sťažnostné dôvody musia byť formulované samostatne a konkrétne priamo v kasačnej sťažnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sak/4/2026](https://obcan.justice.sk/content/public/item/ed9925f3-a875-49e3-afac-54a3cfcf0fdf) — 30. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-4-2026.md)
+  > „Vzhľadom na značne simplexný spôsob vyjadrenia kasačného dôvodu podľa § 440 ods. 1 písm. h) SSP žalobcom najvyšší správny súd pre potreby posúdenia prejednávanej veci len stroho konštatuje (bez nutnosti dôslednejšieho rozvitia úvah vyššie), že vymedziť „podobnosť vecí“ bez aspoň bazálnej artikulácie skutkovej otázky (quaestio facti), ale najmä právnej otázky (quaestio iuris), ktoré otázky boli riešené jednak vo veci prejednávanej a jednak vo veci „referenčnej“ (judikovanej - predstavujúcej ustálenú rozhodovaciu prax) jednoducho nemožno. Inými slovami právne posúdenie veci musí byť špecifikované v oboch prípadoch dostatočne konkrétne na to, aby mohli byť tieto prípady porovnané. Za dostatočne konkrétny popis kolidujúcich právnych posúdení však nemožno považovať iba označenie, citáciu, prípadne poukázanie na okrajovo súvisiace rozhodnutia súdnych autorít.“
+- *NSS SR* [3Svk/49/2025](https://obcan.justice.sk/content/public/item/9bf5bf2b-212a-43bb-a7bc-f500ab2fd509) — 27. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-49-2025.md)
+  > „Kasačný súd uvádza, že pojem „právo na spravodlivý proces“ nahradil doterajší pojem „odňatie možnosti konať pred súdom“, nakoľko obsahové znaky pojmu „právo na spravodlivý proces“ vyplývajú z konštantnej judikatúry Európskeho súdu pre ľudské práva i Ústavného súdu Slovenskej republiky a v zmysle tohto pojmu musí konanie ako celok vykazovať znaky spravodlivosti.“
+  >
+  > „Nepreskúmateľnosť rozsudku je daná v prípade, ak chýbajú zásadné vysvetlenia dôvodov rozhodnutia súdu, pričom subjektívnu nespokojnosť sťažovateľa s obsahom odôvodnenia nemožno považovať za vyhovujúcu dôvodu kasačnej sťažnosti v zmysle § 440 ods. 1 písm. f) SSP.“
 
 ### § 441 — Zákaz uplatňovania nových skutočností
 
@@ -118,6 +143,17 @@ Osobitnú kategóriu tvorí tzv. opomenutý sťažovateľ podľa odseku 2 — os
 
 Odsek 3 rieši osobitnú situáciu možného stretu záujmov u územnej samosprávy (obec, mesto, mestská časť, samosprávny kraj) podľa ustanovení o osobitných konaniach (§ 319 ods. 2, § 343 ods. 2, § 354 ods. 2 a § 363 ods. 2). V takom prípade môže kasačnú sťažnosť za dotknutú samosprávu podať namiesto štatutárneho orgánu zastupiteľstvo, ktoré o tom rozhodne uznesením — ide o poistku proti situácii, keď by osoba oprávnená konať za samosprávu mala osobný záujem na výsledku konania odlišný od záujmu samosprávy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/34/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-34-2025.md)
+  > „Na základe tohto rozhodnutia správneho súdu sa vec vrátila do štádia správneho konania, povinnosťou žalovanej je vo veci znovu konať a rozhodnúť. Voči tomuto novému rozhodnutiu bude možné podať novú správnu žalobu. Z uvedeného vyplýva, že kasačný súd by svojím rozhodnutím nemohol rozhodnúť pre účastníka priaznivejšie, ako rozhodol správny súd“
+  >
+  > „V zmysle vyššie uvedeného, žalobca tak napadnutým rozhodnutím správneho súdu nemôže byť nijakým spôsobom poškodený na svojich právach, a preto nie je ani oprávnený podať proti takémuto rozhodnutiu správneho súdu kasačnú sťažnosť v zmysle § 442 ods. 1 SSP.“
+- *NSS SR* [4Svk/57/2025](https://obcan.justice.sk/content/public/item/9a218cc2-4a7d-423e-a7a0-d69111fa22b1) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-57-2025.md)
+  > „Z pohľadu kasačného súdu je podstatné, že tento orgán nepodal kasačnú sťažnosť opomenutého účastníka súdneho konania (§ 442 ods. 2 SSP), teda v kasačnej sťažnosti netvrdil, že s ním mal správny súd konať ako s účastníkom správneho súdneho konania a takto s ním nekonal.“
+  >
+  > „Vo veci sp. zn. 8Svk/16/2025 síce Úrad neprodukoval (na rozdiel od súdenej veci) žiadnu argumentačnú bázu, prečo sa považuje za orgán oprávnený podať kasačnú sťažnosť, toto však nemení nič na tom, že predmetnú otázku posudzuje kasačný súd automaticky a autonómne ako jednu z procesných podmienok konania (t. j. aj bez prípadnej súvisiacej argumentácie účastníka konania).“
+
 ### § 443 — Lehota na podanie kasačnej sťažnosti
 
 > **Lehota a miesto na podanie kasačnej sťažnosti**
@@ -145,6 +181,16 @@ Generálny prokurátor má vlastný osobitný režim počítania lehoty: jeden m
 Opomenutý sťažovateľ má subjektívnu lehotu jedného mesiaca odo dňa, keď sa o rozhodnutí dozvedel, ohraničenú objektívnou lehotou troch mesiacov od právoplatnosti rozhodnutia — táto kombinácia chráni jednak opomenutého účastníka, jednak právnu istotu ostatných účastníkov po uplynutí objektívnej lehoty.
 
 Odsek 5 vylučuje odpustenie zmeškania ktorejkoľvek z uvedených lehôt, čím zdôrazňuje ich prekluzívnu povahu — na rozdiel od niektorých procesných lehôt tu neexistuje možnosť navrátenia do predošlého stavu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/1/2025](https://obcan.justice.sk/content/public/item/bab3feec-47cf-40d5-9880-9dde64c7bbda) — 20. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-1-2025.md)
+  > „Správny súd v zmysle § 493e SSP (Konania začaté a neskončené do 30. júna 2023 sa dokončia podľa tohto zákona v znení účinnom do 30. júna 2023...) správne ustálil, že lehota na podanie kasačnej sťažnosti je v preskúmavanom prípade 30 dní, t. j. lehota podľa § 443 ods. 2 písm. a) SSP v znení účinnom do 30.06.2023, keďže ide o jeden z prípadov uvedených v § 145 ods. 2 SSP, a to konkrétne o písm. c) - správne trestanie.“
+  *Poznámka:* Rozhodnutie sa týka osobitnej 30-dňovej lehoty podľa § 443 ods. 2 písm. a) v znení účinnom do 30. 6. 2023 (veci podľa § 145 ods. 2); aktuálne znenie § 443 ods. 2 upravuje už len sedemdňovú lehotu vo veciach zaistenia.
+- *NSS SR* [8Svk/3/2023](https://obcan.justice.sk/content/public/item/7606972d-8971-49d5-919a-7b426022867e) — 27. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-3-2023.md)
+  > „Kasačný súd upozorňuje na to, že sťažovateľ sa sám tým, že nepodal kasačnú sťažnosť na správnom súde, ktorý tu napadnuté rozhodnutie vydal, a ani na Najvyššom správnom súde v zmysle § 444 ods. 1 a 2 SSP, vystavil riziku odmietnutia kasačnej sťažnosti ako oneskorene podanej.“
+  >
+  > „Sumarizujúc vyššie uvedené skutočnosti kasačný súd konštatuje, že zmeškanie lehoty na podanie kasačnej sťažnosti je neodstrániteľnou vadou konania, … pretože zmeškanie lehoty na podanie kasačnej sťažnosti nemožno v zmysle § 443 ods. 5 SSP odpustiť a o také odpustenie sťažovateľ ani nežiadal.“
 
 ### § 444 — Miesto podania kasačnej sťažnosti
 
@@ -179,6 +225,15 @@ Odsek 2 zmierňuje prípadné dôsledky nesprávneho podania sťažnosti priamo 
 Popri všeobecných náležitostiach podania podľa § 57 musí kasačná sťažnosť obsahovať kvalifikované náležitosti: presné označenie napadnutého rozhodnutia, údaj o dátume jeho doručenia (relevantný pre posúdenie včasnosti sťažnosti), sťažnostné body opisujúce rozhodujúce skutočnosti tak, aby bolo zrejmé, v akom rozsahu a z ktorých dôvodov podľa § 440 sa sťažnosť podáva, a napokon sťažnostný návrh, teda návrh výroku, akým má kasačný súd rozhodnúť.
 
 Sťažnostné body vymedzujú rozsah kasačného prieskumu — kasačný súd je nimi viazaný podľa § 453 ods. 2, s výnimkami tam uvedenými. Odsek 2 obmedzuje možnosť meniť sťažnostné body len na obdobie do uplynutia lehoty na podanie kasačnej sťažnosti; po jej uplynutí už sťažovateľ nemôže rozširovať ani meniť dôvody, na ktorých sťažnosť stavia, čo koresponduje aj s pravidlom § 453 ods. 2 o neprihliadaní na oneskorene uplatnené dôvody.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/11/2024](https://obcan.justice.sk/content/public/item/125df9d5-ee50-4a36-97da-74326bb6b4d8) — 30. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-11-2024.md)
+  > „Kasačný súd v tomto smere zdôrazňuje, že v súlade s koncentračnou zásadou uplynutím lehoty na podanie kasačnej sťažnosti zaniká možnosť meniť sťažnostné body a uvádzať dôvody sťažnosti (§ 445 ods. 2, § 453 ods. 2 druhá veta SSP).“
+  >
+  > „Vzhľadom na uvedené skutočnosti je zrejmé, že kasačná sťažnosť má vadu, spočívajúcu v absencii jej obligatórnych zákonných náležitostí podľa § 445 ods. 1 SSP, a uvedený nedostatok predstavuje prekážku brániacu vecnému preskúmaniu napadnutého rozsudku správneho súdu v konaní o kasačnej sťažnosti“
+- *NSS SR* [4Svk/17/2024](https://obcan.justice.sk/content/public/item/c201d622-c3da-4b6e-b740-030b2b98db2a) — 11. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-17-2024.md)
+  > „Z citovanej právnej úpravy vyplýva, že správny súd sťažovateľku nevyzýva na doplnenie kasačnej sťažnosti, ak neobsahuje náležitosti podľa § 445 SSP, vyzýva len na odstránenie vád podľa § 449 SSP, ak sťažovateľka nebola riadne o povinnosti povinného zastúpenia advokátom a spísania kasačnej sťažnosti advokátom poučená, ak je právne zastúpenie v kasačnom konaní obligatórne.“
 
 ### § 446 — Odkladný účinok kasačnej sťažnosti zo zákona
 
@@ -307,6 +362,18 @@ Ustanovenie zakotvuje subsidiárnu použiteľnosť všeobecných ustanovení dru
 
 Odsek 2 výslovne vylučuje použitie ustanovení o zmene žaloby, keďže v kasačnom konaní sa nejedná o žalobu, ale o kasačnú sťažnosť s vlastným osobitným režimom zmeny sťažnostných bodov podľa § 445 ods. 2. Rovnako sa vylučuje použitie ustanovení o späťvzatí žaloby — späťvzatie kasačnej sťažnosti má vlastný právny následok upravený v § 460 (zastavenie konania).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/4/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-4-2024.md)
+  > „Zákonodarca v § 452 ods. 1 SSP zakotvil primeranú aplikáciu ustanovení o konaní pred krajským súdom na kasačné konanie s tým, že primeraná aplikácia týchto ustanovení sa nepoužije, ak zákon pri kasačnom konaní stanovuje špeciálnu úpravu.“
+  >
+  > „Ich primerané použitie v kasačnom konaní je preto ustanovením § 452 ods. 1 SSP priamo vylúčené.“
+  *Poznámka:* Ide o ustanovenia štvrtej časti SSP o konaní o súlade všeobecne záväzného nariadenia (§ 357 až 367).
+- *NSS SR* [5Sfk/7/2025](https://obcan.justice.sk/content/public/item/0d64b231-98ba-4b72-82fd-142dc23267e3) — 11. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sfk-7-2025.md)
+  > „Procesná subjektivita žalobcu v správnom súdnom konaní predstavuje jednu z najzásadnejších procesných podmienok na strane účastníka konania, ktorá je odvodená od existencie právnej spôsobilosti žalobcu. Procesnou subjektivitou disponuje len taká právnická osoba v procesnom postavení žalobcu, ktorá má spôsobilosť byť nositeľom práv a povinností (§ 452 ods. 1 SSP v spojení s § 35 SSP).“
+  >
+  > „Právnym následkom výmazu žalobcu z Obchodného registra bez právneho nástupcu je strata jeho právnej subjektivity, a tým aj strata na ňu nadväzujúcej procesnej subjektivity v správnom súdnom konaní, ktorá predstavuje neodstrániteľný nedostatok procesných podmienok konania.“
+
 ### § 453 — Viazanosť rozsahom a dôvodmi kasačnej sťažnosti
 
 > **Viazanosť rozsahom a dôvodmi kasačnej sťažnosti**
@@ -326,6 +393,15 @@ Ustanovenie vymedzuje dispozičné a viazané prvky kasačného prieskumu. Kasa�
 Rovnako je kasačný súd viazaný sťažnostnými bodmi, teda dôvodmi vymedzenými v sťažnosti podľa § 445 ods. 1 písm. c); táto väzba sa neuplatní, ak napadnuté rozhodnutie bolo vydané v konaní, kde správny súd sám nebol viazaný žalobnými bodmi (typicky pri prieskume s prvkami preskúmania z úradnej moci). Na dôvody uplatnené oneskorene, teda po uplynutí lehoty na podanie kasačnej sťažnosti, kasačný súd neprihliada — čo koreluje s obmedzením zmeny sťažnostných bodov podľa § 445 ods. 2.
 
 Naproti tomu sťažnostným návrhom, teda navrhovaným výrokom rozhodnutia, kasačný súd viazaný nie je — môže rozhodnúť odlišne od toho, čo sťažovateľ formálne navrhoval, pokiaľ sa pohybuje v rámci prípustného rozsahu a sťažnostných bodov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/45/2025](https://obcan.justice.sk/content/public/item/2904da75-d7b0-47b7-8b94-4c2117279be5) — 15. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-45-2025.md)
+  > „Kasačný súd zdôrazňuje, že je viazaný kvantitatívnou stránkou kasačnej sťažnosti a preskúmava rozhodnutie správneho súdu len v rozsahu, v ktorom bol jeho výrok napadnutý. Rozsah kasačnej sťažnosti má podstatný vplyv na preskúmavaciu činnosť kasačného súdu, nakoľko kasačný súd je v zmysle § 453 ods. 1 a 2 SSP viazaný rozsahom kasačnej sťažnosti ako aj sťažnostnými bodmi, okrem prípadov vymedzených zákonom (ktoré v tomto prípade nenastali). Kasačný súd teda nemá oprávnenie za sťažovateľa dôvody nezákonnosti napadnutého uznesenia vyhľadávať a ani dopĺňať dôvody jeho kasačnej sťažnosti.“
+- *NSS SR* [2Asan/6/2019](https://obcan.justice.sk/content/public/item/60a60e1b-c5ba-4c10-b98c-8135f1a23ada) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Asan-6-2019.md)
+  > „V zmysle citovaného ustanovenia teda kasačný súd nie je viazaný vo veciach správneho trestania sťažnostnými bodmi.“
+  >
+  > „Z uvedeného teda vyplýva povinnosť kasačného súdu s odkazom na § 195 písm. d), § 453 ods. 2 SSP zohľadniť aj v kasačnom konaní legislatívnu zmenu, ktorú v danej veci predstavuje zmena zákona č. 98/2004 Z.z. účinná od 1.1.2018 (zákon č. 268/2017 Z.z.). Hoci sa takýto výklad môže javiť ako rozporný s § 454 SSP, v zmysle ktorého je pre kasačný súd rozhodujúci stav v čase právoplatnosti rozhodnutia krajského súdu, jeho potreba vyplýva z ústavne konformného výkladu § 195 písm. d), § 453 ods. 2 SSP v nadväznosti na zásadu použitia neskoršej priaznivejšej právnej úpravy majúcu ústavný i medzinárodný základ (čl. 152 ods. 4 Ústavy Slovenskej republiky).“
 
 ### § 454 — Rozhodujúci skutkový a právny stav
 
@@ -348,6 +424,13 @@ Ustanovenie zakotvuje zásadu, podľa ktorej kasačný súd posudzuje zákonnos�
 **Výklad:**
 
 Pravidlom je, že kasačný súd rozhoduje o kasačnej sťažnosti bez nariadenia pojednávania, čo zodpovedá povahe kasačného konania ako prieskumu zákonnosti postupu a rozhodnutia správneho súdu, nie novému prejednaniu veci. Kasačný súd má však diskrečnú právomoc nariadiť pojednávanie, ak to uzná za potrebné, napríklad pri zložitejších alebo skutkovo spornejších otázkach prípustnosti alebo dôvodnosti sťažnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/10/2021](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-10-2021.md)
+  > „Je teda na úvahe kasačného súdu, či v konkrétnej veci nariadi pojednávanie. Na rozdiel od konania pred správnym súdom v kasačných veciach neplatí všeobecné procesné pravidlo, že súd má povinnosť nariadiť pojednávanie v prípade, ak o to požiada aspoň jeden z účastníkov konania [§ 107 ods. 1 písm. a) SSP]. Ustanovenie § 455 SSP je potrebné vykladať tak, že vo vzťahu k § 107 ods. 1 SSP predstavuje špeciálnu právnu úpravu.“
+- *NSS SR* [8Shk/1/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Shk-1-2023.md)
+  > „Naviac kasačný súd rovnako neeviduje, že by konania týkajúce sa ochrany hospodárskej súťaže svojou povahou vyvolávali zvýšený záujem verejnosti o účasť na súdnom pojednávaní nad rámec účastníkov súdneho konania. Preto ani nie je možné očakávať prípadné výchovné pôsobenie súdneho pojednávania smerom k širšej odbornej alebo laickej verejnosti, čo je tiež účelom nariadenia pojednávania v konkrétnej veci, keď samotní účastníci konania sú s podrobnosťami konkrétnej veci riadne oboznámení.“
 
 ### § 456 — Prerušenie konania pre konzultáciu s ESĽP
 
@@ -450,6 +533,18 @@ Odseky 2 a 3 upravujú osobitné, tzv. reformačné právomoci kasačného súdu
 
 Tieto reformačné právomoci umožňujú kasačnému súdu v presne vymedzených situáciách vec priamo doriešiť bez opakovaného prieskumu na správnom súde, čím prispievajú k hospodárnosti a rýchlosti konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/53/2022](https://obcan.justice.sk/content/public/item/221a5567-0008-4fe7-a04c-c4a2b2bfcd59) — 30. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-53-2022.md)
+  > „Formálno-právne by sa mohlo javiť, že jediným výrokom, ktorým by mal kasačný súd rozhodnúť, by bolo zrušenie rozhodnutia správneho súdu a vrátenie mu veci na ďalšie konanie podľa § 462 ods. 1 SSP. Možnosť zmeny rozhodnutia správneho súdu, je totiž v § 462 ods. 2 a 3 SSP formulovaná len vo vzťahu k predmetu prieskumu, ktorým je rozhodnutie alebo opatrenie orgánu verejnej správy.“
+  >
+  > „Kasačný súd sa však domnieva, že formulácia možnosti zmeny rozhodnutia správneho súdu len pri preskúmavaní zákonnosti rozhodnutia alebo opatrenia orgánu verejnej správy bola terminologickou nepresnosťou zákonodarcu.“
+  >
+  > „Na základe vyššie uvedeného preto kasačný súd, aj s odkazom na absenciu viazanosti sťažnostným návrhom podľa § 453 ods. 3 SSP, rozhodol podľa § 462 ods. 2 SSP per analogiam tak, že napadnuté rozhodnutie správneho súdu zmenil tak, že vyslovil nesúlad VZN č. 112 s príslušnými zákonnými ustanoveniami uvedenými vo výroku rozhodnutia.“
+  *Poznámka:* Ide o konanie o súlade všeobecne záväzného nariadenia so zákonom (§ 357 a nasl.), v ktorom kasačný súd použil § 462 ods. 2 per analogiam.
+- *NSS SR* [1Sžfk/36/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-36-2021.md)
+  > „Napriek opodstatnenosti uplatnených procesných dôvodov kasačnej sťažnosti sa kasačnému súdu z hľadiska efektívnosti a hospodárnosti konania a v záujme zachovania práv sťažovateľa na účinnú súdnu ochranu nejaví ako účelné, aby bol postupom podľa § 462 ods. 1 SSP rozsudok krajského súdu zrušený a vec mu bola vrátená na odstránenie nedostatkov odôvodnenia rozsudku.“
+
 ### § 463 — Písomné vyhotovenie rozhodnutia
 
 > **§ 463**
@@ -473,6 +568,11 @@ Ustanovenie odkazuje na primerané použitie všeobecných ustanovení o obsahov
 Ustanovenie zavádza procesné zjednodušenie odôvodňovania rozhodnutí v obdobných, opakujúcich sa veciach, čo má odbremeniť kasačný súd pri masovo sa opakujúcej agende. Podľa odseku 1 môže kasačný súd v odôvodnení poukázať na skoršie obdobné rozhodnutie, pričom prevzatú časť odôvodnenia v rozhodnutí uvedie — teda nejde o paušálny odkaz bez obsahu, ale o citáciu relevantnej časti.
 
 Odsek 2 ide ešte ďalej pre prípad, keď ide o vec toho istého sťažovateľa, ktorá už bola predmetom konania pred kasačným súdom aspoň päťkrát na základe jeho skorších kasačných sťažností — v takom prípade môže kasačný súd odkázať len na svoje skoršie rozhodnutia, a ak sa s ich odôvodnením v celom rozsahu stotožňuje, nemusí uvádzať žiadne ďalšie dôvody. Ide o reakciu na opakované podávanie obdobných sťažností tým istým subjektom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sfk/41/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-41-2024.md)
+  > „S ohľadom na vyššie uvedené, napriek odlišnostiam v dodávanom tovare a v identite deklarovaného dodávateľa, kasačný súd konštatuje, že po právnej stránke je táto vec vo svojej podstate obdobná, ako boli veci sťažovateľky a žalovaného, o ktorých kasačný súd už rozhodol“
 
 ### § 465 — Odlišné stanovisko sudcu
 
@@ -540,6 +640,13 @@ Základným pravidlom je primerané použitie všeobecných ustanovení o trová
 
 Ak kasačný súd sám zmení rozhodnutie správneho súdu (reformačným rozhodnutím podľa § 462 ods. 2 alebo 3), rozhodne aj o trovách vzniknutých tak v konaní pred správnym súdom, ako aj v kasačnom konaní (odsek 2) — logicky, keďže sám nahrádza rozhodnutie vo veci. Ak naproti tomu kasačný súd zruší rozhodnutie správneho súdu a vec mu vráti na ďalšie konanie, o trovách samotného kasačného konania rozhodne až správny súd v rámci ďalšieho konania (odsek 3). Napokon, ak kasačný súd konanie zastaví, sťažnosť odmietne alebo vec postúpi príslušnému orgánu, rozhodne aj o trovách konania, ktoré predchádzalo (prípadnému) zrušeniu rozhodnutia správneho súdu (odsek 4).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/182/2022](https://obcan.justice.sk/content/public/item/83f1a3b8-31dc-40fa-9f2f-69c8a1515c46) — 29. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-182-2022.md)
+  > „kasačný súd uvádza, že nárok na náhradu trov konania tvorí jeden celok a jeho súčasťou sú trovy na všetkých stupňoch súdneho prieskumu. Nerozhoduje sa separátne o náhrade trov konania pred správnym súdom a separátne o náhrade trov konania (konaní) pred kasačným súdom. O náhrade trov konania rozhodne ten súd, ktorý vydáva konečné rozhodnutie.“
+  >
+  > „Pokiaľ kasačný súd zrušuje napadnuté rozhodnutie, sám nerozhoduje o trovách kasačného konania, ale v zmysle § 467 ods. 3 SSP o nároku na náhradu trov celého konania, vrátane kasačného konania, rozhoduje správny súd v konečnom rozhodnutí. Tento súd rozhoduje o náhrade všetkých trov konania v zmysle zásad stanovených pre rozhodovanie o trovách konania pred správnym súdom (§ 167 a nasl. SSP). Kritérium konečného úspechu v súdnom konaní teda determinuje rozhodovanie o náhrade všetkých trov konania, vrátane trov predchádzajúceho kasačného konania bez ohľadu na to, kto bol v tomto kasačnom konaní úspešný.“
+
 ### § 468 — Doručenie rozhodnutia po vrátení veci
 
 > **Ďalší priebeh konania**
@@ -561,6 +668,17 @@ Po vrátení veci na ďalšie konanie zabezpečuje doručenie rozhodnutia o kasa
 **Výklad:**
 
 Ustanovenie zakotvuje záväznosť právneho názoru kasačného súdu pre ďalšie konanie po zrušení napadnutého rozhodnutia a vrátení veci — viazaný je nielen správny súd, ale prípadne aj orgán verejnej správy, ak sa konanie po vrátení má odohrávať (aj) na jeho úrovni. Táto zásada zaisťuje efektivitu kasačného prieskumu — bez nej by mohlo dochádzať k opakovanému rozhodovaniu v rozpore s už vysloveným právnym názorom najvyššej inštancie a k nekonečnému kolobehu vecí medzi súdmi a orgánmi verejnej správy. Súvisiace pravidlo obsahuje aj § 440 ods. 1 písm. i), ktorý zaraďuje nerešpektovanie záväzného právneho názoru medzi samostatné dôvody kasačnej sťažnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/55/2020](https://obcan.justice.sk/content/public/item/41eea3b0-4b57-4dfa-9b8f-a9f1481eb95c) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-55-2020.md)
+  > „V tomto porovnaní je kasačná záväznosť prísnejšia a odklon súdu nižšej inštancie od kasačne záväzného názoru súdu vyššej inštancie je v zásade neprípustný. Z titulu hierarchického usporiadania súdnej sústavy si inštančne nižšie postavený súd totiž nemôže sám vybrať, či bude právny názor vyššieho súdu na prejednávanú vec nasledovať, je ho povinný rešpektovať a aplikovať“
+  >
+  > „Aj kasačná záväznosť rozhodnutí súdu vyššej inštancie má svoje výnimky, ktoré je potrebné vykladať primerane reštriktívne a z dôvodu závažnosti princípu kasačnej záväznosti je ich potrebné podrobne odôvodniť. Povolený odklon od kasačne záväzného zrušujúceho rozhodnutia zakladajú spravidla situácie, keď zmeny v skutkovom či právnom stave veci (nové okolnosti neexistujúce v čase rozhodovania súdu vyššej inštancie) odlišujú vec od predchádzajúceho rozhodnutia kasačného súdu, a teda umožňujú rozumne usudzovať, že názor kasačného súdu na prerokúvanú vec by už mohol byť po zohľadnení týchto zmien iný.“
+- *NSS SR* [5Svk/32/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-32-2022.md)
+  > „Obrátiac sa k práve rozhodovanej veci, Najvyšší správny súd konštatuje, že krajský súd v napadnutom rozsudku celkom otvorene nerešpektoval kasačne záväzný právny názor kasačného súdu, a to bez toho, aby prípadne identifikoval mimoriadne okolnosti, ktoré by ho k tomu výnimočne oprávňovali.“
+  >
+  > „Väčšina senátu, ktorý vydal napadnutý rozsudok, ako dôvod prípustnosti nerešpektovania § 469 SSP uvádzala existenciu rozpornej judikatúry na úrovni Najvyššieho súdu, čo však práve neaktivuje, v zmysle vyššie prezentovaných úvah, výnimku z § 469 SSP.“
 
 ### § 470 — Ochrana práv tretích osôb
 

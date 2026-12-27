@@ -94,6 +94,15 @@ Ustanovenie upravuje zrkadlový prípad k § 167 – nárok žalovaného na náh
 
 Druhá veta zavádza ešte prísnejšie obmedzenie špecificky pre orgány štátnej správy – týmto možno priznať náhradu trov právneho zastúpenia len výnimočne. Dôvodom je predpoklad, že orgány štátnej správy disponujú vlastným odborným aparátom a nie je dôvod, aby si bežne najímali externé právne zastúpenie na účet protistrany, resp. aby sa štátna náhrada trov za právne zastupovanie stala pravidlom voči občanom v sporoch so štátnou správou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/29/2023](https://obcan.justice.sk/content/public/item/a064da9e-10c2-41a0-899a-cb1bc85ac710) — 30. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-29-2023.md)
+  > „Zároveň druhá veta § 168 SSP ešte viac „okliešťuje“ možnosť priznania náhrady trov konania žalovanému, za predpokladu, že má žalovaný postavenie orgánu štátnej správy; v takom prípade možno však náhradu trov právneho zastúpenia priznať len výnimočne. … V tomto smere je kľúčovým pojmom podľa vety prvej § 168 SSP pojem „ak to možno spravodlivo požadovať“. Čo sa pod týmto pojmom presne myslí, zákonodarca už ďalej bližšie a celkom z pochopiteľných dôvodov odzrkadľujúc variabilitu do úvahy prichádzajúcich možných procesných situácii nešpecifikuje. Z toho je ďalej zrejmé, že pokiaľ správny súd pristúpi k priznaniu náhrady trov konania žalovanému podľa tohto ustanovenia, je súčasne jeho úlohou a povinnosťou riadne odôvodniť, aké konkrétne skutočnosti v tej - ktorej konkrétnej veci vyvstali až do takej miery, že naplnili obsahovú stránku takto procesným právnym predpisom nastavenej podmienky.“
+- *NSS SR* [6Svk/31/2022](https://obcan.justice.sk/content/public/item/a74a9ea1-56c8-4f3c-a9a9-2f1f84bbf79c) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-31-2022.md)
+  > „Zdôvodnenie len zrejmou bezúspešnosťou žaloby v takomto prípade neobstojí.“
+  >
+  > „Úlohou správneho súdu v ďalšom konaní bude na účely rozhodovania o trovách konania dôsledne sa vysporiadať so zákonnou podmienkou „ak to možno spravodlivo požadovať“ uvedenou v ustanovení § 168 SSP, ktorá je imanentnou súčasťou priznania náhrady trov konania žalovanému. Správny súd bude zohľadňovať jednak okolnosti prípadu vrátane jeho zložitosti, resp. náročnosti, a žalobcove pomery najmä sociálne a majetkové.“
+
 ### § 169 — Náhrada trov ďalšieho účastníka, osoby zúčastnenej na konaní a zainteresovanej verejnosti
 
 > **§ 169**
@@ -193,6 +202,15 @@ Ustanovenie upravuje dvojfázový procesný postup rozhodovania o trovách konan
 V druhej fáze (odsek 2) sa až po právoplatnosti meritórneho rozhodnutia rozhoduje o výške náhrady trov konania, a to samostatným uznesením, ktoré – čo je pozoruhodné – vydáva súdny úradník, nie sudca. Ide teda o oddelenie rozhodnutia o základe nároku (vec sudcu, súčasť meritórneho rozhodnutia) od rozhodnutia o výške náhrady (procesne jednoduchšia agenda zverená súdnemu úradníkovi).
 
 Odsek 3 stanovuje minimálnu lehotu na zaplatenie náhrady trov konania – najmenej 15 dní odo dňa právoplatnosti uznesenia o výške náhrady podľa odseku 2. Ide o ochranu povinnej strany pred príliš krátkou lehotou na plnenie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/22/2024](https://obcan.justice.sk/content/public/item/10c52dda-dc3b-4d71-90e0-faa20bf5020b) — 21. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-22-2024.md)
+  > „Kasačný súd primárne konštatuje, že otázka hodnotenia účelnosti trov konania je otázkou, ktorá nepatrí do predmetu tohto kasačného konania.“
+  >
+  > „Proti takémuto uzneseniu správneho súdu vydanému súdnym úradníkom je v zmysle § 152 ods. 1 SSP prípustná sťažnosť, o ktorej rozhodne správny súd.“
+  >
+  > „Táto námietka by mala relevanciu len vo vzťahu k výške priznaných trov konania, o ktorej rozhoduje súdny úradník samostatným uznesením vydaným podľa § 175 ods. 2 SSP.“
 
 ### § 176 — Prijímateľ náhrady trov pri zastúpení advokátom
 

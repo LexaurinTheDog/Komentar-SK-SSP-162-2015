@@ -303,6 +303,13 @@ Odsek 5 rieši procesnú nadväznosť v prípade, že súd sám v konaní vykon�
 
 Odsek 6 zakotvuje záväznosť právneho názoru vysloveného v zrušujúcom rozsudku pre orgán verejnej správy v ďalšom konaní — ide o kľúčový mechanizmus zabezpečujúci účinnosť súdneho prieskumu, keďže bez záväznosti právneho názoru by mohlo dochádzať k opakovanému vydávaniu rozhodnutí zaťažených tou istou vadou. Pre prípad, že orgán verejnej správy túto väzbu poruší a súd z rovnakých dôvodov opätovne zruší jeho rozhodnutie alebo opatrenie, zákon vybavuje súd sankčnou právomocou uložiť pokutu aj bez návrhu — obdobne ako pri nesplnení povinnosti doručenia opomenutému účastníkovi podľa § 179 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sfk/40/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-40-2025.md)
+  > „Kasačný súd už vo svojej rozhodovacej činnosti uviedol, že vady rozhodnutia (aj odôvodnenia a procesného postupu) správnych orgánov, majúce dopad na zákonnosť rozhodnutí, sú dôvodom na ich zrušenie a nie je prípustné, aby boli odstraňované až v priebehu správneho súdneho konania“
+  >
+  > „O to viac platí uvedený záver pre kasačné konanie.“
+
 ### § 192 — Peňažná moderácia
 
 > **§ 192**

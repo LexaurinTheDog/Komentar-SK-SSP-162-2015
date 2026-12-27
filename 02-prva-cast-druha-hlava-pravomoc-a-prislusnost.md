@@ -42,6 +42,13 @@ Odsek 1 je pozitívnym vymedzením právomoci správnych súdov a nadväzuje na 
 
 Odsek 2 dopĺňa generálnu klauzulu taxatívnym výpočtom typov konaní, v ktorých správne súdy rozhodujú. Písmená a) až f) zodpovedajú štyrom základným kategóriám zo znenia odseku 1 (všeobecná správna žaloba, žaloba vo veciach správneho trestania a v sociálnych veciach ako osobitné podtypy správnej žaloby, žaloba proti nečinnosti, žaloba proti inému zásahu). Písmená g) až l) predstavujú samostatné kategórie konaní, ktoré nevyplývajú priamo z prieskumu individuálneho správneho aktu, ale sú zákonom zverené správnemu súdnictvu z iných dôvodov — voľby, územná samospráva, politické práva, reprezentatívnosť kolektívnej zmluvy vyššieho stupňa, kompetenčné žaloby a zvyšková kategória „návrhov v iných veciach". Tento výpočet je rámcový — konkrétnu procesnú úpravu jednotlivých typov konaní obsahuje Tretia a Štvrtá časť zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/3/2026](https://obcan.justice.sk/content/public/item/9225e22b-c112-408c-8128-05e2fd24e39a) — 25. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-3-2026.md)
+  > „Procesné podmienky treba vždy skúmať podľa typu konania (§ 6 ods. 2 písm. a/ až k/ SSP), v ktorom sa žalobca domáha súdnej ochrany. Pred ich skúmaním musí správny súd preto najskôr zo žaloby ustáliť tento typ konania (druh žaloby). Označenie typu konania (druhu žaloby) je vždy aj zákonnou náležitosťou žaloby, ktorú musí účastník uviesť, a správny súd následne preskúma, či možno žalobe priradiť navrhovaný režim súdnej ochrany.“
+- *NSS SR* [4Svk/30/2023](https://obcan.justice.sk/content/public/item/25b8c021-131a-4106-ad1c-336f7f215437) — 29. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-30-2023.md)
+  > „Z konceptu Správneho súdneho poriadku je zrejmé, že rozlišuje tri „základné“ typy správnych žalôb, ktorými sú správna žaloba proti rozhodnutiu / opatreniu orgánu verejnej správy (§ 6 ods. 2 písm. a/ - d/ SSP; § 177 a nasl. SSP), žaloba proti nečinnosti orgánu verejnej správy (§ 6 ods. 2 písm. e/ SSP v spojení s § 242 a nasl. SSP) a žaloba proti inému zásahu orgánu verejnej správy (§ 6 ods. 2 písm. f/ SSP v spojení s § 252 a nasl. SSP). Najvyšší správny súd len pre úplnosť dodáva, že popri týchto troch „základných“ typoch správnych žalôb existujú aj ďalšie žalobné typy, avšak vymedzenie „základných“ žalobných typov zodpovedá najčastejším spôsobom, ktorými orgány verejnej správy zasahujú do práv, právom chránených záujmov a povinností fyzických a právnických osôb na úseku verejnej správy.“
+
 ### § 7 — Vylúčenie z právomoci správneho súdu
 
 > **§ 7**
@@ -133,6 +140,11 @@ Základným pravidlom vecnej príslušnosti je, že prvostupňové správne súd
 Ustanovenie taxatívne vymenúva veci, v ktorých najvyšší správny súd nevystupuje ako opravná (kasačná) inštancia voči rozhodnutiam krajských správnych súdov, ale rozhoduje **priamo v prvom stupni**. Spoločným menovateľom písmen a) až g) je mimoriadna verejnoprávna (najmä ústavnoprávna a politická) citlivosť veci — dohľad nad rozhodnutiami výboru Národnej rady vo veciach Národného bezpečnostného úradu, registrácia kandidátnych listín do celoštátnych volieb a kandidatúry na prezidenta, registrácia a rozpustenie politických strán, ústavnosť a zákonnosť komunálnych a regionálnych volieb, ako aj kompetenčné žaloby nadväzujúce na § 8. Tieto veci si vyžadujú jednotné a rýchle rozhodnutie na najvyššej úrovni súdnej sústavy bez opravného prostriedku, čo zodpovedá ich významu pre riadne fungovanie ústavných orgánov a volebného procesu. Písmeno h) napokon potvrdzuje základnú funkciu najvyššieho správneho súdu ako kasačnej inštancie — rozhoduje o kasačných sťažnostiach proti rozhodnutiam krajských správnych súdov.
 
 Poznámka k číslovaniu: zdrojový text tejto hlavy neobsahuje § 12 ani § 14 — číslovanie pokračuje z § 11 priamo na § 13 (a z § 13 na § 15); komentár rešpektuje túto medzeru bez ďalšej špekulácie o jej dôvode.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [13SžNSS/3/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-13SžNSS-3-2022.md)
+  > „S odkazom na znenie § 493f ods. 3 SSP Najvyšší správny súd Slovenskej republiky dospel k záveru, že vo veci rozhodovania o podanej žalobe na obnovu konania nie je daná jeho vecná príslušnosť, pretože rozhodnutie o žalobe na ochranu pred nezákonným zásahom orgánu verejnej správy (uznesenie sp. zn. 9Sžz/3/2013 z 29.01.2014) nezodpovedá žiadnej z vecí upravených v § 11 písm. a) až g) Správneho súdneho poriadku a súčasne vecne a miestne príslušným na rozhodnutie je v zmysle § 493f ods. 2 SSP Správny súd v Bratislave, keďže v jeho obvode má sídlo žalovaný.“
 
 ### § 13 — Miestna príslušnosť
 
