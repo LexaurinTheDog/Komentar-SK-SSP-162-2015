@@ -48,6 +48,11 @@ Odsek 2 rieši špecifickú situáciu procesnej ochrany žalobcu, ktorý sa spo�
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/3/2026](https://obcan.justice.sk/content/public/item/9225e22b-c112-408c-8128-05e2fd24e39a) — 25. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-3-2026.md)
+  > „Odmietnutie druhej správnej žaloby správnym súdom pre litispendenciu je potrebné považovať za nezákonné a predčasné, a tým spôsobilé vo svojich dôsledkoch zmariť prístup žalobcu k súdu, keďže i prvá správna žaloba môže byť neskôr odmietnutá, a to ako podaná bez povinného právneho zastúpenia v zmysle § 49 ods. 1 alebo § 50 SSP. Otázka existencie povinného zastúpenia a následne i totožnosti žalobcu v zmysle § 98 ods. 1 písm. b) SSP konštituuje v konaní o druhej správnej žalobe predbežnú otázku, pre ktorú je z dôvodu právnej istoty vhodné konanie o druhej správnej žalobe prerušiť až do jej vyriešenia v konaní o prvej správnej žalobe.“
+
 ### § 99 — Zastavenie konania
 
 > **§ 99**
@@ -73,6 +78,15 @@ Písmená c) a d) riešia procesný osud žaloby v prípade, že napadnuté rozh
 Písmeno e) sankcionuje dlhodobú procesnú nečinnosť žalobcu po prerušení konania z dôvodu, že súd vyzval žalobcu na predloženie dokladov alebo dôkazov (§ 100 ods. 2 písm. c)) – ak zostane nečinný dlhšie ako šesť mesiacov, súd konanie zastaví. Písmeno f) postihuje nevyčerpanie procesných postupov predpísaných pre jednotlivé typy konania pred podaním žaloby (napríklad nevyčerpanie opravných prostriedkov, kde to zákon vyžaduje ako podmienku prístupu na súd). Písmeno g) je všeobecným dôvodom zastavenia pre odpadnutie dôvodu na pokračovanie v konaní, ktorý nie je pokrytý špecifickými dôvodmi c) a d). Písmeno h) je odkazovacím ustanovením na ďalšie dôvody zastavenia upravené v tomto zákone alebo v osobitných predpisoch.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/23/2024](https://obcan.justice.sk/content/public/item/7f103b19-3c1b-4ebf-bd8d-de7077541cfe) — 18. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-23-2024.md)
+  > „Ustanovenie § 99 písm. g) SSP predstavuje osobitný dôvod zastavenia správneho súdneho konania bez meritórneho posúdenia správnej žaloby, ktorý je podmienený odpadnutím dôvodu na pokračovanie v konaní. Pôjde o situácie, najmä o prípady faktického zániku účinkov či už žalobou napadnutého správneho rozhodnutia alebo opatrenia, ktoré môžu byť spojené buď s faktickým postupom žalovaného orgánu verejnej správy, s vydaním rozhodnutia podľa osobitných predpisov či s uplynutím času v prípade časovo limitovaných rozhodnutí a opatrení orgánov verejného správy. Dôvod zastavenia správneho súdneho konania podľa § 99 písm. g) SSP vychádza zo samotnej podstaty správneho súdnictva, ktorého rozhodovanie nemá plniť primárne akademické účely, ale má praktický zmysel - poskytovať efektívnu ochranu právam a právom chráneným záujmom fyzických a právnických osôb, ktoré boli porušené alebo priamo dotknuté zákonom vymedzenou činnosťou verejnej správy, pred nezákonným výkonom verejnej moci (§ 2 ods. 2 SSP).“
+- *NSS SR* [5Stk/7/2025](https://obcan.justice.sk/content/public/item/8090928a-9b41-4e0c-be31-88bc255b1829) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Stk-7-2025.md)
+  > „K zrušeniu rozhodnutia môže dôjsť i na základe protestu prokurátora. Ak dôjde k uvedenej situácii, zaniká preskúmavané rozhodnutie ako predmet prieskumu v správnom súdnom konaní. Logickým následkom zániku predmetu prieskumu v správnom súdnom konaní v takýchto prípadoch je zákonom predpokladané zastavenie konania.“
+  >
+  > „Kasačný súd má za to, že správny súd zvolil procesný postup súladný s § 99 písm. c) SSP, keď po zistení, že voči rozhodnutiu o vyhovení protestu prokurátora nebola v zákonnej dvojmesačnej lehote podaná všeobecná správna žaloba (osobou odlišnou od sťažovateľky), pristúpil k zastaveniu konania z dôvodu odpadnutia predmetu súdneho konania, a to bez súhlasu sťažovateľky.“
 
 ### § 100 — Prerušenie konania
 

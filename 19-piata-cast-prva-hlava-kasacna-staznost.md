@@ -123,6 +123,19 @@ Kasačné konanie je svojou povahou prieskumným konaním, ktoré neslúži na d
 
 Jedinou výnimkou je preukazovanie prípustnosti a včasnosti podanej kasačnej sťažnosti, teda okolností týkajúcich sa samotného konania o kasačnej sťažnosti (napríklad okamihu doručenia napadnutého rozhodnutia), nie meritórnych skutočností súvisiacich s pôvodným predmetom konania pred správnym súdom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/47/2020](https://obcan.justice.sk/content/public/item/90a6c421-3d50-489e-8de5-6523b2dad136) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-47-2020.md)
+  > „Novoty v kasačnom konaní zásadne nie sú prípustné, pretože kasačná sťažnosť je mimoriadnym opravným prostriedkom a režim koncentrácie konania nepripúšťa od istej fázy uplatňovanie práva novôt. Preto všetky skutočnosti a dôkazy tieto skutočnosti preukazujúce musí sťažovateľ uviesť a navrhnúť už v konaní pred krajským súdom. Novotami na účel tohto ustanovenia treba rozumieť okolnosti výhradne skutkovej povahy, k preukázaniu ktorých sú následne navrhované ďalšie dôkazné prostriedky. Zmyslom a účelom tohto ustanovenia je zamedziť tomu, aby kasačný súd rozhodoval o rozsiahlejšom návrhu, než o akom mohol rozhodovať krajský súd.“
+  >
+  > „Ustanovenie § 441 S.s.p. bráni tomu, aby spôsobilý dôvod riadne uplatnený (teda taká námietka, ktorá je prípustná v kasačnej sťažnosti) bol v kasačnej sťažnosti rozširovaný o skutočnosti prv neuvedené, resp. aby bol na týchto novotách dodatočne založený.“
+  >
+  > „Ustanovenie § 441 S. s. p. by mohlo byť celkom výnimočne prelomené za situácie, ak sťažovateľ bez svojej viny nemohol skutkové novoty uplatniť v predchádzajúcich konaniach.“
+- *NSS SR* [1Sfk/28/2022](https://obcan.justice.sk/content/public/item/5acd07b9-a0e3-4dd0-aafa-da01f564276d) — 29. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-28-2022.md)
+  > „Na dôvody kasačnej sťažnosti sa uplatní zásada koncentrácie konania vyjadrená v § 441 SSP, podľa ktorej v kasačnom konaní nemožno uplatňovať nové skutočnosti a dôkazy. Pre úplnosť kasačný súd uvádza, že nemožno podať ani kasačnú sťažnosť, ktorá sa opiera o dôvody, ktoré sťažovateľ neuplatnil v konaní pred správnym súdom, hoci tak urobiť mohol (§ 440 ods. 3 písm. b) SSP).“
+- *NSS SR* [5Asan/2/2021](https://obcan.justice.sk/content/public/item/25e0c776-4380-4051-865f-61d0c8bcf05f) — 25. 8. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Asan-2-2021.md)
+  > „Skutočnosť, že správny súd v Napadnutom rozsudku v … rámci jeho odôvodnenia uviedol svoje právne úvahy i nad rozsah žalobného bodu sťažovateľa, neprelamuje viazanosť žalobnými bodmi v zmysle § 134 ods. 1 SSP a s tým spojenú neprípustnosť uvádzania novôt v kasačnom konaní v zmysle § 441 SSP.“
+
 ### § 442 — Subjekty oprávnené podať kasačnú sťažnosť
 
 > **Subjekty oprávnené podať kasačnú sťažnosť**
@@ -205,6 +218,11 @@ Odsek 5 vylučuje odpustenie zmeškania ktorejkoľvek z uvedených lehôt, čím
 Kasačná sťažnosť sa štandardne podáva priamo na správnom súde, ktorý napadnuté rozhodnutie vydal, nie na kasačnom súde. Tento súd následne zabezpečuje procesné úkony podľa § 450 a § 451 pred predložením veci kasačnému súdu.
 
 Odsek 2 zmierňuje prípadné dôsledky nesprávneho podania sťažnosti priamo na kasačnom súde — lehota je zachovaná aj vtedy, ak bola sťažnosť v rámci lehoty podaná na kasačnom súde namiesto na správnom súde, ktorý rozhodnutie vydal. Ide o ochranu sťažovateľa pred stratou práva v dôsledku formálneho pochybenia pri určení miesta podania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/3/2023](https://obcan.justice.sk/content/public/item/7606972d-8971-49d5-919a-7b426022867e) — 27. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-3-2023.md)
+  > „Podľa názoru kasačného súdu vzniknutú situáciu v tu posudzovanej veci je potrebné hodnotiť tak, že podanie sťažovateľa bolo urobené oneskorene a lehota na podanie kasačnej sťažnosti zachovaná nebola. Kasačný súd upozorňuje na to, že sťažovateľ sa sám tým, že nepodal kasačnú sťažnosť na správnom súde, ktorý tu napadnuté rozhodnutie vydal, a ani na Najvyššom správnom súde v zmysle § 444 ods. 1 a 2 SSP, vystavil riziku odmietnutia kasačnej sťažnosti ako oneskorene podanej.“
 
 ### § 445 — Náležitosti kasačnej sťažnosti
 
@@ -301,6 +319,13 @@ Okruh účastníkov konania o kasačnej sťažnosti je určený kombináciou dvo
 Zákon zavádza povinné zastúpenie advokátom (advokátsky monopol) pre sťažovateľa aj opomenutého sťažovateľa v konaní o kasačnej sťažnosti, a to nielen pokiaľ ide o samotné zastúpenie, ale aj pokiaľ ide o spísanie kasačnej sťažnosti a ďalších podaní — tie musia byť spísané práve advokátom. Táto požiadavka odráža mimoriadnu, vysoko formalizovanú povahu kasačného konania a nároky na kvalifikované právne vymedzenie sťažnostných dôvodov podľa § 440 ods. 2.
 
 Odsek 2 stanovuje tri výnimky z tejto povinnosti. Prvou je situácia, keď má sám sťažovateľ, prípadne jeho zamestnanec alebo člen konajúci či zastupujúci ho na kasačnom súde, vysokoškolské právnické vzdelanie druhého stupňa — v takom prípade odborná kvalifikácia nahrádza potrebu advokátskeho zastúpenia. Druhou výnimkou sú konania o správnej žalobe podľa § 6 ods. 2 písm. c) a d) (osobitné kategórie vecí, kde zákon nevyžaduje povinné zastúpenie ani v konaní pred správnym súdom). Treťou výnimkou je situácia, keď je žalovaným Centrum právnej pomoci — inštitúcia, ktorej samotným poslaním je poskytovanie právnej pomoci, preto sa u nej nevyžaduje samostatné advokátske zastúpenie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/8/2026](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-8-2026.md)
+  > „Citované ustanovenie výslovne nepredpokladá výnimku pre konanie o žalobe na obnovu, ktorá nie je správnou žalobou (porov. jej zaradenie v piatej časti nazvanej „Opravné prostriedky“). Judikatúra tunajšieho však už pripustila výnimku aj pre konania o obnovu, ktorých predmetom je rozhodnutie správneho súdu o správnej žalobe v sociálnych veciach“
+  >
+  > „Žalobca tak nemá vysokoškolské právnické vzdelanie v zmysle § 489 SSP, v dôsledku čoho sa ani nemohol dovolávať výnimky uvedenej v § 449 ods. 2 písm. a) SSP a preto sa na neho vzťahovala povinnosť podľa § 449 ods. 1 SSP nechať sa pri podaní kasačnej sťažnosti a v konaní o nej zastúpiť advokátom.“
 
 ### § 450 — Postup správneho súdu po podaní kasačnej sťažnosti
 
@@ -494,6 +519,11 @@ Práve na účely dodržania týchto lehôt slúži označenie „LEHOTA“ v st
 Ustanovenie taxatívne vymenúva dôvody, pre ktoré kasačný súd odmietne kasačnú sťažnosť uznesením, bez toho, aby sa zaoberal jej meritórnou dôvodnosťou. Ide o formálne (procesné) dôvody: oneskorené podanie (v rozpore s lehotami podľa § 443), podanie neoprávnenou osobou (mimo okruhu subjektov podľa § 442), neprípustnosť podľa § 439, nesplnenie podmienok povinného zastúpenia podľa § 449, a napokon nedostatok zákonom predpísaných náležitostí podľa § 445, avšak len za predpokladu, že bol dodržaný postup výzvy na odstránenie vád podľa § 450 ods. 1 a súčasne nejde o prípady, keď sa povinnosť zastúpenia podľa § 449 ods. 2 písm. b) a c) neuplatňuje.
 
 Odmietnutie kasačnej sťažnosti tak predstavuje procesné rozhodnutie predchádzajúce meritórnemu posúdeniu — kasačný súd sa dôvodnosťou sťažnosti zaoberá až vtedy, keď neexistuje žiadny z týchto odmietacích dôvodov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/4/2025](https://obcan.justice.sk/content/public/item/58143b2e-2147-4b2b-a7c1-e2b21656eff2) — 26. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-4-2025.md)
+  > „Uvedené závery však kasačný súd pri svojom rozhodovaní nemohol zohľadniť, aj keby ich sťažovateľ v kasačnej sťažnosti namietal, hoci tak neučinil, pretože pri odmietnutí kasačnej sťažnosti pre jej neprípustnosť sa dôvodnosť argumentácie obsiahnutej v kasačnej sťažnosti neposudzuje.“
 
 ### § 460 — Zastavenie konania
 

@@ -282,6 +282,13 @@ Základné prechodné pravidlo zakotvuje princíp nepravej retroaktivity — SSP
 
 Odsek 2 chráni nadobudnuté procesné účinky úkonov vykonaných pred účinnosťou zákona a zároveň zakotvuje zákaz retroaktívneho zhoršenia postavenia žalobcu (fyzickej či právnickej osoby) — nová úprava sa nesmie použiť v jeho neprospech. Odsek 3 rieši beh procesných lehôt podľa zásady priaznivosti: ak bola predchádzajúca lehota dlhšia, uplynie až v tomto neskoršom termíne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4SžNSS/6/2024](https://obcan.justice.sk/content/public/item/f46f8e59-2fdc-42ed-baaf-2db7541fa151) — 25. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4SžNSS-6-2024.md)
+  > „Nutné je však v predmetnej veci poukázať aj na prechodné ustanovenie § 491 ods. 3 SSP, v zmysle ktorého sa na lehoty, ktoré dňom nadobudnutia účinnosti Správneho súdneho poriadku neuplynuli (tzn., že ich plynutie pretrvávalo aj po 1. júli 2016), použijú ustanovenia Správneho súdneho poriadku; ak však Občiansky súdny poriadok doteraz ustanovoval lehotu dlhšiu, uplynie lehota až v tomto neskoršom čase. A contrario uvedené znamená, že lehoty, ktoré uplynuli do nadobudnutia účinnosti Správneho súdneho poriadku, t. j. do 30. júna 2016, sa budú spravovať ustanoveniami starej právnej úpravy, teda Občianskym súdnym poriadkom.“
+- *NSS SR* [5Sžk/9/2021](https://obcan.justice.sk/content/public/item/7f847723-5e70-4035-8905-4bf8c195f054) — 22. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-9-2021.md)
+  > „K námietke sťažovateľa týkajúcej sa výroku o trovách konania, keď sťažovateľ namietal, že žaloba bola podaná v čase účinnosti OSP, počas účinnosti ktorého žalovaný nemal právo na náhradu trov konania kasačný súd s poukazom na právny názor vyjadrený v bode 17 tohto rozsudku, považuje za dôležité opätovne poukázať na prechodné ustanovenie SSP, a to konkrétne na § 491 ods. 1 SSP, podľa ktorého, ak nie je ďalej ustanovené inak, platí tento zákon aj na konania začaté podľa piatej časti OSP pred dňom nadobudnutia jeho účinnosti. Preto pokiaľ správny súd rozhodol o trovách konania podľa § 171 ods. 1 SSP s odôvodnením, že hoci bola žaloba odmietnutá, žalovanému priznal právo na úplnú náhradu dôvodne vynaložených trov konania, pretože žalobca procesne zavinil odmietnutie žaloby, keď ňou napadol rozhodnutie, ktoré je vylúčené zo súdneho prieskumu, rozhodol vecne správne.“
+
 ### § 492 — Osobitné prechodné pravidlá pre niektoré konania
 
 > **§ 492**

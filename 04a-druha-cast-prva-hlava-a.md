@@ -20,6 +20,13 @@ Pre prípad, že otázka nie je riešená ani v Civilnom sporovom poriadku, zák
 
 Ustanovenie tak plní funkciu základného výkladového kľúča pre celú prvú hlavu druhej časti, ktorá ďalej upravuje jednotlivé procesné inštitúty (poučovacia povinnosť, účastníci konania, zastúpenie a pod.) — tie treba vykladať v kontexte tejto subsidiarity a špecifického účelu správneho súdnictva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sfk/29/2022](https://obcan.justice.sk/content/public/item/4d876323-4fa1-46b9-988d-39028a4750c7) — 24. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sfk-29-2022.md)
+  > „Ustanovenie § 114, ako ani § 115 SSP neuvádzajú, že o odročenie pojednávania nie je potrebné požiadať a - naopak - z ustanovenia § 183 CSP, ktoré sa na vec vzťahuje (odkazom na § 25 SSP), vyplýva, že prípadné odročenie pojednávania z dôvodov na strane účastníka konania, resp. jeho zástupcu sa uskutočňuje „na návrh“ príslušného subjektu.“
+- *NSS SR* [8Svk/20/2024](https://obcan.justice.sk/content/public/item/111025b6-a654-46ed-916f-263acb2c305f) — 30. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-20-2024.md)
+  > „Kasačný súd dáva v predmetnej veci do pozornosti, že podľa § 111 ods. 3 CSP v spojení s § 25 SSP sa písomnosť, doručovaná do vlastných rúk na adresu trvalého pobytu fyzickej osoby (alebo na adresu ňou uvedenú), považuje za doručenú dňom vrátenia nedoručenej zásielky súdu, a to aj vtedy ak sa adresát o tom nedozvie.“
+
 ### § 26 — Poučovacia povinnosť správneho súdu
 
 > **§ 26**

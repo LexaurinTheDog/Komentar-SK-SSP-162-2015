@@ -115,6 +115,15 @@ Ustanovenie sa týka osôb, ktoré nemajú postavenie žalobcu ani žalovaného,
 
 Druhá veta pripúšťa výnimku: z dôvodov hodných osobitného zreteľa môže správny súd na návrh priznať týmto osobám právo na náhradu aj ďalších trov konania nad rámec spomenutého základného rozsahu. Ide teda o obmedzený, ale nie úplne vylúčený, nárok na náhradu trov pre osoby, ktoré nie sú v spore priamymi stranami.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/19/2026](https://obcan.justice.sk/content/public/item/88c1105b-b7b8-4978-aef3-c5998b7ea8bd) — 29. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-19-2026.md)
+  > „Ustanovenie § 169 SSP osobitne upravuje náhradu trov konania ďalšieho účastníka konania, a to tak, že ďalší účastník konania má právo na náhradu len tých trov konania (voči účastníkovi, ktorý nebol v konaní úspešný), ktoré mu vznikli v súvislosti s plnením povinností, ktoré mu uložil správny súd. Nad tento rozsah mu možno náhradu trov priznať iba vtedy, ak sú dané dôvody hodné osobitného zreteľa.“
+  >
+  > „Ak správny súd neuloží ďalšiemu účastníkovi konania povinnosť, právo na náhradu trov konania mu nevznikne (napr. pri bežnej výzve na vyjadrenie sa absentuje povinnosť, bez ktorej nie je splnená podmienka uvedená v § 169 SSP). Samotné procesné postavenie ďalšieho účastníka konania alebo jeho záujem na výsledku sporu ešte nezakladá právo na náhradu trov konania.“
+- *NSS SR* [8Svk/18/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Svk-18-2025.md)
+  > „Ak im aj správny súd zaslal žalobu na vyjadrenie sa so stanovenou lehotou a informáciou, že ak ku nej, v stanovenej lehote nezaujmú stanovisko, správny súd bude vo veci konať ďalej bez toho, že by súd toto stanovisko striktne vyžadoval, ich podanie bolo zo strany kasačného súdu posúdené ako dobrovoľné. Uvedené analogicky platí aj pre prípad úkonu účasti na pojednávaní vytýčenom v danej veci. Ďalší účastník, osoba zúčastnená na konaní a zainteresovaná verejnosť taktiež nemôžu požadovať náhradu cestovného, pokiaľ sa na základe vyrozumenia rozhodli o svojej vôli zúčastniť sa pojednávania pred správnym súdom.“
+
 ### § 170 — Prípady bez práva na náhradu trov
 
 > **§ 170**
@@ -130,6 +139,19 @@ Druhá veta pripúšťa výnimku: z dôvodov hodných osobitného zreteľa môž
 Ustanovenie taxatívne vymenúva štyri situácie, v ktorých žiadny z účastníkov konania nemá právo na náhradu trov konania, bez ohľadu na to, kto by inak mohol byť považovaný za procesne úspešného. Ide o výnimku zo zásady úspechu vo veci zakotvenej v § 167 a § 168.
 
 Prvé dva dôvody (odmietnutie žaloby, zastavenie konania) súvisia s tým, že konanie sa neskončilo meritórnym rozhodnutím vo veci samej, takže nie je na mieste hodnotiť procesný úspech niektorej zo strán klasickým spôsobom. Tretí dôvod (žaloba podaná prokurátorom) reflektuje osobitné postavenie prokurátora, ktorý žalobu podáva vo verejnom záujme, nie vo vlastnom mene a na vlastný účet, preto by bolo neprimerané viazať naň bežné pravidlá náhrady trov. Štvrtý dôvod (kompetenčná žaloba) súvisí so špecifickou povahou tohto konania, ktoré rieši spor o právomoc medzi orgánmi verejnej správy, a nie spor medzi jednotlivcom a orgánom verejnej moci v bežnom zmysle.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/11/2025](https://obcan.justice.sk/content/public/item/7a2a5cec-c426-4e15-bb05-68db6848b57e) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-11-2025.md)
+  > „Kasačný súd v uvedenej právnej veci uvádza, že súd pri rozhodovaní o trovách konania pri odmietnutí správnej žaloby musí najprv posúdiť, či nie sú splnené zákonné podmienky na použitie § 171 ods. 1 SSP, teda či nejde o uvedenú výnimku, a len v prípade, že to tak nie je, rozhodne o trovách konania podľa § 170 písm. a) SSP. Ustanovenie § 171 ods. 1 SSP predpokladá zavinenie niektorého z účastníkov konania pri odmietnutí žaloby, pričom zavinenie môže byť na strane žalobcu aj žalovaného.“
+  >
+  > „Ustanovenie § 171 ods. 1 SSP je vo vzťahu k § 170 písm. a) SSP špeciálnou právnou úpravou a zakladá tak výnimku z uplatňovania všeobecnej záujmovej zásady pri priznávaní nároku na náhradu trov konania.“
+- *NSS SR* [5Svk/14/2025](https://obcan.justice.sk/content/public/item/daa95459-588f-4592-b390-78a950be02c5) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-14-2025.md)
+  > „Hoci konanie pred kasačným súdom začalo na návrh žalovaného (ktorým bola kasačná sťažnosť), kasačný súd primerane použil ustanovenie § 170 písm. c) SSP aj na konanie pred kasačným súdom, keďže jeho predmetom bol napadnutý rozsudok správneho súdu vydaný na základe žaloby prokurátora.“
+- *NSS SR* [10Sžk/3/2020](https://obcan.justice.sk/content/public/item/bacc7048-e4fb-463b-96e6-2a36e67256de) — 14. 9. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-3-2020.md)
+  > „Právna úprava náhrady trov konania obsiahnutá v SSP je založená prevažne na princípe procesného úspechu (§ 167 až 169 SSP), kde nárok na náhradu vzniká procesne úspešnému účastníkovi konania (prípadne ďalším účastníkom konania) proti procesne neúspešnému účastníkovi konania. Táto zásada je doplnená osobitnou záujmovou zásadou (§ 170 SSP) a zásadou zavinenia (§ 171 SSP).“
+  >
+  > „V rámci osobitnej záujmovej zásady právna úprava vylučuje nárok účastníkov konania na náhradu trov konania, ak bolo konanie začaté na základe žaloby prokurátora (§ 170 písm. c) SSP).“
 
 ### § 171 — Náhrada trov pri procesnom zavinení
 

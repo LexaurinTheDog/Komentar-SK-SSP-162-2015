@@ -16,6 +16,11 @@
 
 > „Podmienky prípustnosti kasačnej sťažnosti sú upravené v § 439 SSP; naopak v § 440 SSP sú upravené dôvody podania kasačnej sťažnosti. Nesprávne právne posúdenie veci a porušenie práva na spravodlivý proces zo strany krajského súdu nie sú podmienkami prípustnosti kasačnej sťažnosti podľa § 439 SSP, ale v zmysle § 440 SSP sú dôvodmi, ktorými možno odôvodniť kasačnú sťažnosť.“
 
+**K § 441 — Zákaz uplatňovania nových skutočností:**
+
+> „Na dôvody kasačnej sťažnosti sa uplatní zásada koncentrácie konania vyjadrená v § 441 SSP, podľa ktorej v kasačnom konaní nemožno uplatňovať nové skutočnosti a dôkazy. Pre úplnosť kasačný súd uvádza, že nemožno podať ani kasačnú sťažnosť, ktorá sa opiera o dôvody, ktoré sťažovateľ neuplatnil v konaní pred správnym súdom, hoci tak urobiť mohol (§ 440 ods. 3 písm. b) SSP).“
+
 ## Citované v komentári
 
 - § 439 — Prípustnosť kasačnej sťažnosti — [19-piata-cast-prva-hlava-kasacna-staznost.md](../19-piata-cast-prva-hlava-kasacna-staznost.md)
+- § 441 — Zákaz uplatňovania nových skutočností — [19-piata-cast-prva-hlava-kasacna-staznost.md](../19-piata-cast-prva-hlava-kasacna-staznost.md)

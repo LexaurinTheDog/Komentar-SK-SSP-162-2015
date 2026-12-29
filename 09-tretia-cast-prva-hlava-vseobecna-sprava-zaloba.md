@@ -20,6 +20,13 @@ Odsek 2 pripúšťa výnimku z tejto koncepcie v podobe žaloby vo verejnom záu
 
 Konanie o všeobecnej správnej žalobe tak stojí na dvoch pilieroch — subjektívnej žalobe fyzických a právnických osôb (podrobnejšie § 178 ods. 1) a osobitných prípadoch žaloby na ochranu objektívneho práva, ktorých okruh a podmienky dopĺňajú ďalšie ustanovenia tejto hlavy (najmä žaloba prokurátora a žaloba zainteresovanej verejnosti podľa § 178 ods. 2 a 3).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Asan/25/2019](https://obcan.justice.sk/content/public/item/ad1aeef6-d6ec-4265-97f0-f292f697e983) — 30. 9. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Asan-25-2019.md)
+  > „S ústavnou funkciou správneho súdnictva nie je automaticky v napätí, ak právna úprava prizná pre rôzne dôvody i nositeľom moci, aby mohli iniciovať konanie pred správnym súdom. V takomto prípade nepôjde už o ochranu subjektívnych práv, a preto legitimácia na podanie žaloby nebude vyplývať priamo z Ústavy Slovenskej republiky a z jej realizácie v podobe všeobecnej klauzuly § 177 ods. 1 SSP, ale musí byť založená zákonom (§ 177 ods. 2 SSP).“
+  >
+  > „Vychádzajúc práve z citovaného ustanovenia v spojení s ustanovením § 177 ods. 2 SSP musí kasačný súd konštatovať, že nie je postačujúce, ak sa žalobné oprávnenie dá „iba“ vyvodiť vzhľadom na účel právnej úpravy, ale je nevyhnutné, aby aktívna legitimácia na podanie správnej žaloby bola sťažovateľke výslovne priznaná osobitnou právnou úpravou.“
+
 ### § 178 — Žalobná legitimácia
 
 > **§ 178**
@@ -39,6 +46,15 @@ Odsek 2 upravuje osobitnú legitimáciu prokurátora, ktorá je podmienená pred
 Odsek 3 zakotvuje legitimáciu zainteresovanej verejnosti, ktorá je viazaná na osobitnú vecnú oblasť — ochranu životného prostredia. Zainteresovaná verejnosť je oprávnená podať žalobu, ak tvrdí, že rozhodnutím alebo opatrením orgánu verejnej správy bol porušený verejný záujem v tejto oblasti. Ide o transpozíciu požiadaviek medzinárodných záväzkov (najmä Aarhuského dohovoru) a práva Európskej únie na prístup verejnosti k spravodlivosti vo veciach životného prostredia; bližšie vymedzenie pojmu zainteresovanej verejnosti a podmienok jej postavenia ako účastníka konania je obsahom všeobecnej časti zákona (§ 178 v spojení s definičnými a účastníckymi ustanoveniami zákona).
 
 Legitimácia prokurátora a zainteresovanej verejnosti podľa odsekov 2 a 3 predstavuje konkretizáciu výnimky z koncepcie subjektívnej žaloby, ktorú všeobecne pripúšťa § 177 ods. 2 — v oboch prípadoch ide o žalobu na ochranu záujmu presahujúceho vlastnú právnu sféru žalobcu (dodržania zákonnosti, resp. verejného záujmu na ochrane životného prostredia).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/26/2026](https://obcan.justice.sk/content/public/item/b6c5690e-7173-4858-a145-7c16d7b6ccfe) — 17. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-26-2026.md)
+  > „Tu veľký senát zdôrazňuje, že podmienka splnenia žalobnej legitimácie pre fyzickú a právnickú osobu ustanovená v § 178 ods. 1 SSP v spojení s § 177 ods. 1 SSP obsahuje predpoklad, že fyzická a právnická osoba sa podanou žalobou môže domáhať len ochrany svojich subjektívnych práv. Naproti tomu, zainteresovaná verejnosť môže podať žalobu výlučne vtedy, ak tvrdí, že bol porušený verejný záujem v oblasti životného prostredia (§ 178 ods. 3 SSP v spojení s § 177 ods. 2 SSP); jej žalobná legitimácia teda nie je viazaná na ochranu subjektívnych práv konkrétnych osôb.“
+- *NSS SR* [5Svk/9/2025](https://obcan.justice.sk/content/public/item/7c70b39f-0d66-4000-8c1a-b70406f1de7e) — 26. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-9-2025.md)
+  > „V správnej žalobe musia byť jasne uvedené úvahy žalobcu, prípadne aj podložené dôkazmi, ktoré sa vzťahujú na konkrétne skutkové a právne okolnosti tej-ktorej veci. Toto východisko je aplikovateľné bez ohľadu na žalobnú legitimáciu žalobcu (či už podľa § 178 ods. 1 SSP alebo podľa § 178 ods. 3 SSP).“
+  >
+  > „Skutočnosť, že sťažovateľovi prináleží postavenie zainteresovanej verejnosti podľa čl. 2 ods. 5 Aarhuského dohovoru, však nepredstavuje procesné privilégium, ktoré by ho zbavovalo povinnosti riadne uniesť bremeno tvrdenia a konkretizovať porušenia zákona spôsobené územným rozhodnutím, preskúmavaným rozhodnutím alebo napadnutým rozsudkom.“
 
 ### § 179 — Správna žaloba opomenutého účastníka
 
@@ -152,6 +168,17 @@ Osobitnú pozornosť si zasluhuje písmeno d), ktoré alternatívne viaže uvede
 Písmeno e) vymedzuje žalobné body ako jadro žaloby — musia z nich byť zrejmé konkrétne skutkové a právne dôvody nezákonnosti napadnutých výrokov; všeobecná a neurčitá kritika postupu správneho orgánu tejto požiadavke nezodpovedá. Písmeno g) obsahuje procesné pravidlo prekluzívnej povahy — žiadosť o nariadenie pojednávania treba uviesť už v žalobe, na neskoršiu žiadosť súd neprihliada, čím zákon vytvára tlak na sústredenie procesných návrhov už do úvodného podania.
 
 Odsek 2 upravuje prílohy žaloby. Písmeno a) sa týka plnomocenstva udeleného advokátovi s odkazom na výnimky z povinného právneho zastúpenia podľa § 49 ods. 1 a 2; s tým súvisí písmeno b), ktoré vyžaduje doloženie kvalifikačného predpokladu (vzdelania) žalobcu, jeho zamestnanca alebo člena, pokiaľ sa žalobca zastupuje sám na základe kvalifikačnej výnimky podľa § 49 ods. 1. Písmeno c) požaduje pripojenie vyhotovenia napadnutého rozhodnutia alebo opatrenia, s výnimkou opomenutého účastníka podľa § 179 ods. 1 (ktorý akt spravidla nemá, keďže mu nebol doručený), respektíve pripojenie rozhodnutia o nevyhovení protestu v prípade žaloby podanej prokurátorom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sfk/3/2025](https://obcan.justice.sk/content/public/item/30d691a7-cb71-4ef3-b7dd-a3039cfd18fb) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-3-2025.md)
+  > „Kasačný súd v prvom rade uvádza, že z ustanovenia § 182 ods. 1 písm. e) SSP jasne vyplýva povinnosť žalobcu v správnej žalobe uviesť dôvody žaloby, z ktorých musí byť zrejmé, z akých konkrétnych skutkových a právnych dôvodov žalobca považuje napadnuté výroky rozhodnutia alebo opatrenia za nezákonné. Ide o jeho významnú povinnosť, ktorou určuje, čo konkrétne bude správny súd na základe jeho žaloby preskúmavať t. j. aké skutkové a právne otázky má správny súd posudzovať“
+  >
+  > „Žalobné body je potrebné špecifikovať a odôvodniť priamo v správnej žalobe.“
+  >
+  > „Správny súd nebol povinný námietky sťažovateľky v tomto smere za ňu sám dopĺňať.“
+- *NSS SR* [8Sfk/8/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-8-2024.md)
+  > „V súvislosti s podanou kasačnou sťažnosťou kasačný súd uvádza, že ustanovenie § 182 ods. 1 SSP upravuje osobitné náležitosti správnej žaloby. Jednou z týchto náležitostí je aj žalobný návrh - návrh výroku rozhodnutia súdu. Kasačný súd nespochybňuje úvahu správneho súdu, že petity (žalobné návrhy) v správnom súdnictve v zásade nie sú dané vôľou účastníkov konania, ale zákonom. Na druhej strane však dáva do pozornosti správneho súdu to, že každé podanie, vrátane správnej žaloby a jej náležitostí, je správny súd povinný posudzovať podľa obsahu (§ 55 ods. 3 SSP), pričom vady podania (vrátane správnej žaloby) sa stávajú dôvodom na jeho odmietnutie až v prípade, ak majú takú intenzitu, že predstavujú nepreklenuteľnú prekážku v konaní (§ 59 ods. 3 veta za bodkočiarkou SSP).“
 
 ### § 183 — Rozšírenie a doplnenie žaloby
 

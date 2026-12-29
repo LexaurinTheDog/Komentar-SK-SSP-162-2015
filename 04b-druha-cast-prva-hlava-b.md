@@ -68,6 +68,19 @@ Ustanovenie stanovuje všeobecné (subsidiárne) náležitosti podania, ktoré s
 
 Pri podaní urobenom v už prebiehajúcom konaní pristupuje ako ďalšia náležitosť uvedenie spisovej značky, ktorá umožňuje jednoznačné priradenie podania k existujúcemu súdnemu spisu a zamedzuje prieťahom spojeným s jeho identifikáciou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/6/2024](https://obcan.justice.sk/content/public/item/1aca09af-50b6-4d8d-9a42-ff69845f4212) — 27. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Svk-6-2024.md)
+  > „Čo sa týka žiadosti, návrhu na oslobodenie od súdnych poplatkov, kasačný súd v súlade s ustálenou judikatúrou a odbornou literatúrou uvádza, že tento musí spĺňať všeobecné náležitosti podania podľa § 57 SSP, t.j. musí obsahovať údaje, ktorému správnemu súdu … je určený, kto ho robí, ktorej veci sa týka, čo sa ním sleduje a musí byť podpísaný.“
+- *NSS SR* [5Asan/21/2020](https://obcan.justice.sk/content/public/item/61f691a6-6180-43e1-854a-247b7e1b1d97) — 26. 1. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Asan-21-2020.md)
+  > „Kasačný súd môže súhlasiť s názorom sťažovateľa, že jeho prvotné podanie uskutočnené prostredníctvom Ústredného portálu verejnej správy mohlo spĺňať všeobecné náležitosti podania v zmysle § 57 ods. 1 SSP. Okrem tohto všeobecného ustanovenia však náležitosti správnej žaloby upravuje i § 182 SSP.“
+  >
+  > „toto podanie bez akýchkoľvek pochybností neobsahovalo náležitosti správnej žaloby v zmysle § 182 ods. 1 písm. d/ - h/ SSP a teda išlo o tzv. blanketnú žalobu (bianko žalobu).“
+- *NSS SR* [4Sfk/17/2021](https://obcan.justice.sk/content/public/item/b7f5b0d5-4945-405b-bb05-8a6564e8b143) — 1. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Sfk-17-2021.md)
+  > „Ako bolo uvedené, jednou zo základných náležitostí podania v zmysle § 57 SSP (§ 42 ods. 3 OSP) je určiť, čo sa podaním sleduje a rovnako, v zmysle § 182 ods. 1 označiť nie len napadnuté rozhodnutie správneho orgánu ale aj návrh výroku rozhodnutia (§ 249 ods. 2 OSP).“
+  >
+  > „Neznamená to však, že môže správny súd nahrádzať činnosť žalobcu (v tomto prípade sťažovateľa) a dopĺňať účel podania správnej žaloby, prípadne korigovať jeho úmysly tak aby bola zachovaná lehota na podanie jeho žaloby, prípadne aby mal postavenie opomenutého účastníka konania, keď to sám sťažovateľ konkrétne bližšie nešpecifikoval.“
+
 ### § 58
 
 > **§ 58**

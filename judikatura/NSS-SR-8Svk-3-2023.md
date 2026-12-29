@@ -18,6 +18,11 @@
 >
 > „Sumarizujúc vyššie uvedené skutočnosti kasačný súd konštatuje, že zmeškanie lehoty na podanie kasačnej sťažnosti je neodstrániteľnou vadou konania, … pretože zmeškanie lehoty na podanie kasačnej sťažnosti nemožno v zmysle § 443 ods. 5 SSP odpustiť a o také odpustenie sťažovateľ ani nežiadal.“
 
+**K § 444 — Miesto podania kasačnej sťažnosti:**
+
+> „Podľa názoru kasačného súdu vzniknutú situáciu v tu posudzovanej veci je potrebné hodnotiť tak, že podanie sťažovateľa bolo urobené oneskorene a lehota na podanie kasačnej sťažnosti zachovaná nebola. Kasačný súd upozorňuje na to, že sťažovateľ sa sám tým, že nepodal kasačnú sťažnosť na správnom súde, ktorý tu napadnuté rozhodnutie vydal, a ani na Najvyššom správnom súde v zmysle § 444 ods. 1 a 2 SSP, vystavil riziku odmietnutia kasačnej sťažnosti ako oneskorene podanej.“
+
 ## Citované v komentári
 
 - § 443 — Lehota na podanie kasačnej sťažnosti — [19-piata-cast-prva-hlava-kasacna-staznost.md](../19-piata-cast-prva-hlava-kasacna-staznost.md)
+- § 444 — Miesto podania kasačnej sťažnosti — [19-piata-cast-prva-hlava-kasacna-staznost.md](../19-piata-cast-prva-hlava-kasacna-staznost.md)

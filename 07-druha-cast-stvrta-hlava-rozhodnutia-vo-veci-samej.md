@@ -44,6 +44,19 @@ Prvý odsek vyjadruje dispozičnú zásadu ovládajúcu správne súdnictvo — 
 
 Druhý odsek taxatívne vymenúva situácie, v ktorých sa táto viazanosť prelamuje a súd môže (resp. musí) prekročiť rámec žalobných bodov. Ide predovšetkým o prípady, keď je ohrozená samotná legalita v širšom zmysle — použitie neúčinného (napríklad už zrušeného alebo v danom čase nezáväzného) právneho predpisu alebo rozhodovanie orgánom, ktorý na to nebol vecne či miestne príslušný, teda absencia právomoci. Ďalej sa výnimka vzťahuje na konania s plnou jurisdikciou podľa § 192, kde súd sám vo veci rozhoduje a musí posúdiť vec komplexne, nielen v medziach žalobných bodov. Písmená d) až f) reagujú na osobitnú ochrannú funkciu súdneho prieskumu v konaniach týkajúcich sa fyzických osôb pri určitých kategóriách vecí podľa § 6 ods. 2 a na konania súvisiace s ochranou spotrebiteľa, kde sa uplatňuje zvýšená miera ingerencie súdu v prospech štrukturálne slabšej strany.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sfk/19/2026](https://obcan.justice.sk/content/public/item/f605734e-0595-40c0-90ec-48752e5c43b9) — 17. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sfk-19-2026.md)
+  > „Správny súd by - vo všeobecnosti - mal byť mimoriadne zdržanlivý v tom, aby realizoval súdny prieskum nad rozsah toho, čo je žalobcom v správnej žalobe reálne, riadne a konkrétne namietané“
+  >
+  > „keďže opačný prístup môže predstavovať vstup do niektorých princípov, ktorými sa súdne konanie riadi. Na strane druhej, ak tak aj bona fide v obmedzenom rozsahu urobí a ak by aj v rámci tejto časti napadnutého rozsudku pochybil (napr. nedostatočným odôvodnením svojich záverov, parciálnym nesprávnym posúdením veci a pod.), nezakladá to nárok sťažovateľa na zrušenie a vrátenie veci správnemu súdu na ďalšie konanie, pretože v novom konaní je tento naďalej viazaný správnou žalobou, ktorá však v súdenej veci nebola dostatočne konkrétna.“
+- *NSS SR* [6Svk/20/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-20-2024.md)
+  > „Vymedzenie žalobných bodov má zásadný význam z hľadiska žalobcu v určení, čo konkrétne bude správny súd na základe jeho žaloby preskúmavať, a z hľadiska správneho súdu v tom, čím sa zaoberať nemôže a nebude, keďže podľa ustanovenia § 134 ods. 1 SSP je správny súd viazaný rozsahom a dôvodmi žaloby, ak nie je ďalej stanovené inak.“
+  >
+  > „Správny súd nemôže z vlastnej iniciatívy za žalobcu nahradiť žalobné dôvody ani sám nevyhľadáva ďalšie možné vady napadnutého rozhodnutia, iba ak by išlo o vady, ktoré musí posúdiť ex offo (§ 191 ods. 1 písm. a/, b/ a g/ SSP).“
+- *NSS SR* [1Svk/46/2023](https://obcan.justice.sk/content/public/item/a8dffd71-c46c-4b4d-be83-fca55af4720a) — 15. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-46-2023.md)
+  > „Tým, že správny súd na túto argumentáciu bližšie nereagoval, neporušil zákon, pretože v správnom súdnom konaní platí dispozičná a koncentračná zásada a na oneskorene uplatnené žalobné body správny súd neprihliada (§ 134 ods. 1 SSP v spojitosti s § 183 SSP). Zároveň nejde o vadu, na ktorú by mal súd prihliadať ex offo (§ 134 ods. 2 SSP).“
+
 ### § 135 — Rozhodujúci skutkový a právny stav
 
 > **§ 135**
@@ -61,6 +74,14 @@ Druhý odsek taxatívne vymenúva situácie, v ktorých sa táto viazanosť prel
 Prvý odsek zakotvuje základné pravidlo prieskumného (kasačného) správneho súdnictva — súd posudzuje zákonnosť napadnutého rozhodnutia alebo opatrenia podľa skutkového a právneho stavu, aký tu bol v čase jeho vydania, nie podľa stavu v čase rozhodovania súdu. Toto pravidlo je logickým dôsledkom povahy súdneho prieskumu: súd nehodnotí, či by bolo rozhodnutie správne dnes, ale či bolo správne v okamihu, keď ho vydal orgán verejnej správy.
 
 Druhý odsek stanovuje výnimku pre vymedzené okruhy vecí, kde naopak platí zásada aktuálnosti (ex nunc) — rozhodujúci je stav v čase rozhodovania súdu samotného. Ide o vybrané kategórie vecí podľa § 6 ods. 2 (typicky veci, kde je potrebná operatívna a aktuálna ochrana práv, napríklad veci zaistenia či obdobné zásahové konania) a o veci s plnou jurisdikciou podľa § 192, kde súd sám meritórne rozhoduje a musí vychádzať zo stavu existujúceho v čase svojho rozhodovania, keďže nahrádza rozhodnutie orgánu verejnej správy vlastným rozhodnutím.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/57/2022](https://obcan.justice.sk/content/public/item/561b308e-804a-42b0-917f-89fb62ab7122) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-57-2022.md)
+  > „kasačný súd dáva do pozornosti, že pre správny súd je rozhodujúci skutkový a právny stav v čase rozhodovania orgánu verejnej správy (§ 135 ods. 1 SSP). Výnimky z tohto princípu sú vymedzené v § 135 ods. 2 SSP, prípadne dotvárané príslušnou judikatúrou.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 135 ods. 1 účinného do 30. júna 2023, podľa ktorého bol rozhodujúci stav v čase právoplatnosti rozhodnutia orgánu verejnej správy; aktuálne znenie viaže rozhodujúci stav na čas vyhlásenia alebo vydania rozhodnutia.
+- *NSS SR* [6Ssk/113/2023](https://obcan.justice.sk/content/public/item/f18bdba7-ed93-4c94-a112-18528fec9067) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-113-2023.md)
+  > „Prejednávaný prípad sa však týka konania o správnych žalobách v sociálnych veciach, konkrétne rozhodovanie Sociálnej poisťovne vo veci predpísania penále. Najvyšší správny súd poznamenáva, že v danom prípade nebola naplnená podmienka v zmysle § 135 ods. 2 SSP, preto bol pre krajský súd záväzný stav v zmysle § 135 ods. 1 SSP, podľa ktorého postupoval správne.“
 
 ### § 136 — Výrok rozhodnutia vo veci samej
 
@@ -259,6 +280,15 @@ Druhý odsek stanovuje osobitný, zrýchlený režim pre rozsudky kasačného s�
 Ustanovenie vymedzuje dve situácie, kedy správny súd rozhoduje uznesením namiesto rozsudku: procesné rozhodnutia nemeriotórnej povahy (súd nimi nerozhoduje vo veci samej, napríklad rozhodnutia o zastavení konania, o predbežných opatreniach, o trovách oddelene od veci samej a podobne) a prípady, kde tak zákon výslovne ustanovuje aj vo vzťahu k rozhodnutiu vo veci samej (napríklad odmietnutie žaloby). Uznesenie je teda univerzálnejšou, procesne pružnejšou formou rozhodnutia než rozsudok.
 
 Druhý odsek zavádza subsidiárnu aplikáciu ustanovení o rozsudku na uznesenie, pokiaľ zákon neustanovuje inak — výslovne sa pritom vzťahujú aj ustanovenia o práve na odlišné stanovisko (§ 139 ods. 4) a o podpisovaní (§ 141), čo zabezpečuje, že aj pri uzneseniach zostávajú zachované základné záruky transparentnosti a autenticity rozhodovacieho procesu, hoci s miernejšími formálnymi požiadavkami než pri rozsudku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/6/2017](https://obcan.justice.sk/content/public/item/a4cdac94-26ad-42c9-abf9-2d40d3972b0f) — 29. 5. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Sžk-6-2017.md)
+  > „V konaní o nečinnosti orgánu verejnej správy rozhoduje správny súd o zamietnutí žaloby uznesením. Rozhodovanie uznesením je upravené v § 147 až 151 S.s.p., pričom v § 147 ods. 2 S.s.p. je zakotvený odkaz na primerané použitie ustanovení o rozsudku. Primeranosť použitia ustanovení o rozsudku však neznamená, že všetky ustanovenia týkajúce sa rozsudkov sa použijú aj pri uzneseniach.“
+  >
+  > „Kasačný súd však dáva sťažovateľovi za pravdu v tom, že ak ide o senátne rozhodnutie aj pri uznesení sa aplikuje § 141, a teda písomné vyhotovenie uznesenia podpisujú všetci členovia senátu.“
+- *NSS SR* [1Stk/4/2025](https://obcan.justice.sk/content/public/item/9e9510c2-8ec6-4c09-8e85-e02dcd3874e9) — 18. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Stk-4-2025.md)
+  > „Toto uznesenie je rozhodnutím vydaným vo veci, ktorým sa konanie končí. Na právoplatnosť uznesenia sa v zmysle § 147 ods. 2 SSP primerane vzťahujú ustanovenia o rozsudku, t. j. aj ust. § 145 SSP.“
 
 ### § 148 — Vyhlasovanie a vyhotovovanie uznesenia
 

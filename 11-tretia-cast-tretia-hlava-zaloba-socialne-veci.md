@@ -31,6 +31,16 @@ Odsek 2 formuluje osobitnú zásadu, ktorou sa má riadiť súd pri výkone súd
 
 Odsek 3 zakotvuje subsidiárnu použiteľnosť ustanovení o všeobecnej správnej žalobe (druhá hlava tretej časti zákona) na konanie v sociálnych veciach, pokiaľ tretia hlava neustanovuje inak. Táto hlava tak neupravuje samostatný typ konania v úplnosti, ale len jeho odchýlky a doplnky oproti všeobecnej úprave — týkajú sa najmä zastúpenia (§ 200), procesného opatrovníctva (§ 201), náležitostí žaloby (§ 202), dispozície so žalobou a viazanosti žalobnými bodmi (§ 203), rozsahu dokazovania (§ 204) a autoremedúry (§ 205).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Spp/1/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Spp-1-2025.md)
+  > „Z vyššie uvedených rozhodnutí Najvyššieho súdu Slovenskej republiky i Najvyššieho správneho súdu Slovenskej republiky je možné zhrnúť, že (1) to, že žalovaný je subjektom uvedeným v § 199 ods. 1 SSP, bez ďalšieho neznamená, že vo veci ide o správnu žalobu v sociálnych veciach a (2) každú vec je potrebné posudzovať aj z hľadiska materiálneho, a teda je potrebné posúdiť, či rozhodnutie orgánu verejnej správy uvedeného v § 199 ods. 1 SSP svojimi účinkami aj reálne zasahuje do subjektívnej sféry právnickej, a predovšetkým spravidla fyzickej osoby, v sociálnej oblasti.“
+  >
+  > „Poskytovanie dotácií nie je výlučne viazané na sociálne služby a ide teda svojou podstatou skôr o agendu prierezovú. Pri prieskume týkajúcom sa dotácií nie je ani potrebné zohľadnenie osobitnej citlivosti tejto agendy pre dotknuté osoby a ani osobitnej zraniteľnosti týchto osôb, čo by bolo určujúcim pre jej zaradenie do sociálnej oblasti.“
+- *NSS SR* [5Spp/1/2022](https://obcan.justice.sk/content/public/item/7431ae0d-c9a3-4042-aec0-2bcf3dc953c2) — 26. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Spp-1-2022.md)
+  > „Keďže predmetom konania je rozhodovanie žalovaného Úradu pre dohľad nad zdravotnou starostlivosťou, v súlade s § 199 ods. 1 písm. f/ SSP ide o sociálnu vec. V konaniach o správnych žalobách v sociálnych veciach (§ 6 ods. 2 písm. c/ SSP) sa miestna príslušnosť spravuje podľa § 13 ods. 3 SSP a nie podľa § 13 ods. 1 SSP a miestne príslušným je tak krajský súd, v ktorého obvode má žalobca adresu trvalého pobytu, miesto podnikania alebo sídlo.“
+  *Poznámka:* Od 1. júna 2023 rozhodujú namiesto krajských súdov správne súdy (zákon č. 151/2022 Z. z.).
+
 ### § 200 — Zastúpenie
 
 > **§ 200**
