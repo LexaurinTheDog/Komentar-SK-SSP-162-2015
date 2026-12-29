@@ -114,6 +114,14 @@ Ustanovenie zavádza trojicu kritérií príslušnosti, ktoré sa v nasledujúci
 
 Odsek 2 zakotvuje **subsidiárnu (záchytnú) príslušnosť** Správneho súdu v Bratislave pre prípad, že príslušnosť nemožno určiť podľa žiadneho z nasledujúcich kritérií — funguje ako poistka proti odopretiu spravodlivosti z dôvodu medzery v kompetenčných pravidlách.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Spp/1/2021](https://obcan.justice.sk/content/public/item/fdb6c111-e916-4b37-9b63-ff9f451cb785) — 16. 12. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Spp-1-2021.md)
+  > „Najvyšší správny súd Slovenskej republiky zastáva názor, že pravidlo určovania miestnej príslušnosti správneho súdu v prípadoch správnych žalôb v sociálnych veciach podľa § 13 ods. 3 SSP je v pomere špeciality k všeobecným pravidlám určovania miestnej príslušnosti správnych súdov podľa § 13 ods. 1 a 2 SSP.“
+  >
+  > „Ustanovenie … má charakter „zákonnej poistky“ proti odmietnutiu spravodlivosti (denegatio iustitiae). Jeho aplikácia nastupuje vo výnimočných prípadoch, keď nie je možné určiť príslušný správny súd podľa § 10 až § 13 SSP, teda keď podľa bežných pravidiel nemožno určiť miestne príslušný správny súd. Toto ustanovenie preto nemožno aplikovať v prípade, ak nie je možné aplikovať len § 13 ods. 3 SSP, ale stále je možné určiť miestnu príslušnosť správneho súdu podľa § 13 ods. 1 a 2 SSP.“
+  *Poznámka:* Rozhodnutie sa týka znenia, podľa ktorého bol v takom prípade príslušný Krajský súd v Bratislave; podľa súčasného znenia je ním Správny súd v Bratislave.
+
 ### § 10 — Vecná príslušnosť
 
 > **§ 10**
@@ -176,6 +184,18 @@ Poznámka k číslovaniu: zdrojový text tejto hlavy neobsahuje § 12 ani § 14 
 Základné pravidlo miestnej príslušnosti (odsek 1) viaže príslušnosť na sídlo orgánu verejnej správy, ktorý rozhodol **v prvom stupni** — teda nie na sídlo odvolacieho (druhostupňového) orgánu, ktorého rozhodnutie sa typicky napáda. Ak takéto sídlo nemožno určiť, odsek 2 stanovuje subsidiárne kritérium sídla žalovaného orgánu.
 
 Odsek 3 zavádza výnimku v prospech žalobcu pre veci právnej pomoci, sociálne veci a veci azylu, zaistenia, administratívneho vyhostenia a zákazu vstupu (§ 6 ods. 2 písm. c) a d)), ako aj pre konanie o vykonateľnosti cudzích rozhodnutí — príslušným je súd podľa **bydliska, miesta podnikania alebo sídla žalobcu** (subsidiárne podľa miesta, kde sa žalobca zdržuje). Táto výnimka odráža ochrannú funkciu voči typicky slabšej procesnej strane (napr. žiadateľ o azyl, poberateľ sociálnej dávky) tým, že jej umožňuje viesť konanie bližšie k miestu jej pobytu namiesto sídla vzdialeného orgánu. Odsek 4 rozširuje toto pravidlo aj na správnu žalobu podanú prokurátorom vo veciach, ktoré sú už predmetom konania podľa § 6 ods. 2 písm. c) a d) — príslušnosť sa odvíja od toho istého kritéria ako pri žalobe samotného účastníka. Odsek 5 rieši prípad viacnásobnej miestnej príslušnosti zavedením **alternatívnej príslušnosti** — žalobca (alebo iný oprávnený navrhovateľ) môže voliť medzi viacerými príslušnými súdmi.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Spp/1/2026](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Spp-1-2026.md)
+  > „Keďže, na rozdiel od právneho postavenia žalovaného v konaní o všeobecnej správnej žalobe (§ 180 ods. 3 SSP), zákonodarca neupravuje právne nástupníctvo medzi prvostupňovými orgánmi na účely určovania miestnej príslušnosti, pri určovaní miestnej príslušnosti je potrebné v predmetnej veci vychádzať z faktického a aktuálneho stavu, že ku dňu začatia konania už prvostupňový orgán neexistoval, a teda nemal ani sídlo. Za tohto stavu preto ide o situáciu, keď miestnu príslušnosť podľa § 13 ods. 1 SSP nemožno určiť, a je preto potrebné aplikovať § 13 ods. 2 SSP.“
+- *NSS SR* [3Spp/3/2022](https://obcan.justice.sk/content/public/item/c0ef6efa-6726-4f2d-a824-782e03eef920) — 28. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Spp-3-2022.md)
+  > „Vychádzajúc zo zásady hospodárnosti konania je preto povinnosťou správneho súdu otázky príslušnosti a právomoci riešiť v zásade na začiatku konania, keďže ide o základné procesné podmienky určujúce rozhodujúci orgán.“
+  >
+  > „Keďže vykonávanie procesných úkonov po začatí konania v správnom súdnictve nie je spôsobilé založiť miestnu príslušnosť pôvodne miestne nepríslušného správneho súdu, na rozhodnutie a prejednanie predmetnej veci je miestne príslušný Krajský súd v Trnave.“
+  *Poznámka:* Rozhodnutie pochádza z obdobia pred zriadením správnych súdov (1. 6. 2023), keď správne súdnictvo vykonávali krajské súdy.
+- *NSS SR* [1Spp/3/2022](https://obcan.justice.sk/content/public/item/bc4123d5-c17c-4edf-bb52-1a2694d82138) — 28. 6. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Spp-3-2022.md)
+  > „Jedine na základe určitého a jednoznačného vymedzenia predmetu podania - žaloby je totiž následne možné stanoviť príslušnosť správneho súdu na jej prejednanie vrátane miestnej príslušnosti v zmysle § 13 SSP.“
 
 ### § 15 — Kauzálna príslušnosť v hospodárskej súťaži, pri jadrových udalostiach a inšpekciách
 

@@ -159,6 +159,13 @@ Tretí odsek zvýrazňuje osobitnú argumentačnú záťaž súdu vtedy, keď sa
 
 Ustanovenie sleduje procesnú hospodárnosť pri opakujúcich sa (sériových) žalobách toho istého žalobcu v totožnej veci — súd nie je povinný znova rozvádzať celú argumentáciu, ale môže sa odkázať na skorší (totožný) rozsudok, prípadne jeho dôvody len stručne zhrnúť. Ide o reakciu na prax, keď jeden žalobca podáva viacero žalôb s identickým skutkovým a právnym základom (napríklad v hromadných alebo opakovane sa vyskytujúcich veciach), kde by opakované rozpisovanie tej istej argumentácie predstavovalo neúčelnú záťaž na súdnu kapacitu bez pridanej hodnoty pre účastníkov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/35/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-35-2025.md)
+  > „kasačný súd zastáva názor, že odlišnosť napadnutého rozsudku a rozsudku, na ktorý správny súd odkázal, je v danom prípade prihliadnuc na vyššie uvedené len technickou odlišnosťou. Nejde teda o takú zásadnú odlišnosť, ktorá by si vyžadovala osobitnú argumentáciu správneho súdu a vo vzťahu ku ktorej by bolo možné konštatovať, že napadnutý rozsudok a rozsudok, na ktorý správny súd odkázal, nie sú obdobné, a teda … ani dostatočne odôvodnené.“
+- *NSS SR* [8Sfk/14/2025](https://obcan.justice.sk/content/public/item/716147ec-0294-44e8-b2e9-c7e116e111bd) — 28. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-14-2025.md)
+  > „S ohľadom na vyššie uvedené sa kasačný súd preto stotožňuje so sťažovateľom, že napadnutý rozsudok správneho súdu je nedostatočne odôvodnený, keď správny súd nesprávne aplikoval … a odkázal na rozsudok správneho súdu, ktorý neposkytuje odpovede na zásadné žalobné námietky týkajúce sa všetkých spochybnených obchodov s jednotlivými dodávateľmi. Nesprávnym postupom podľa § 140 SSP tak správny súd nedostatočne odôvodnil napadnutý rozsudok, čím porušil procesné práva sťažovateľa v miere zasahujúcej do jeho práva na spravodlivý proces.“
+
 ### § 141 — Podpisovanie rozsudku
 
 > **§ 141**

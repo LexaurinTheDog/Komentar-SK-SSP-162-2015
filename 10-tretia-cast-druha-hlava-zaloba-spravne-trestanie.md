@@ -46,6 +46,11 @@ Písmená c) a d) vytvárajú prieťah medzi verejnoprávnou zodpovednosťou za 
 
 Písmeno e) zakladá ex offo prieskum toho, či druh a výška uloženej sankcie nevybočili z medzí správnej úvahy orgánu verejnej správy — teda či nedošlo k zneužitiu alebo prekročeniu diskrečnej právomoci pri určovaní trestu. Táto výnimka úzko súvisí s inštitútom sankčnej moderácie podľa § 198, keďže vytvára procesný predpoklad pre to, aby súd mohol sankciu následne zmeniť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/15/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-15-2025.md)
+  > „jednou zo základných zásad trestného konania je zásada ne bis in idem (čl. 50 ods. 5 Ústavy a § 2 ods. 8 zákona č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov). Podstatou tejto zásady je to, aby tá istá osoba nebola za ten istý skutok viackrát trestaná. Ide pritom o zásadu, ktorú, resp. dodržanie ktorej musia tak správny ako aj kasačný súd vo veciach správneho trestania skúmať z úradnej povinnosti“
+
 ### § 196 — Informačná povinnosť súdu pri zistení vád nad rámec žalobných bodov
 
 > **§ 196**

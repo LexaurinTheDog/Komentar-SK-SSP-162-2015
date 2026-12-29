@@ -20,6 +20,17 @@ Formulácia „ak tento zákon neustanovuje inak" naznačuje, že v osobitných 
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/114/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-114-2025.md)
+  > „To, že správny súd takúto žalobu vylúčil na samostatné konanie, je len vecou vedenia konania, ktoré určuje správny súd. Aj po vylúčení veci na samostatné konanie má však súd povinnosť vyhodnotiť, či sú splnené procesné podmienky v zmysle … Odmietnutie žaloby v prípade ich nesplnenia nie je odňatím práva na súdnu ochranu v zmysle čl. 46 ods. 1 Ústavy SR alebo čl. 6 ods. 1 Dohovoru o ochrane ľudských práv a základných slobôd, pretože právo na súdnu ochranu je realizované osobitnými zákonmi (čl. 46 ods. 4 Ústavy) a práve SSP ako osobitný zákon ustanovuje podmienky, za ktorých možno žalobu vecne prejednať.“
+- *NSS SR* [8Sfk/28/2025](https://obcan.justice.sk/content/public/item/a3646d1e-11d8-496a-ac0f-cf1b00f1d1df) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-28-2025.md)
+  > „procesná subjektivita je jednou zo základných procesných podmienok pre správne súdne konanie (§ 97 v spojení s § 35 ods. 1 SSP). Nedostatok procesnej subjektivity z dôvodu zániku právnickej osoby bez právneho nástupcu je neodstrániteľnou vadou konania“
+  >
+  > „Iný prístup by znamenal, že v kasačnom konaní by nikdy nebolo možné zohľadniť obnovenie právnej subjektivity sťažovateľky v správnom súdnom konaní z dôvodu povolenia dodatočnej likvidácie po rozhodnutí správneho súdu, pričom na túto situáciu, ktorá môže nastať v správnom súdnom konaní, nereflektuje ani právna úprava žaloby na obnovu konania (§ 472 a nasl. SSP).“
+- *NSS SR* [4Svk/35/2025](https://obcan.justice.sk/content/public/item/14f2ed80-c95d-4b97-98d1-d0dc2af0d5db) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-35-2025.md)
+  > „Z dikcie vyššie citovaného ustanovenia § 49 je zrejmé, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou, ktorá vyplýva z povahy správneho súdnictva, keďže sa … v ňom preskúmava zákonnosť rozhodnutí alebo opatrení orgánov verejnej správy a riešia sa prevažne právne otázky.“
+
 ### § 98 — Odmietnutie žaloby
 
 > **§ 98**
@@ -118,6 +129,19 @@ Fakultatívne dôvody podľa odseku 2 dávajú súdu širšiu diskréciu. Písme
 Odsek 3 upravuje procesné dôsledky prerušenia – zastavenie plynutia lehôt a nevykonávanie procesných úkonov počas prerušenia. Zásadná je aj úprava obnovenia konania: predseda senátu rozhodne o pokračovaní v konaní aj bez návrhu (teda z úradnej povinnosti), akonáhle odpadne prekážka alebo uplynie doba, na ktorú bolo konanie prerušené, pričom lehoty začínajú plynúť odznova (nie pokračovaním v pôvodne bežiacich lehotách).
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/92/2025](https://obcan.justice.sk/content/public/item/23586b79-45e3-4112-906b-d5ef406e9ce1) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-92-2025.md)
+  > „V tejto súvislosti kasačný súd zdôrazňuje, že predpokladom postupu podľa … je skutočnosť, že správny súd dospeje pred rozhodnutím vo veci k záveru, že sú splnené podmienky na konanie o súlade právnych predpisov. Správny súd však k takémuto záveru nedospel, hoci sa uvedenými úvahami (keďže tieto podnecoval žalobca už v správnej žalobe) zaoberal.“
+- *NSS SR* [2Sfk/37/2025](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3) — 25. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-37-2025.md)
+  > „Keďže Súdny dvor už v tomto ohľade rozhodol, pričom jeho závery sú bez pochybností jasné a zrejmé, kasačný súd, pretože za týchto okolností nebol povinný obrátiť sa naň, nepredkladal tomuto prejudiciálne otázky. Nepristúpil preto k prerušeniu konania podľa § 100 ods. 1 písm. c) SSP.“
+  >
+  > „Kasačný súd, pretože nevzhliadol dôvody na prerušenie konania v intenciách … rozhodol v súlade s § 25 SSP v spojení s § 162 ods. 2 CSP tak, že návrh na prerušenie kasačného konania zamietol.“
+- *NSS SR* [7Ssk/84/2025](https://obcan.justice.sk/content/public/item/3e394de3-f65f-4a7d-acaa-0c77968beb23) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-84-2025.md)
+  > „Za týchto skutkových okolností sa kasačný súd stotožnil s názorom žalobcu, že v danom prípade je správny taký postup správneho súdu, že prejedná vec bez prerušenia konania s prihliadnutím na skutkový stav, ktorý tu bol v čase vydania preskúmavaného rozhodnutia.“
+  >
+  > „Kasačný súd teda konštatuje, že neboli splnené podmienky na prerušenie súdneho konania podľa … pretože konanie, ktoré prebieha na Správnom súde v Bratislave nerieši otázku, ktorá by mohla mať význam pre rozhodnutie správneho súdu.“
 
 ### § 101 — Uspokojenie žalobcu
 

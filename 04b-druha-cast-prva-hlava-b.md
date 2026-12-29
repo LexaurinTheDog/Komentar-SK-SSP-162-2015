@@ -113,6 +113,13 @@ Pre podania vo veci samej platí prísnejší formálny režim odstraňovania v�
 
 Ak sa vada v určenej lehote neodstráni, správny súd podanie uznesením odmietne; výnimkou je situácia, keď napriek pretrvávajúcemu nedostatku možno v konaní pokračovať — vtedy sa k odmietnutiu nepristúpi a vada sa toleruje. Tento mechanizmus chráni právo na prístup k súdu tým, že odmietnutie podania vo veci samej je podmienené predchádzajúcim poučením a poskytnutím reálnej možnosti nápravy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/29/2024](https://obcan.justice.sk/content/public/item/df1cbfd4-8d7e-4200-86fe-f3b26b2f297f) — 29. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-29-2024.md)
+  > „Pre odmietnutie podania podľa predmetného ustanovenia musia byť naplnené tri predpoklady: (i) výzva správneho súdu na doplnenie alebo opravu podania, (ii) absencia doplnenia alebo opravy podania a (iii) neexistencia nedostatku, pre ktorý je možné pokračovať v konaní aj bez doplnenia alebo opravy podania.“
+  >
+  > „V tejto súvislosti kasačný súd upriamuje pozornosť na to, že posudzovanie náležitostí procesných úkonov účastníkov konania nemôže podliehať prílišnému formalizmu, aby neboli porušené ich základné práva (podobne napr. nález Ústavného súdu Slovenskej republiky, sp. zn. IV. ÚS 192/08, z 28. augusta 2008).“
+
 ### § 60
 
 > **§ 60**

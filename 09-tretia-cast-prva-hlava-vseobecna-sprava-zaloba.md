@@ -129,6 +129,13 @@ Pre prokurátora (odsek 2) plynie lehota od právoplatnosti rozhodnutia orgánu 
 
 Odsek 4 vylučuje akékoľvek odpustenie zmeškania tejto lehoty. Ide o kogentné pravidlo, ktoré zdôrazňuje význam lehoty na podanie žaloby pre právnu istotu — po jej márnom uplynutí sa rozhodnutie alebo opatrenie stáva nenapadnuteľným prostredníctvom všeobecnej správnej žaloby bez ohľadu na dôvody zmeškania, čo je odlišné od bežného procesného režimu, kde zmeškanie lehoty možno za istých okolností odpustiť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/7/2024](https://obcan.justice.sk/content/public/item/ccc33acc-9021-40fb-8b99-1a90c1749253) — 30. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-19SVs-7-2024.md)
+  > „V tejto súvislosti - ako svoje principiálne východisko - veľký senát konštatuje, že ustanovenie … považuje za jednoznačné. Nesporne z neho vyplýva všeobecná požiadavka formulovaná zákonodarcom tak, že zainteresovaná verejnosť musí správnu žalobu podať v lehote dvoch mesiacov od právoplatnosti rozhodnutia orgánu verejnej správy. Je nepochybné, že predmetné zákonné ustanovenie neobsahuje žiadny vnútorný diferenciačný prvok, ktorý by mal viesť k rozlišovaniu procesných situácií podľa toho, či zainteresovaná verejnosť bola alebo nebola účastníkom administratívneho konania, v ktorom došlo k vydaniu rozhodnutia, proti ktorému správna žaloba smeruje.“
+- *NSS SR* [2Svk/2/2025](https://obcan.justice.sk/content/public/item/fd17991a-2392-4a66-81b6-4deb6991343a) — 22. 8. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-2-2025.md)
+  > „Preto bolo možné a nutné žalobcu (ako aj sťažovateľa) považovať za zainteresovanú (dotknutú) verejnosť chrániacu verejný záujem na životnom prostredí a v takomto kontexte aj posúdiť včasnosť podania správnej žaloby, a to podľa § 181 ods. 3 SSP. 49. Pokiaľ teda správny súd posudzoval včasnosť žaloby žalobcu podľa … a ako oneskorene podanú ju odmietol, rozhodol na základe nesprávneho právneho posúdenia veci.“
+
 ### § 182 — Náležitosti správnej žaloby
 
 > **§ 182**
@@ -191,6 +198,15 @@ Odsek 2 upravuje prílohy žaloby. Písmeno a) sa týka plnomocenstva udeleného
 Ustanovenie časovo obmedzuje možnosť dodatočnej dispozície žalobcu s obsahom žaloby. Rozšírenie žaloby (napr. o ďalší žalobný návrh) alebo jej doplnenie o nové žalobné body je prípustné len v rámci lehoty ustanovenej na podanie žaloby podľa § 181. Po uplynutí tejto lehoty teda žalobca už nemôže žalobu rozširovať ani dopĺňať o nové dôvody nezákonnosti, ktoré v pôvodnej žalobe neuviedol.
 
 Toto pravidlo nadväzuje na koncentráciu žalobných bodov už pri podaní žaloby (§ 182 ods. 1 písm. e) a sleduje rovnaký účel ako vylúčenie odpustenia zmeškania lehoty podľa § 181 ods. 4 — zabezpečiť, aby predmet súdneho prieskumu (vymedzený žalobnými bodmi a žalobným návrhom) bol postavený najisto v primeranom čase a aby sa konanie o žalobe nemohlo donekonečna rozširovať o nové okruhy nezákonnosti uplatňované po lehote.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/32/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-32-2024.md)
+  > „Lehota, ktorá bola stanovená Krajským súdom v Bratislave na odstránenie vád podania podľa § 59 ods. 1 v spojení s 58 ods. 2 SSP v žiadnom prípade nemôže prelomiť koncentračnú zásadu vo vzťahu k špecifikácii žalobných bodov, ktorá vyplýva zo zákonných ustanovení § 183 SSP v spojitosti s § 181 ods. 1 a 4 SSP. V prípade, žeby tomu tak bolo, subjekty legitimované podať správne žaloby by si podávaním tzv. bianko správnych žalôb bez akéhokoľvek vymedzenia žalobných … bodov a ich dopĺňaním až na základe výzvy súdu mohli vo svojej podstate umelo predlžovať lehotu na podanie správnej žaloby, čím by sa obchádzal účel zákonných ustanovení § 183 SSP a § 181 ods. 1 a 4 SSP.“
+- *NSS SR* [5Svk/33/2024](https://obcan.justice.sk/content/public/item/9f68e2cd-4ab5-4892-a40e-71d0f41f5e9d) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-33-2024.md)
+  > „Postup správneho súdu podľa § 191 ods. 3 SSP (zrušenie aj rozhodnutia orgánu verejnej správy nižšieho stupňa) je tak možný iba na návrh žalobcu. Potreba výslovného návrhu na zrušenie skôr vydaného rozhodnutia alebo opatrenia zvýrazňuje v správnom súdnictve bezvýnimočne uplatňovaný dispozičný princíp.“
+  >
+  > „Sťažnostnú námietku sťažovateľa podľa … ktorou namietol zrušenie prvostupňového rozhodnutia bez návrhu (§ 191 ods. 3 SSP) podaného v lehote na podanie správnej žaloby (§ 183 SSP), preto kasačný súd vyhodnotil ako dôvodnú.“
 
 ### § 184 — Odkladný účinok správnej žaloby (základné pravidlo)
 

@@ -38,6 +38,17 @@ Odsek 6 zakotvuje subsidiaritu — všeobecná úprava správnej žaloby (druhá
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sak/4/2025](https://obcan.justice.sk/content/public/item/2cf1486b-b1ac-4f14-a399-b34048f62fd5) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-4-2025.md)
+  > „Najvyšší správny súd konštatuje, že právna norma vyjadrená v ustanovení … nie je normou prikazujúcou, teda neukladá správnemu súdu povinnosť zrušiť preskúmavané rozhodnutie. Táto norma dáva správnemu súdu možnosť posúdiť okolnosti veci a pokiaľ tento na základe vlastnej diskrécie dospeje k záveru o ich podstatnej zmene, dáva mu možnosť preskúmavané rozhodnutie zrušiť.“
+- *NSS SR* [1Sak/5/2025](https://obcan.justice.sk/content/public/item/8cd20998-db21-4fec-b6b7-984e67ab6752) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sak-5-2025.md)
+  > „Kasačný súd poukazuje na to, že v prípade ak rozhodnutie orgánu verejnej správy alebo opatrenie orgánu verejnej správy v konaní o správnej žalobe vo veci azylu bolo zrušené z dôvodu, že od jeho vydania sa podstatne zmenili okolnosti veci (§206 ods. 5 SSP), zákon v ustanovení § 167 ods. 3 písm. b) SSP zakotvuje možnosť nepriznať celkom alebo sčasti náhradu trov konania.“
+  >
+  > „Žalobkyni nemusel tak súd priznať náhradu trov konania napriek tomu, že bola v konaní úspešná, pretože zrušenie rozhodnutia orgánu verejnej správy záviselo od objektívnej skutočnosti a to od objektívnej zmeny okolností veci, ktoré žalovaný v čase rozhodnutia nemohol zohľadniť.“
+- *NSS SR* [2Sak/2/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sak-2-2025.md)
+  > „To však nie je v nijakom ohľade v rozpore so záverom kasačného súdu, že výrok žalovaného o zákaze vstupu je možné preskúmať v 2-mesačnej lehote podľa ustanovení o všeobecnej správnej žalobe (§ 181 SSP), keďže ide o výrok oddeliteľný od výroku o samotnom administratívnom vyhostení, pre preskúmanie ktorého platí osobitná skrátená lehota podľa § 235 SSP“
+
 ## Prvý diel — Konanie vo veciach azylu
 
 ### § 207 — Predmet žaloby

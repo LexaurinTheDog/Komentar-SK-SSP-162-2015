@@ -289,6 +289,17 @@ Mimo prípadov zákonného odkladného účinku podľa § 446 ods. 2 môže kasa
 
 Odsek 2 opisuje účinky nastúpenia odkladného účinku — či už zo zákona, alebo na základe rozhodnutia kasačného súdu: účinky napadnutého rozhodnutia sa pozastavujú až do právoplatného rozhodnutia o kasačnej sťažnosti a rozhodnutie nemôže byť podkladom pre vydanie nadväzujúcich rozhodnutí alebo opatrení iných orgánov verejnej moci. Na procesný postup pri rozhodovaní o odkladnom účinku sa primerane použijú ustanovenia § 186 až 189 (upravujúce odkladný účinok žaloby), s výnimkou lehôt podľa § 187 ods. 1 a 3, ktoré sa v konaní o kasačnej sťažnosti neuplatnia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/32/2026](https://obcan.justice.sk/content/public/item/601798f8-b7e0-4394-a85c-476a626b50e5) — 28. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-32-2026.md)
+  > „Na záver kasačný súd dodáva, že § 447 ods. 1 SSP nepredpokladá, aby sa pri rozhodovaní o odkladnom účinku skúmala šanca kasačnej sťažnosti na úspech. V dôsledku toho kasačný súd o jeho priznaní rozhoduje bez toho, aby sa zaoberal dôvodmi samotnej kasačnej sťažnosti alebo vecnou správnosťou či nesprávnosťou napadnutého rozsudku správneho súdu. Tieto otázky budú predmetom rozhodovania vo veci samej.“
+- *NSS SR* [2Sfk/9/2025](https://obcan.justice.sk/content/public/item/43107c4d-bb50-4f9c-8604-c98e97d09f33) — 22. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-9-2025.md)
+  > „V zmysle § 447 ods. 1 SSP je jedným z dôvodov pre priznanie odkladného účinku kasačnej sťažnosti hrozba závažnej ujmy, ktorá musí byť priama a teda nesmie ísť len o hypotetickú možnosť (uznesenie kasačného súdu sp. zn. 2Sak/2/2023 z 27. marca 2023, bod 8). Hrozba závažnej ujmy musí byť taktiež zo strany účastníka konania, ktorý priznanie odkladného účinku kasačnej sťažnosti navrhuje, tvrdená a preukázaná.“
+  >
+  > „Odkladný účinok kasačnej sťažnosti nemá dosah na vykonateľnosť prvostupňového rozhodnutia, ktorou žalobca odôvodnil svoj návrh a hroziacu závažnú ujmu.“
+- *NSS SR* [4Svk/26/2024](https://obcan.justice.sk/content/public/item/5975bc33-b83a-4fe9-bc27-f72a5955f35d) — 11. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-26-2024.md)
+  > „Kasačný súd naviac dodáva, že ustanovenie … mu neukladá povinnosť priznať odkladný účinok, ale len diskrečnú právomoc založenú na úvahe kasačného súdu, či zistí také závažné skutočnosti, ktoré by jeho priznanie odôvodňovali. Tu je potom potrebné zároveň doplniť, že keďže ide o návrhové konanie, bremeno preukázania toho, že okolnosti odôvodňujúce vyhovenie predmetnému návrhu zo strany súd, sú v skutočnosti na účastníkovi konania, ktorý o takýto úkon žiada.“
+
 ### § 448 — Účastníci konania o kasačnej sťažnosti
 
 > **Účastníci konania**
@@ -649,6 +660,13 @@ Kľúčovú zjednocujúcu funkciu vyjadruje odsek 3 — právny názor vyjadren�
 Veľký senát má tiež možnosť vyžiadať si stanovisko generálneho prokurátora, ak considered za potrebné, avšak len za predpokladu, že prokurátor sťažnosť sám nepodal a ani sa inak v konaní pred správnym súdom procesne neangažoval (odsek 4) — ide o zachovanie objektivity a vylúčenie situácie, keď by prokurátor vyjadroval stanovisko k veci, v ktorej je už procesnou stranou.
 
 Odsek 5 upravuje dve možné formy rozhodnutia veľkého senátu: buď rozhodne meritórne spôsobom podľa § 459 až 462 (teda ako klasický kasačný súd), alebo vydá uznesenie, ktorým rozhodne len o rozhodujúcej právnej otázke a vec postúpi späť senátu, ktorý mu ju postúpil alebo predložil, aby o kasačnej sťažnosti rozhodol sám s viazanosťou právnym názorom veľkého senátu (odsek 6). Ak podmienky na postúpenie neboli splnené, veľký senát vec vráti pôvodnému senátu bez meritórneho vyjadrenia (odsek 7).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/8/2024](https://obcan.justice.sk/content/public/item/7a7d24a7-bd34-4128-bbb5-4c874081183f) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-19SVs-8-2024.md)
+  > „Veľký senát zároveň považoval za dostatočné rozhodnúť podľa § 466 ods. 5 písm. b) SSP len o samotnej (prvej) právnej otázke, ktorá je rozhodujúca pre posúdenie veci a postúpil vec senátu 2S, ktorý mu vec pôvodne postúpil. Tento senát následne na základe záverov veľkého senátu a v rozsahu sťažnostných bodov rozhodne o kasačnej sťažnosti sťažovateľa“
+- *NSS SR* [6Ssk/16/2024](https://obcan.justice.sk/content/public/item/3c2100bb-997d-424d-aa71-b744eb75dc69) — 30. 1. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-16-2024.md)
+  > „Najvyšší správny súd, viazaný záväzným právnym názorom veľkého senátu (§ 466 ods. 3 SSP), aplikoval jeho závery na prejednávanú vec, pričom dospel k záveru, že právne posúdenie preskúmavanej veci správnym súdom je správne a súladné so zákonom.“
 
 ### § 467 — Trovy kasačného konania
 

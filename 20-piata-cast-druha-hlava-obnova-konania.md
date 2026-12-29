@@ -303,6 +303,11 @@ Odsek 2 chráni nadobudnuté procesné účinky úkonov vykonaných pred účinn
 
 Na rozdiel od základného pravidla v § 491 ods. 1 zákon tu pre vymedzené kategórie konaní — konania podľa tretej hlavy piatej časti OSP a odvolacie konania — zakotvuje dokončenie podľa doterajších (predchádzajúcich) predpisov, nie podľa SSP. Ide o výnimku odôvodnenú potrebou zachovať procesnú kontinuitu v už prebiehajúcich konaniach, ktoré boli koncipované podľa inej procesnej úpravy (napr. odvolacie, nie kasačné konanie). Rovnaký princíp kontinuity sa uplatňuje aj na plynutie odvolacích lehôt začatých pred účinnosťou zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/62/2024](https://obcan.justice.sk/content/public/item/bd593bc1-7acd-489e-9d46-978e0ec83ab1) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-62-2024.md)
+  > „Napadnutý rozsudok správneho súdu bol vydaný v konaní o opravnom prostriedku podľa tretej hlavy piatej časti (§ 250l až 250s) OSP, ktoré sa začalo podaním opravného prostriedku dňa 20. júna 2014, teda pred 1. júlom 2016. Podľa … sa konania podľa tretej hlavy piatej časti OSP začaté predo dňom nadobudnutia účinnosti SSP dokončia podľa doterajších predpisov, teda podľa OSP.“
+
 ### § 493 — Kompetenčné konflikty
 
 > **§ 493**

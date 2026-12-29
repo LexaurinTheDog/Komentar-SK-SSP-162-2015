@@ -167,6 +167,15 @@ Toto ustanovenie zmierňuje tvrdosť pravidla § 170 v situáciách, keď k odmi
 
 Odsek 2 rieši užšiu, ale príbuznú situáciu – zodpovednosť za tie trovy, ktoré vznikli v dôsledku procesného zavinenia účastníka a ktoré by inak (bez tohto zavinenia) vôbec nevznikli. Ide teda o osobitný prípad zavinenej zodpovednosti za konkrétne, príčinne súvisiace trovy, nezávisle od celkového výsledku konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/11/2025](https://obcan.justice.sk/content/public/item/7a2a5cec-c426-4e15-bb05-68db6848b57e) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-11-2025.md)
+  > „Kasačný súd v uvedenej právnej veci uvádza, že súd pri rozhodovaní o trovách konania pri odmietnutí správnej žaloby musí najprv posúdiť, či nie sú splnené zákonné podmienky na použitie … teda či nejde o uvedenú výnimku, a len v prípade, že to tak nie je, rozhodne o trovách konania podľa § 170 písm. a) SSP. Ustanovenie § 171 ods. 1 SSP predpokladá zavinenie niektorého z účastníkov konania pri odmietnutí žaloby, pričom zavinenie môže byť na strane žalobcu aj žalovaného. Právna úprava obsiahnutá v § 171 SSP, ktorá zakladá zásadu procesnej zodpovednosti za zavinenie, znamená, že trovy je povinný platiť ten z účastníkov, ktorý zavinil, že vznikli. Ustanovenie § 171 ods. 1 SSP je vo vzťahu k § 170 písm. a) SSP špeciálnou právnou úpravou a zakladá tak výnimku z uplatňovania všeobecnej záujmovej zásady pri priznávaní nároku na náhradu trov konania.“
+- *NSS SR* [8Svk/40/2025](https://obcan.justice.sk/content/public/item/0a1b0815-42c3-4903-a679-6412d6edd420) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-40-2025.md)
+  > „Ak by platilo správnym súdom uvedené, argumentačnou metódou ad absurdum by bolo možné dospieť, že každé odmietnutie správnej žaloby je dôvodom pre aplikáciu § 171 SSP, ktoré má byť o. i. len výnimočným javom. Takýto výklad je pritom aj v priamom v rozpore so zmyslom ustanovenia § 170 SSP. Inak povedané, samotná existencia ustanovenia § 170 SSP ako všeobecného pravidla priamo vylučuje, aby bez ďalšieho bolo pri odmietnutí správnej žaloby použité automaticky ustanovenie § 171 SSP.“
+- *NSS SR* [5Shk/3/2025](https://obcan.justice.sk/content/public/item/adfe46cb-3ba6-4dd9-9d4e-38ff9ae1b0f6) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Shk-3-2025.md)
+  > „Uvedený § 171 SSP nemôže byť vykladaný izolovane, ale vždy v súvislosti s ustanoveniami … zákona, ktoré mu predchádzajú. O povinnosti nahradiť žalobcom trovy konania ostatným účastníkom konania je možné rozhodnúť, len ak sú splnené podmienky, za ktorých je možné im ich priznať.“
+
 ### § 172 — Svedočné a znalečné
 
 > **§ 172**

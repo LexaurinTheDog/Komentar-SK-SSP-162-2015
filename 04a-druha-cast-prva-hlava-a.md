@@ -59,6 +59,17 @@ Odseky 2 a 3 vymedzujú hranice súdneho prieskumu vo vzťahu k správnej úvahe
 
 Oba odseky zároveň vyhradzujú, že týmto obmedzením prieskumu nie sú dotknuté osobitné ustanovenia § 192, 198 a § 230 ods. 1 písm. b) a ods. 2 písm. a) — tie upravujú osobitné druhy konania (mimo rozsahu tejto slice textu), v ktorých zákon z uvedeného obmedzeného rozsahu prieskumu výslovne pripúšťa výnimky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/50/2025](https://obcan.justice.sk/content/public/item/bffaa4d1-00e5-42bd-98b4-007406c18b0b) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Svk-50-2025.md)
+  > „K otázke aplikácie § 27 ods. 1 SSP, teda k súdnemu prieskumu tzv. podkladových rozhodnutí, kasačný súd uvádza, že za skôr vydané rozhodnutie alebo opatrenie orgánu verejnej správy sa podľa … považuje také rozhodnutie alebo opatrenie, z ktorého vychádza žalobou napadnuté rozhodnutie alebo opatrenie, ktoré (i) je pre žalobou napadnuté rozhodnutie alebo opatrenie záväzné, (ii) z ktorého vychádza žalobou napadnuté rozhodnutie alebo opatrenie, a (iii) ktoré nie je samostatne správnym súdom preskúmateľné, pričom uvedené podmienky musia byť splnené kumulatívne“
+  >
+  > „Uznesenie obecného zastupiteľstva teda nespĺňa ani ďalšiu z podmienok postupu podľa … keď je spôsobilé byť samostatným predmetom súdneho prieskumu.“
+- *NSS SR* [6Ssk/76/2025](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-76-2025.md)
+  > „Ak osobitná právna úprava (zákon č. 281/2015 Z. z.) v spojení s režimom SSP vylučuje preskúmanie personálneho rozkazu o zamietnutí žiadosti o vymenovanie do stálej štátnej služby, správny súd nemôže túto výluku prekonať incidenčným prieskumom podľa § 27 ods. 1 SSP.“
+  >
+  > „Inak povedané, podmienku uvedenú v § 27 ods. 1 SSP spočívajúcu v tom, že ide o skôr vydané rozhodnutie, ktoré nebolo samostatne preskúmateľné súdom, nemožno vykladať extenzívne tak, že by umožňovala obchádzať explicitnú zákonnú výluku súdneho prieskumu.“
+
 ### § 28 — Odmietnutie šikanóznej žaloby a sankcionovanie zneužitia procesných práv
 
 > **§ 28**
