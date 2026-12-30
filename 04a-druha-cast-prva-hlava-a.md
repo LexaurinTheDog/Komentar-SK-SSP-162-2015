@@ -170,6 +170,13 @@ Odseky 4 a 5 modifikujú okruh ďalších účastníkov pre osobitnú situáciu 
 
 Odsek 6 dáva účastníkom podľa odseku 3 písm. a) a b) možnosť výslovne sa vzdať svojho účastníctva, a to buď ústne do zápisnice na pojednávaní, alebo písomne s osvedčením pravosti podpisu či so zaručeným elektronickým podpisom — ide o dispozitívny prvok umožňujúci osobám, ktoré nemajú záujem aktívne vystupovať v konaní, formálne z neho vystúpiť pri zachovaní požiadavky na kvalifikovanú (a teda overiteľnú) formu takéhoto úkonu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/2/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 5. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-2-2022.md)
+  > „V prvom rade uvádza, že v momente, kedy došlo k prevodu hmotných práv zo žalobkyne na opomenutého účastníka, prešla naňho aj procesná žalobná legitimácia, avšak ako bolo uvedené v bode 14, sám nemohol vstúpiť do konania na miesto žalobkyne, ale len na jej návrh podľa § 80 ods. 1 CSP. Ak teda pôvodná účastníčka administratívneho konania, od ktorej opomenutý sťažovateľ nadobudol hmotné právo, bola v procesnom postavení žalobkyne, aj on mohol byť iba v rovnakej procesnej pozícii. Preto neprichádza do úvahy, aby vystupoval ako ďalší účastník.“
+  >
+  > „O účastníctvo spojené s nerozlučným spoločenstvom pôjde vtedy, ak účastníctvo v správnom súdnom konaní nebude vyplývať z titulu účastníctva v administratívnom konaní.“
+
 ### § 33 — Pribratie opomenutého účastníka
 
 > **§ 33**
@@ -207,6 +214,13 @@ Odsek 2 z povahy spoločenstva žalobcov vyvodzuje procesný dôsledok — dispo
 Odsek 1 vymedzuje okruh subjektov s procesnou subjektivitou (spôsobilosťou byť účastníkom konania) — okrem klasických nositeľov spôsobilosti mať práva a povinnosti (fyzické a právnické osoby) ju priznáva aj orgánu verejnej správy (ktorý inak v civilnoprávnom zmysle právnu subjektivitu mať nemusí) a napokon každému, komu ju priznáva osobitný zákon — táto posledná kategória umožňuje vystupovať v konaní aj útvarom bez právnej subjektivity, ak tak ustanovuje zákon.
 
 Odsek 2 upravuje procesnú spôsobilosť (spôsobilosť samostatne konať pred súdom) — tá je pri fyzických a právnických osobách odvodená od rozsahu ich spôsobilosti na právne úkony podľa hmotného práva, kým orgán verejnej správy má procesnú spôsobilosť vždy v plnom rozsahu bez ohľadu na to, či má právnu subjektivitu. Táto úprava nadväzuje na § 36 a nasl., ktoré riešia postup pri nedostatku procesnej spôsobilosti fyzickej osoby.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/57/2025](https://obcan.justice.sk/content/public/item/9a218cc2-4a7d-423e-a7a0-d69111fa22b1) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-57-2025.md)
+  > „Z hľadiska správneho súdneho konania a nadväzujúceho kasačného konania je však podstatné, či orgán, ktorý je označený za žalovaného, je orgánom verejnej správy (§ 4 SSP) a či disponuje procesnou subjektivitou a spôsobilosťou podľa § 35 ods. 1 a 2 SSP. Tzv. administratívna procesná subjektivita v správnom súdnom konaní predstavuje výnimku z inak jej všeobecnej korelácie s právnou subjektivitou, pretože je odvodená od pôsobnosti a právomoci orgánu verejnej správy konať a rozhodovať v administratívnom konaní.“
+- *NSS SR* [1Sfk/40/2024](https://obcan.justice.sk/content/public/item/9f83b2f8-1431-45ce-8e10-ec69a0822e9e) — 26. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-40-2024.md)
+  > „Na základe vyššie uvedeného kasačný súd dospel k záveru, že sťažovateľ ako jeden z účastníkov konania stratil procesnú subjektivitu v zmysle § 35 ods. 1 SSP a contrario, resp. zanikol bez právneho nástupcu skôr, ako sa konanie právoplatne skončilo. Keďže ide o neodstrániteľný nedostatok jednej z procesných podmienok kasačného konania, bez nepretržitého splnenia ktorej nie je možné v konaní ďalej pokračovať, kasačný súd v zmysle § 452 ods. 1 SSP v spojení s § 99 písm. b) SSP a §25 SSP a subsidiárnym použitím § 64 CSP uznesením rozhodol o zastavení kasačného konania bez toho, aby sa ďalej zaoberal dôvodmi kasačnej sťažnosti.“
 
 ### § 36 — Zastúpenie osoby bez procesnej spôsobilosti
 
@@ -445,6 +459,15 @@ Odsek 1 zakotvuje základné pravidlo povinného zastúpenia žalobcu advokátom
 Odsek 2 taxatívne vymenúva štyri okruhy výnimiek z povinného zastúpenia — konania podľa § 23 ods. 2 písm. e) až g) (agenda zverená samosudcovi), konania podľa § 6 ods. 2 písm. b) až e), g), i) a j) (viaceré typové konania mimo štandardnej žaloby proti rozhodnutiu), konanie o správnej žalobe vo veciach slobodného prístupu k informáciám a napokon konania, kde je žalovaným priamo Centrum právnej pomoci (logicky — ak by aj v takom konaní platila povinnosť zastúpenia advokátom, bolo by to v rozpore s samotným účelom tejto inštitúcie, ktorá má práve zabezpečovať prístup k právnej pomoci). Vo všetkých týchto prípadoch teda žalobca môže konať aj sám, bez ohľadu na svoje právnické vzdelanie.
 
 Odsek 3 dopĺňa procesnú flexibilitu substitúciou — advokát zastupujúci žalobcu sa môže dať v konaní zastúpiť iným advokátom (klasický inštitút advokátskej substitúcie), bez toho, aby to zakladalo potrebu nového splnomocnenia od žalobcu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/35/2025](https://obcan.justice.sk/content/public/item/14f2ed80-c95d-4b97-98d1-d0dc2af0d5db) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-35-2025.md)
+  > „Z vyššie citovaného ustanovenia vyplýva, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou v zmysle § 97 SSP, ktorej splnenie musí správny súd vždy vyžadovať, pokiaľ nie je splnená niektorá z výnimiek podľa § 49 ods. 2 SSP.“
+  >
+  > „Zastúpenie advokátom musí byť v prípade každého úkonu žalobcu až do právoplatného skončenia konania, na ktoré sa povinné zastúpenie vzťahuje. Ak dôjde k zániku splnomocnenia počas konania (čo je predmetom preskúmavanej veci), je žalobca povinný zvoliť si advokáta bez zbytočného odkladu. Nezastúpeného žalobcu správny súd poučí a vyzve na odstránenie nedostatku povinného zastúpenia podľa § 49 ods. 1 SSP pod hrozbou zastavenia konania a to s poukazom na ust. § 161 ods. 3 posledná veta CSP v spojení s § 25 SSP. Ak si žalobca napriek výzve a poučeniu správneho súdu nového advokáta nezvolí, správny súd konanie podľa § 99 písm. b) SSP zastaví.“
+- *NSS SR* [5Svk/12/2024](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b) — 11. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Svk-12-2024.md)
+  > „Kasačný súd má taktiež za to, že pokiaľ mal správny súd pochybnosti o splnení procesnej podmienky zastúpenia advokátom v zmysle § 49 ods. 1 SSP, na odstránenie uvedeného nedostatku a na následky jeho neodstránenia mal aplikovať § 161 ods. 3 zákona č. 160/ 2015 Z. z. Civilný sporový poriadok v spojení s § 25 SSP a vo výzve poukázať na potrebu obligatórneho právneho zastúpenia, uviesť dôvody, pre ktoré požaduje doručenie uvedených dokumentov, uviesť, akým spôsobom žiada predmetné dokumenty doložiť a poučiť sťažovateľa o následkoch prípadného nesplnenia si povinnosti uloženej mu predmetnou výzvou.“
 
 ### § 50 — Zastúpenie odborovou organizáciou a inými právnickými osobami
 

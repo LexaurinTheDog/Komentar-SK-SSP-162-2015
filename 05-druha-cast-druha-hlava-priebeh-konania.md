@@ -283,6 +283,15 @@ Odsek 2 potvrdzuje, že mimo týchto dôvodov súd rozhoduje bez pojednávania �
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžk/41/2020](https://obcan.justice.sk/content/public/item/bf281f11-9c34-4066-96f9-2079b09e6f12) — 27. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžk-41-2020.md)
+  > „Zásada audiatur et altera pars (nech je vypočutá aj druhá strana) patrí medzi neopomenuteľné prvky práva na spravodlivý proces.“
+  >
+  > „Pochybenie súdu, keď zrejme omylom odignoroval skutočnosť, že sťažovatelia výslovne žiadali nariadenie pojednávania v zmysle § 107 ods. 1 písm. a) SSP, tak spôsobilo porušenie ich práva na spravodlivý proces.“
+- *NSS SR* [4Svk/7/2023](https://obcan.justice.sk/content/public/item/f1ab090f-d90d-4538-adc9-bcb107b8b333) — 28. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-7-2023.md)
+  > „Navyše pokiaľ sťažovateľ požadoval nariadiť pojednávanie, mal možnosť podľa § 107 ods. 1 písm. a) SSP o nariadenie pojednávania požiadať v správnej žalobe. V opačnom prípade je vecou individuálnej úvahy správneho súdu, či pojednávanie nariadi alebo nie.“
+
 ### § 108 — Príprava a predvolanie na pojednávanie
 
 > **§ 108**

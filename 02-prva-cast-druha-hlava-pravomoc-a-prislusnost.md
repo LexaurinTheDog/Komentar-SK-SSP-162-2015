@@ -100,6 +100,12 @@ Písmená b) a c) vylučujú z prieskumu akty, ktoré nemajú povahu individuál
 
 Kompetenčný spor vzniká, keď je sporné, či vec patrí do právomoci správneho súdnictva, alebo do právomoci všeobecného (civilného, prípadne trestného) súdnictva. Odsek 1 zveruje riešenie takýchto sporov osobitnému kompetenčnému senátu zriadenému podľa Civilného sporového poriadku (160/2015 Z. z.) — ide o medziinštitucionálny mechanizmus prekonávajúci hranicu medzi dvoma vetvami súdnej sústavy. Odsek 2 stanovuje výnimku pre najcitlivejší prípad — spor medzi najvyšším správnym súdom a Najvyšším súdom Slovenskej republiky, teda medzi dvoma najvyššími súdnymi inštanciami; taký spor už neprináleží kompetenčnému senátu, ale ústavnému súdu ako orgánu stojacemu mimo a nad oboma súdnymi vetvami.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1KO/30/2020](https://obcan.justice.sk/content/public/item/7bb8d94f-6bf5-4019-ba83-349528f3456c) — 25. 5. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1KO-30-2020.md)
+  > „Z ustanovenia § 8 Správneho súdneho poriadku vyplýva, že kompetenčným sporom je spor o vecnú príslušnosť medzi súdom, rozhodujúcim v civilnom súdnom konaní a súdom, rozhodujúcim v správnom súdnom konaní. Stranami kompetenčného sporu podľa ustanovenia § 8 Správneho súdneho poriadku (sporu o vecnú príslušnosť) sú potom súdy. Na strane jednej vždy správny súd a na druhej civilný súd.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého kompetenčné spory rozhodoval kompetenčný senát Najvyššieho súdu SR; aktuálne znenie odkazuje na kompetenčný senát podľa § 11 CSP a spory medzi najvyšším správnym súdom a Najvyšším súdom SR zveruje ústavnému súdu.
+
 ### § 9 — Príslušnosť
 
 > **§ 9**

@@ -18,6 +18,11 @@
 >
 > „Vo veci sp. zn. 8Svk/16/2025 síce Úrad neprodukoval (na rozdiel od súdenej veci) žiadnu argumentačnú bázu, prečo sa považuje za orgán oprávnený podať kasačnú sťažnosť, toto však nemení nič na tom, že predmetnú otázku posudzuje kasačný súd automaticky a autonómne ako jednu z procesných podmienok konania (t. j. aj bez prípadnej súvisiacej argumentácie účastníka konania).“
 
+**K § 35 — Procesná subjektivita a procesná spôsobilosť:**
+
+> „Z hľadiska správneho súdneho konania a nadväzujúceho kasačného konania je však podstatné, či orgán, ktorý je označený za žalovaného, je orgánom verejnej správy (§ 4 SSP) a či disponuje procesnou subjektivitou a spôsobilosťou podľa § 35 ods. 1 a 2 SSP. Tzv. administratívna procesná subjektivita v správnom súdnom konaní predstavuje výnimku z inak jej všeobecnej korelácie s právnou subjektivitou, pretože je odvodená od pôsobnosti a právomoci orgánu verejnej správy konať a rozhodovať v administratívnom konaní.“
+
 ## Citované v komentári
 
 - § 442 — Subjekty oprávnené podať kasačnú sťažnosť — [19-piata-cast-prva-hlava-kasacna-staznost.md](../19-piata-cast-prva-hlava-kasacna-staznost.md)
+- § 35 — Procesná subjektivita a procesná spôsobilosť — [04a-druha-cast-prva-hlava-a.md](../04a-druha-cast-prva-hlava-a.md)

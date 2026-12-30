@@ -56,6 +56,20 @@ Základnou rozhodovacou jednotkou NSS je **trojčlenný senát** (písm. a) — 
 
 Veľký senát je osobitným **zjednocovacím mechanizmom** vnútri NSS, aktivovaným v troch typových situáciách vymedzených v odseku 1: (a) keď sa rozhodujúci senát chce odchýliť od právneho názoru už vysloveného v skoršom rozhodnutí NSS (funguje teda ako korektív vlastnej judikatúry NSS a nástroj predchádzania jej vnútornej rozporuplnosti), (b) keď senát opakovane zotrváva na právnom názore odlišnom od právneho názoru orgánu verejnej správy v tej istej právnej otázke (rieši pretrvávajúci konflikt medzi judikatúrou a správnou praxou), a (c) na návrh generálneho prokurátora podľa § 47 ods. 3 z dôvodu rozdielnej rozhodovacej praxe správnych súdov alebo jej pretrvávajúceho rozporu s praxou orgánov verejnej správy — tu ide o mimoriadny podnet dozorového orgánu smerujúci k zjednoteniu judikatúry zvonka senátnej agendy. Odsek 2 upravuje zloženie: predsedom je predseda senátu určený rozvrhom práce (nemusí ísť o predsedu postupujúceho senátu), členmi sú sudcovia postupujúceho senátu a traja ďalší sudcovia určení rozvrhom práce — spolu tak veľký senát tvorí sedem sudcov (predseda a šesť sudcov podľa odseku 1), čo zabezpečuje širšiu kolegialitu rozhodovania oproti štandardnému trojčlennému zloženiu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/4/2024](https://obcan.justice.sk/content/public/item/0a6b97fc-0fa6-45aa-8b0d-a5d783e5ce76) — 13. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-19SVs-4-2024.md)
+  > „Z doterajšej ústavnej judikatúry plynie, že predloženie veci na rozhodnutie veľkému senátu, ak sú na to splnené zákonné podmienky podľa § 22 ods. 1 SSP, predstavuje pre kasačné senáty z ústavnoprávneho pohľadu povinnosť a nie možnosť (napr. nález Ústavného súdu Slovenskej republiky sp. zn. II. ÚS 332/2018 z 11.10.2018), pretože v opačnom prípade by došlo k zásahu do (ústavného) práva účastníkov na zákonného sudcu. Ak totiž patrí o určitej veci v záujme zabezpečenia jednotnosti judikatúry rozhodnúť veľkému senátu, nemôže mať zároveň právomoc rozhodnúť o tej istej veci kasačný senát.“
+  >
+  > „Súčasne však platí, že veľký senát nemá nahrádzať rozhodovanie kasačných senátov, ale odstraňovať nejednotnosť v ich rozhodovaní.“
+- *NSS SR* [2Sfk/29/2025](https://obcan.justice.sk/content/public/item/85ea4ea0-6d26-4962-84c8-d983f7cd816c) — 31. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-29-2025.md)
+  > „Tento návrh si senát kasačného súdu neosvojil, pretože zákonné podmienky na aktiváciu veľkého senátu, ktorých uváženie a prípadné postúpenie veci veľkému senátu je vždy na kasačnom senáte, neboli splnené.“
+  >
+  > „Uvedené ustanovenie je primárne zamerané na prípady, kedy sa rozhodovacia činnosť správnych orgánov v obdobných veciach opakovane rozchádza s jednotnou a konštantnou judikatúrou kasačného súdu. Tento prostriedok má umožniť kasačnému súdu reagovať na problém spojený s nerešpektovaním ustálenej rozhodovacej praxe zo strany orgánov verejnej správy, a s tým spojené opakované podávanie dôvodných žalôb proti rozhodnutiam vydaným v rozpore s touto prejudikatúrou.“
+  *Poznámka:* Druhá pasáž sa týka dôvodu podľa § 22 ods. 1 písm. b) SSP.
+- *NSS SR* [5Svk/14/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-14-2022.md)
+  > „Na druhú nastolenú otázku kasačný súd musí odpovedať spôsobom, že podľa judikatúry samotného veľkého senátu nie každý odklon od rozhodnutia (právnych názorov) iného senátu aktivuje na strane odkláňajúceho sa senátu povinnosť predložiť vec veľkému senátu podľa § 22 ods. 1 písm. a) SSP.“
+
 ### § 23 — Senáty a samosudca na správnom súde
 
 > **§ 23**

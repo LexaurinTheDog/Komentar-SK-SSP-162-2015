@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [162/2015 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2015/162/)
 
-Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
+Vyťažených bolo 149 judikatúrnych téz z 141 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -34,6 +34,15 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   >
   > „Potom však z jeho strany bolo správne oprieť svoje odmietajúce uznesenie o ustanovenie § 7 písm. b) SSP, podľa ktorých súdy nepreskúmavajú správne akty, ktoré nemajú povahu rozhodnutia o právach, právom chránených záujmoch alebo povinnostiach osôb.“
 
+### [§ 4 — Orgány verejnej správy](01-prva-cast-prva-hlava-zakladne-ustanovenia.md)
+
+- *NSS SR* [19SVs/3/2025](judikatura/NSS-SR-19SVs-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/80ade755-a4ad-4455-8a49-87f5284e6b9c)) — 18. 2. 2026, rozsudok, citovaná pasáž
+  > „Veľký senát sa stotožnil so sťažnostnou námietkou žalovanej, že pri vydávaní stanoviska o ne/súhlase s úhradou lieku, ktorý nie je zaradený v zozname kategorizovaných liekov podľa § 88 ods. 9 a 10 zákona č. 363/2011 Z. z., nekonala ako orgán verejnej správy podľa § 4 SSP, preto ňou vydané právne akty nie sú rozhodnutiami v zmysle § 3 ods. 1 písm. b) SSP alebo opatreniami podľa písmena c) tohto ustanovenia. Naopak, tieto akty sú súkromnoprávnymi aktami pri hospodárení zdravotnej poisťovne, ktorého súčasťou je aj úhrada zdravotnej starostlivosti (vrátane liekov a zdravotníckych pomôcok), podobne ako napr. oznámenia poisťovne o ne/poskytnutí poistného plnenia.“
+- *NSS SR* [1Svk/1/2025](judikatura/NSS-SR-1Svk-1-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/975be6a0-095b-4aa7-a8a8-c337162687ca)) — 23. 10. 2025, rozsudok, citovaná pasáž
+  > „Je pravdou, že žalobca označil ako žalovaného primátora mesta Malacky, žalovaný je však pri všeobecnej správnej žalobe určený zákonom (§ 180 ods. 1 v spojitosti s § 4 písm. b/ SSP) a správny súd tak bol oprávnený ustáliť si ho aj odlišne od žalobcu, a to podľa predmetu prieskumu uvedeného v správnej žalobe.“
+  >
+  > „V tejto súvislosti však kasačný súd podotýka, že primátor mesta (starosta obce) je v zmysle § 13 ods. 1, ods. 4 písm. c) a ods. 5 zákona č. 369/1990 Zb. o obecnom zriadení predstaviteľom a štatutárnym orgánom mesta (obce), ktorý zastupuje mesto (obec) vo vzťahu k štátnym orgánom.“
+
 ### [§ 6 — Právomoc správnych súdov](02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md)
 
 - *NSS SR* [6Svk/3/2026](judikatura/NSS-SR-6Svk-3-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/9225e22b-c112-408c-8128-05e2fd24e39a)) — 25. 3. 2026, uznesenie, citovaná pasáž
@@ -52,6 +61,11 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
 - *NSS SR* [3Svk/17/2026](judikatura/NSS-SR-3Svk-17-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/06caf85b-b3eb-4e0e-8789-d65be3485b64)) — 29. 4. 2026, uznesenie, citovaná pasáž
   > „Inak povedané, je v súlade s Aarhuským dohovorom, ako aj Smernicou EIA, ak vnútroštátne právo stanovuje prístup k súdu za podmienky, že žalobca predtým vyčerpal opravné prostriedky v administratívnom konaní, ak na ich podanie bol oprávnený. Preto je podľa kasačného súdu v súlade s danými ustanoveniami, ak slovenský právny poriadok v ustanovení § 7 písm. a) SSP v spojení s § 42 a § 178 SSP zabezpečuje zainteresovanej verejnosti prístup k súdu za podmienky, že vyčerpala riadne opravné prostriedky v administratívnom konaní, ak na ich podanie bola oprávnená“
 
+### [§ 8 — Kompetenčné spory](02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md)
+
+- *NS SR* [1KO/30/2020](judikatura/NS-SR-1KO-30-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/7bb8d94f-6bf5-4019-ba83-349528f3456c)) — 25. 5. 2021, uznesenie, citovaná pasáž
+  > „Z ustanovenia § 8 Správneho súdneho poriadku vyplýva, že kompetenčným sporom je spor o vecnú príslušnosť medzi súdom, rozhodujúcim v civilnom súdnom konaní a súdom, rozhodujúcim v správnom súdnom konaní. Stranami kompetenčného sporu podľa ustanovenia § 8 Správneho súdneho poriadku (sporu o vecnú príslušnosť) sú potom súdy. Na strane jednej vždy správny súd a na druhej civilný súd.“
+
 ### [§ 9 — Príslušnosť](02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md)
 
 - *NSS SR* [3Spp/1/2021](judikatura/NSS-SR-3Spp-1-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/fdb6c111-e916-4b37-9b63-ff9f451cb785)) — 16. 12. 2021, uznesenie, citovaná pasáž
@@ -59,16 +73,18 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   >
   > „Ustanovenie … má charakter „zákonnej poistky“ proti odmietnutiu spravodlivosti (denegatio iustitiae). Jeho aplikácia nastupuje vo výnimočných prípadoch, keď nie je možné určiť príslušný správny súd podľa § 10 až § 13 SSP, teda keď podľa bežných pravidiel nemožno určiť miestne príslušný správny súd. Toto ustanovenie preto nemožno aplikovať v prípade, ak nie je možné aplikovať len § 13 ods. 3 SSP, ale stále je možné určiť miestnu príslušnosť správneho súdu podľa § 13 ods. 1 a 2 SSP.“
 
-### [§ 13 — Miestna príslušnosť](02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md)
+### [§ 22 — Veľký senát Najvyššieho správneho súdu](03-prva-cast-tretia-hlava-organizacia-sudov.md)
 
-- *NSS SR* [8Spp/1/2026](judikatura/NSS-SR-8Spp-1-2026.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 20. 5. 2026, uznesenie, citovaná pasáž
-  > „Keďže, na rozdiel od právneho postavenia žalovaného v konaní o všeobecnej správnej žalobe (§ 180 ods. 3 SSP), zákonodarca neupravuje právne nástupníctvo medzi prvostupňovými orgánmi na účely určovania miestnej príslušnosti, pri určovaní miestnej príslušnosti je potrebné v predmetnej veci vychádzať z faktického a aktuálneho stavu, že ku dňu začatia konania už prvostupňový orgán neexistoval, a teda nemal ani sídlo. Za tohto stavu preto ide o situáciu, keď miestnu príslušnosť podľa § 13 ods. 1 SSP nemožno určiť, a je preto potrebné aplikovať § 13 ods. 2 SSP.“
-- *NSS SR* [3Spp/3/2022](judikatura/NSS-SR-3Spp-3-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/c0ef6efa-6726-4f2d-a824-782e03eef920)) — 28. 7. 2022, uznesenie, citovaná pasáž
-  > „Vychádzajúc zo zásady hospodárnosti konania je preto povinnosťou správneho súdu otázky príslušnosti a právomoci riešiť v zásade na začiatku konania, keďže ide o základné procesné podmienky určujúce rozhodujúci orgán.“
+- *NSS SR* [19SVs/4/2024](judikatura/NSS-SR-19SVs-4-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0a6b97fc-0fa6-45aa-8b0d-a5d783e5ce76)) — 13. 2. 2025, uznesenie, citovaná pasáž
+  > „Z doterajšej ústavnej judikatúry plynie, že predloženie veci na rozhodnutie veľkému senátu, ak sú na to splnené zákonné podmienky podľa § 22 ods. 1 SSP, predstavuje pre kasačné senáty z ústavnoprávneho pohľadu povinnosť a nie možnosť (napr. nález Ústavného súdu Slovenskej republiky sp. zn. II. ÚS 332/2018 z 11.10.2018), pretože v opačnom prípade by došlo k zásahu do (ústavného) práva účastníkov na zákonného sudcu. Ak totiž patrí o určitej veci v záujme zabezpečenia jednotnosti judikatúry rozhodnúť veľkému senátu, nemôže mať zároveň právomoc rozhodnúť o tej istej veci kasačný senát.“
   >
-  > „Keďže vykonávanie procesných úkonov po začatí konania v správnom súdnictve nie je spôsobilé založiť miestnu príslušnosť pôvodne miestne nepríslušného správneho súdu, na rozhodnutie a prejednanie predmetnej veci je miestne príslušný Krajský súd v Trnave.“
-- *NSS SR* [1Spp/3/2022](judikatura/NSS-SR-1Spp-3-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/bc4123d5-c17c-4edf-bb52-1a2694d82138)) — 28. 6. 2022, uznesenie, citovaná pasáž
-  > „Jedine na základe určitého a jednoznačného vymedzenia predmetu podania - žaloby je totiž následne možné stanoviť príslušnosť správneho súdu na jej prejednanie vrátane miestnej príslušnosti v zmysle § 13 SSP.“
+  > „Súčasne však platí, že veľký senát nemá nahrádzať rozhodovanie kasačných senátov, ale odstraňovať nejednotnosť v ich rozhodovaní.“
+- *NSS SR* [2Sfk/29/2025](judikatura/NSS-SR-2Sfk-29-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/85ea4ea0-6d26-4962-84c8-d983f7cd816c)) — 31. 3. 2026, rozsudok, citovaná pasáž
+  > „Tento návrh si senát kasačného súdu neosvojil, pretože zákonné podmienky na aktiváciu veľkého senátu, ktorých uváženie a prípadné postúpenie veci veľkému senátu je vždy na kasačnom senáte, neboli splnené.“
+  >
+  > „Uvedené ustanovenie je primárne zamerané na prípady, kedy sa rozhodovacia činnosť správnych orgánov v obdobných veciach opakovane rozchádza s jednotnou a konštantnou judikatúrou kasačného súdu. Tento prostriedok má umožniť kasačnému súdu reagovať na problém spojený s nerešpektovaním ustálenej rozhodovacej praxe zo strany orgánov verejnej správy, a s tým spojené opakované podávanie dôvodných žalôb proti rozhodnutiam vydaným v rozpore s touto prejudikatúrou.“
+- *NSS SR* [5Svk/14/2022](judikatura/NSS-SR-5Svk-14-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 8. 2023, rozsudok, citovaná pasáž
+  > „Na druhú nastolenú otázku kasačný súd musí odpovedať spôsobom, že podľa judikatúry samotného veľkého senátu nie každý odklon od rozhodnutia (právnych názorov) iného senátu aktivuje na strane odkláňajúceho sa senátu povinnosť predložiť vec veľkému senátu podľa § 22 ods. 1 písm. a) SSP.“
 
 ### [§ 25 — Subsidiárne použitie Civilného sporového poriadku](04a-druha-cast-prva-hlava-a.md)
 
@@ -87,6 +103,38 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   > „Ak osobitná právna úprava (zákon č. 281/2015 Z. z.) v spojení s režimom SSP vylučuje preskúmanie personálneho rozkazu o zamietnutí žiadosti o vymenovanie do stálej štátnej služby, správny súd nemôže túto výluku prekonať incidenčným prieskumom podľa § 27 ods. 1 SSP.“
   >
   > „Inak povedané, podmienku uvedenú v § 27 ods. 1 SSP spočívajúcu v tom, že ide o skôr vydané rozhodnutie, ktoré nebolo samostatne preskúmateľné súdom, nemožno vykladať extenzívne tak, že by umožňovala obchádzať explicitnú zákonnú výluku súdneho prieskumu.“
+
+### [§ 32 — Účastníci konania](04a-druha-cast-prva-hlava-a.md)
+
+- *NSS SR* [7Svk/2/2022](judikatura/NSS-SR-7Svk-2-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 31. 5. 2023, uznesenie, citovaná pasáž
+  > „V prvom rade uvádza, že v momente, kedy došlo k prevodu hmotných práv zo žalobkyne na opomenutého účastníka, prešla naňho aj procesná žalobná legitimácia, avšak ako bolo uvedené v bode 14, sám nemohol vstúpiť do konania na miesto žalobkyne, ale len na jej návrh podľa § 80 ods. 1 CSP. Ak teda pôvodná účastníčka administratívneho konania, od ktorej opomenutý sťažovateľ nadobudol hmotné právo, bola v procesnom postavení žalobkyne, aj on mohol byť iba v rovnakej procesnej pozícii. Preto neprichádza do úvahy, aby vystupoval ako ďalší účastník.“
+  >
+  > „O účastníctvo spojené s nerozlučným spoločenstvom pôjde vtedy, ak účastníctvo v správnom súdnom konaní nebude vyplývať z titulu účastníctva v administratívnom konaní.“
+
+### [§ 35 — Procesná subjektivita a procesná spôsobilosť](04a-druha-cast-prva-hlava-a.md)
+
+- *NSS SR* [4Svk/57/2025](judikatura/NSS-SR-4Svk-57-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/9a218cc2-4a7d-423e-a7a0-d69111fa22b1)) — 29. 4. 2026, uznesenie, citovaná pasáž
+  > „Z hľadiska správneho súdneho konania a nadväzujúceho kasačného konania je však podstatné, či orgán, ktorý je označený za žalovaného, je orgánom verejnej správy (§ 4 SSP) a či disponuje procesnou subjektivitou a spôsobilosťou podľa § 35 ods. 1 a 2 SSP. Tzv. administratívna procesná subjektivita v správnom súdnom konaní predstavuje výnimku z inak jej všeobecnej korelácie s právnou subjektivitou, pretože je odvodená od pôsobnosti a právomoci orgánu verejnej správy konať a rozhodovať v administratívnom konaní.“
+- *NSS SR* [1Sfk/40/2024](judikatura/NSS-SR-1Sfk-40-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/9f83b2f8-1431-45ce-8e10-ec69a0822e9e)) — 26. 9. 2025, uznesenie, citovaná pasáž
+  > „Na základe vyššie uvedeného kasačný súd dospel k záveru, že sťažovateľ ako jeden z účastníkov konania stratil procesnú subjektivitu v zmysle § 35 ods. 1 SSP a contrario, resp. zanikol bez právneho nástupcu skôr, ako sa konanie právoplatne skončilo. Keďže ide o neodstrániteľný nedostatok jednej z procesných podmienok kasačného konania, bez nepretržitého splnenia ktorej nie je možné v konaní ďalej pokračovať, kasačný súd v zmysle § 452 ods. 1 SSP v spojení s § 99 písm. b) SSP a §25 SSP a subsidiárnym použitím § 64 CSP uznesením rozhodol o zastavení kasačného konania bez toho, aby sa ďalej zaoberal dôvodmi kasačnej sťažnosti.“
+
+### [§ 49 — Povinné zastúpenie žalobcu advokátom](04a-druha-cast-prva-hlava-a.md)
+
+- *NSS SR* [4Svk/35/2025](judikatura/NSS-SR-4Svk-35-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/14f2ed80-c95d-4b97-98d1-d0dc2af0d5db)) — 22. 10. 2025, uznesenie, citovaná pasáž
+  > „Z vyššie citovaného ustanovenia vyplýva, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou v zmysle § 97 SSP, ktorej splnenie musí správny súd vždy vyžadovať, pokiaľ nie je splnená niektorá z výnimiek podľa § 49 ods. 2 SSP.“
+  >
+  > „Zastúpenie advokátom musí byť v prípade každého úkonu žalobcu až do právoplatného skončenia konania, na ktoré sa povinné zastúpenie vzťahuje. Ak dôjde k zániku splnomocnenia počas konania (čo je predmetom preskúmavanej veci), je žalobca povinný zvoliť si advokáta bez zbytočného odkladu. Nezastúpeného žalobcu správny súd poučí a vyzve na odstránenie nedostatku povinného zastúpenia podľa § 49 ods. 1 SSP pod hrozbou zastavenia konania a to s poukazom na ust. § 161 ods. 3 posledná veta CSP v spojení s § 25 SSP. Ak si žalobca napriek výzve a poučeniu správneho súdu nového advokáta nezvolí, správny súd konanie podľa § 99 písm. b) SSP zastaví.“
+- *NSS SR* [5Svk/12/2024](judikatura/NSS-SR-5Svk-12-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b)) — 11. 7. 2025, uznesenie, citovaná pasáž
+  > „Kasačný súd má taktiež za to, že pokiaľ mal správny súd pochybnosti o splnení procesnej podmienky zastúpenia advokátom v zmysle § 49 ods. 1 SSP, na odstránenie uvedeného nedostatku a na následky jeho neodstránenia mal aplikovať § 161 ods. 3 zákona č. 160/ 2015 Z. z. Civilný sporový poriadok v spojení s § 25 SSP a vo výzve poukázať na potrebu obligatórneho právneho zastúpenia, uviesť dôvody, pre ktoré požaduje doručenie uvedených dokumentov, uviesť, akým spôsobom žiada predmetné dokumenty doložiť a poučiť sťažovateľa o následkoch prípadného nesplnenia si povinnosti uloženej mu predmetnou výzvou.“
+
+### [§ 55 — Podanie](04b-druha-cast-prva-hlava-b.md)
+
+- *NS SR* [2Sžk/18/2018](judikatura/NS-SR-2Sžk-18-2018.md) ([plný text](https://www.nsud.sk/data/att/016/513460.e6a15c.pdf)) — 30. 4. 2020, uznesenie, citovaná pasáž
+  > „Ustanovenie § 55 ods. 3 SSP predstavuje dôležité interpretačné pravidlo, podľa ktorého každé podanie je nutné posudzovať podľa jeho obsahu, teda podľa toho, ako bolo navonok prejavené, nie podľa toho ako bolo označené v nadpise, alebo či medzi uskutočneným podaním a tvrdenou vnútornou vôľou konajúcej osoby je skutočný súhlas. Zmyslom tohto ustanovenia je posúdiť podanie tak, aby jeho výklad zodpovedal skutočnej vôli konajúcej osoby v čase uskutočnenia podania.“
+  >
+  > „To však platí len v prípade, ak je podanie perfektné, to znamená že spĺňa predpoklady ustanovené v § 57 SSP, prípadne niektoré ďalšie náležitosti stanovené osobitnými ustanoveniami SSP.“
+- *NSS SR* [8Sfk/8/2024](judikatura/NSS-SR-8Sfk-8-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 27. 11. 2024, uznesenie, citovaná pasáž
+  > „Na druhej strane však dáva do pozornosti správneho súdu to, že každé podanie, vrátane správnej žaloby a jej náležitostí, je správny súd povinný posudzovať podľa obsahu (§ 55 ods. 3 SSP), pričom vady podania (vrátane správnej žaloby) sa stávajú dôvodom na jeho odmietnutie až v prípade, ak majú takú intenzitu, že predstavujú nepreklenuteľnú prekážku v konaní (§ 59 ods. 3 veta za bodkočiarkou SSP).“
 
 ### [§ 57 — Všeobecné náležitosti podania](04b-druha-cast-prva-hlava-b.md)
 
@@ -108,6 +156,11 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   >
   > „V tejto súvislosti kasačný súd upriamuje pozornosť na to, že posudzovanie náležitostí procesných úkonov účastníkov konania nemôže podliehať prílišnému formalizmu, aby neboli porušené ich základné práva (podobne napr. nález Ústavného súdu Slovenskej republiky, sp. zn. IV. ÚS 192/08, z 28. augusta 2008).“
 
+### [§ 69](04b-druha-cast-prva-hlava-b.md)
+
+- *NSS SR* [7Svk/12/2023](judikatura/NSS-SR-7Svk-12-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/e02f2b1e-491c-404b-a0f0-e779195a36f1)) — 16. 8. 2023, uznesenie, citovaná pasáž
+  > „Vychádzajúc zo skutkových zistení daného prípadu a z citovanej právnej úpravy pokiaľ žalobca podal žalobu elektronicky s elektronickým podpisom dňa 11.6.2020, podal žalobu v lehote určenej zákonom, keďže žalobca podanie žaloby odovzdal elektronickou poštou v súlade s právnou úpravou ustanovenou v § 69 ods.6 SSP. Z uvedeného dôvodu pre včasnosť podania žaloby nie je rozhodujúca skutočnosť, kedy žaloba bola elektronickou poštou doručená súdu“
+
 ### [§ 97 — Skúmanie podmienok konania](05-druha-cast-druha-hlava-priebeh-konania.md)
 
 - *NSS SR* [7Ssk/114/2025](judikatura/NSS-SR-7Ssk-114-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 25. 2. 2026, uznesenie, citovaná pasáž
@@ -119,23 +172,25 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
 - *NSS SR* [4Svk/35/2025](judikatura/NSS-SR-4Svk-35-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/14f2ed80-c95d-4b97-98d1-d0dc2af0d5db)) — 22. 10. 2025, uznesenie, citovaná pasáž
   > „Z dikcie vyššie citovaného ustanovenia § 49 je zrejmé, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou, ktorá vyplýva z povahy správneho súdnictva, keďže sa … v ňom preskúmava zákonnosť rozhodnutí alebo opatrení orgánov verejnej správy a riešia sa prevažne právne otázky.“
 
-### [§ 98 — Odmietnutie žaloby](05-druha-cast-druha-hlava-priebeh-konania.md)
+### [§ 107 — Nariadenie pojednávania](05-druha-cast-druha-hlava-priebeh-konania.md)
 
-- *NSS SR* [6Svk/3/2026](judikatura/NSS-SR-6Svk-3-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/9225e22b-c112-408c-8128-05e2fd24e39a)) — 25. 3. 2026, uznesenie, citovaná pasáž
-  > „Odmietnutie druhej správnej žaloby správnym súdom pre litispendenciu je potrebné považovať za nezákonné a predčasné, a tým spôsobilé vo svojich dôsledkoch zmariť prístup žalobcu k súdu, keďže i prvá správna žaloba môže byť neskôr odmietnutá, a to ako podaná bez povinného právneho zastúpenia v zmysle § 49 ods. 1 alebo § 50 SSP. Otázka existencie povinného zastúpenia a následne i totožnosti žalobcu v zmysle § 98 ods. 1 písm. b) SSP konštituuje v konaní o druhej správnej žalobe predbežnú otázku, pre ktorú je z dôvodu právnej istoty vhodné konanie o druhej správnej žalobe prerušiť až do jej vyriešenia v konaní o prvej správnej žalobe.“
-
-### [§ 100 — Prerušenie konania](05-druha-cast-druha-hlava-priebeh-konania.md)
-
-- *NSS SR* [6Ssk/92/2025](judikatura/NSS-SR-6Ssk-92-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/23586b79-45e3-4112-906b-d5ef406e9ce1)) — 27. 8. 2025, rozsudok, citovaná pasáž
-  > „V tejto súvislosti kasačný súd zdôrazňuje, že predpokladom postupu podľa … je skutočnosť, že správny súd dospeje pred rozhodnutím vo veci k záveru, že sú splnené podmienky na konanie o súlade právnych predpisov. Správny súd však k takémuto záveru nedospel, hoci sa uvedenými úvahami (keďže tieto podnecoval žalobca už v správnej žalobe) zaoberal.“
-- *NSS SR* [2Sfk/37/2025](judikatura/NSS-SR-2Sfk-37-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3)) — 25. 5. 2026, rozsudok, citovaná pasáž
-  > „Keďže Súdny dvor už v tomto ohľade rozhodol, pričom jeho závery sú bez pochybností jasné a zrejmé, kasačný súd, pretože za týchto okolností nebol povinný obrátiť sa naň, nepredkladal tomuto prejudiciálne otázky. Nepristúpil preto k prerušeniu konania podľa § 100 ods. 1 písm. c) SSP.“
+- *NSS SR* [1Sžk/41/2020](judikatura/NSS-SR-1Sžk-41-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/bf281f11-9c34-4066-96f9-2079b09e6f12)) — 27. 2. 2023, rozsudok, citovaná pasáž
+  > „Zásada audiatur et altera pars (nech je vypočutá aj druhá strana) patrí medzi neopomenuteľné prvky práva na spravodlivý proces.“
   >
-  > „Kasačný súd, pretože nevzhliadol dôvody na prerušenie konania v intenciách … rozhodol v súlade s § 25 SSP v spojení s § 162 ods. 2 CSP tak, že návrh na prerušenie kasačného konania zamietol.“
-- *NSS SR* [7Ssk/84/2025](judikatura/NSS-SR-7Ssk-84-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3e394de3-f65f-4a7d-acaa-0c77968beb23)) — 25. 11. 2025, uznesenie, citovaná pasáž
-  > „Za týchto skutkových okolností sa kasačný súd stotožnil s názorom žalobcu, že v danom prípade je správny taký postup správneho súdu, že prejedná vec bez prerušenia konania s prihliadnutím na skutkový stav, ktorý tu bol v čase vydania preskúmavaného rozhodnutia.“
+  > „Pochybenie súdu, keď zrejme omylom odignoroval skutočnosť, že sťažovatelia výslovne žiadali nariadenie pojednávania v zmysle § 107 ods. 1 písm. a) SSP, tak spôsobilo porušenie ich práva na spravodlivý proces.“
+- *NSS SR* [4Svk/7/2023](judikatura/NSS-SR-4Svk-7-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/f1ab090f-d90d-4538-adc9-bcb107b8b333)) — 28. 5. 2024, uznesenie, citovaná pasáž
+  > „Navyše pokiaľ sťažovateľ požadoval nariadiť pojednávanie, mal možnosť podľa § 107 ods. 1 písm. a) SSP o nariadenie pojednávania požiadať v správnej žalobe. V opačnom prípade je vecou individuálnej úvahy správneho súdu, či pojednávanie nariadi alebo nie.“
+
+### [§ 119 — Väzba na skutkový stav zistený orgánom verejnej správy](06-druha-cast-tretia-hlava-dokazovanie.md)
+
+- *NSS SR* [7Svk/28/2023](judikatura/NSS-SR-7Svk-28-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/48360b2a-595e-4c28-b410-5cc150b09b14)) — 26. 6. 2024, rozsudok, citovaná pasáž
+  > „Podľa § 119 SSP správny súd vychádza zo skutkového stavu zisteného orgánom verejnej správy (resp. je ním dokonca viazaný, porov. úvodnú vetu § 120 SSP a contrario). Môže však vykonať dôkazy nevyhnutné na preskúmanie zákonnosti napadnutého rozhodnutia alebo opatrenia alebo na rozhodnutie vo veci. Predpoklady, za ktorých tak súd môže a má urobiť, vyplývajú zo žalobných bodov, resp. z tých okolností, na ktoré správny súd prihliada aj nad rozsah žalobných bodov (§ 134 ods. 2 SSP).“
+- *NSS SR* [2Sfk/3/2025](judikatura/NSS-SR-2Sfk-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/2471274e-4777-4268-878a-3f9a97923cd8)) — 18. 12. 2025, rozsudok, citovaná pasáž
+  > „Kasačný súd rovnako nemôže prisvedčiť sťažnostnému bodu žalovaného, že správny súd mal postupovať podľa ustanovenia § 119 SSP a doplniť vo veci dokazovanie napr. dožiadaním žalovaného, v ktorom by ho požiadal o konkretizáciu, či vysvetlenie podkladov administratívneho spisu, ktorých nezrozumiteľnosť konštatoval.“
   >
-  > „Kasačný súd teda konštatuje, že neboli splnené podmienky na prerušenie súdneho konania podľa … pretože konanie, ktoré prebieha na Správnom súde v Bratislave nerieši otázku, ktorá by mohla mať význam pre rozhodnutie správneho súdu.“
+  > „Správne konanie má byť založené na preukázaní právne významného konania, nie na predpokladoch. K odstráneniu rozporov správneho konania nemá dochádzať v konaní pred správnym súdom.“
+- *NSS SR* [8Sfk/52/2024](judikatura/NSS-SR-8Sfk-52-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/5606352d-2aa5-446a-b0a6-f46cc639aa83)) — 14. 8. 2025, rozsudok, citovaná pasáž
+  > „Pokiaľ sťažovateľ poukazuje na ustanovenie § 119 SSP, tak toto sa uplatňuje v rámci dokazovania, ktoré je naviazané na právnu argumentáciu. Teda, pokiaľ sťažovateľ konkrétnu skutočnosť netvrdil, správny súd nemal dôvod nad rozsah a dôvody správnej žaloby vyhľadávať za sťažovateľa dôkazy s argumentáciou nesúvisiace.“
 
 ### [§ 134 — Viazanosť rozsahom a dôvodmi žaloby](07-druha-cast-stvrta-hlava-rozhodnutia-vo-veci-samej.md)
 
@@ -156,6 +211,22 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   > „kasačný súd zastáva názor, že odlišnosť napadnutého rozsudku a rozsudku, na ktorý správny súd odkázal, je v danom prípade prihliadnuc na vyššie uvedené len technickou odlišnosťou. Nejde teda o takú zásadnú odlišnosť, ktorá by si vyžadovala osobitnú argumentáciu správneho súdu a vo vzťahu ku ktorej by bolo možné konštatovať, že napadnutý rozsudok a rozsudok, na ktorý správny súd odkázal, nie sú obdobné, a teda … ani dostatočne odôvodnené.“
 - *NSS SR* [8Sfk/14/2025](judikatura/NSS-SR-8Sfk-14-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/716147ec-0294-44e8-b2e9-c7e116e111bd)) — 28. 10. 2025, rozsudok, citovaná pasáž
   > „S ohľadom na vyššie uvedené sa kasačný súd preto stotožňuje so sťažovateľom, že napadnutý rozsudok správneho súdu je nedostatočne odôvodnený, keď správny súd nesprávne aplikoval … a odkázal na rozsudok správneho súdu, ktorý neposkytuje odpovede na zásadné žalobné námietky týkajúce sa všetkých spochybnených obchodov s jednotlivými dodávateľmi. Nesprávnym postupom podľa § 140 SSP tak správny súd nedostatočne odôvodnil napadnutý rozsudok, čím porušil procesné práva sťažovateľa v miere zasahujúcej do jeho práva na spravodlivý proces.“
+
+### [§ 143 — Oprava rozsudku](07-druha-cast-stvrta-hlava-rozhodnutia-vo-veci-samej.md)
+
+- *NS SR* [5Sžk/20/2018](judikatura/NS-SR-5Sžk-20-2018.md) ([plný text](https://www.nsud.sk/data/att/cbb/513273.0794c3.pdf)) — 5. 5. 2020, rozsudok, citovaná pasáž
+  > „Kasačný súd dáva do pozornosti krajského súdu, že neprichádza do úvahy, aby súd opravným uznesením menil formu svojho rozhodnutia z dôvodu, že si neskôr uvedomil jej nesprávnosť. A teda postupom podľa § 143 SSP nemožno meniť formu rozhodnutia súdu z rozsudku na uznesenie za situácie, kedy súd verejne vyhlásil rozsudok, čo je zaznamenané aj v zápisnici o vyhlásení rozhodnutia, hoci mal v zmysle zákona rozhodnúť formou uznesenia. Uvedené nemožno považovať za inú zrejmú nesprávnosť, tak ako to má na mysli § 143 SSP.“
+- *NSS SR* [10Sžfk/35/2021](judikatura/NSS-SR-10Sžfk-35-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/8cf563ce-2254-43d4-9582-131ebe497408)) — 21. 12. 2023, opravné uznesenie, citovaná pasáž
+  > „Zvýrazňuje, že výrok II. rozsudku kasačného súdu je v zjavnom rozpore s jeho odôvodnením a ide o zrejmú chybu (omyl), ktorá vznikla pri koncipovaní rozsudku kasačného súdu. V prípade, ak by kasačný súd zvolil výklad, ktorý by uprednostnil absolútnu nemennosť hoc aj očividne nezmyselného a chybného výroku rozsudku kasačného súdu, došlo by tak k prehnane reštriktívneho výkladu tohto ustanovenia a kasačný súd by nezohľadnil právo žalobcu na zákonné (teda aj správne) rozhodnutie vyplývajúce z čl. 46 ods. 1 ústavy.“
+- *NSS SR* [6Asan/24/2019](judikatura/NSS-SR-6Asan-24-2019.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 2. 2. 2022, rozsudok, citovaná pasáž
+  > „Kasačný súd považuje vyššie uvedený formulačný nedostatok vo výroku I. napadnutého … rozsudku za chybu v písaní, resp. za inú zrejmú nesprávnosť v zmysle § 143 SSP, nakoľko ide celkom zjavne o rozpor medzi obsahom verejnomocenskej autoritatívnej vôle, ktorú krajský súd svojím rozhodnutím v okamihu jeho vyhlásenia (vydania) prejaviť chcel a ktorej obsah je bezpečne poznateľný.“
+
+### [§ 145 — Právoplatnosť rozsudku](07-druha-cast-stvrta-hlava-rozhodnutia-vo-veci-samej.md)
+
+- *NSS SR* [2Sfk/16/2023](judikatura/NSS-SR-2Sfk-16-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/f23869b3-2453-49e9-90aa-a419d50dd63b)) — 30. 3. 2023, uznesenie, citovaná pasáž
+  > „Právny záver kasačného súdu podporuje aj účel odlišne upraveného momentu nadobudnutia právoplatnosti rozsudku v prípadoch podľa § 145 ods. 2 SSP. V odseku 2 § 145 SSP boli na základe pripomienok v medzirezortnom pripomienkovom konaní ako výnimka zohľadnené možné situácie, kedy krajský súd vyhovie žalobe, pričom toto rozhodnutie bude následne na základe kasačnej sťažnosti najvyšším súdom zrušené, pričom v medziobdobí od právoplatnosti rozhodnutia krajského súdu do rozhodnutia najvyššieho súdu vo veci samej alebo o priznaní odkladného účinku kasačnej sťažnosti (§ 447 SSP), by žalovaný orgán verejnej správy musel postupovať tak, že následné obnovenie stavu pred týmto postupom by bolo buď nemožné alebo len ťažko dosiahnuteľné“
+- *NSS SR* [7Ssk/60/2023](judikatura/NSS-SR-7Ssk-60-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/25aad646-9626-4c53-862d-0483dbb8798a)) — 31. 1. 2024, rozsudok, citovaná pasáž
+  > „Ako už bolo vyššie uvedené, v zmysle § 145 ods. 4 SSP sú súdy pri riešení konkrétnej veci účastníka konania povinné rešpektovať právoplatné rozhodnutie vydané v inom konaní týkajúcom sa tohto účastníka. Tým sa však súdne rozhodnutie nestáva prameňom práva, pretože nezaväzujú neurčitý počet prijímateľov - nejde o všeobecne záväzný právny predpis, ale vzťahujú sa len na účastníkov konania.“
 
 ### [§ 168 — Náhrada trov v prospech žalovaného](08-druha-cast-piata-hlava-trovy-konania.md)
 
@@ -184,12 +255,30 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
 - *NSS SR* [5Shk/3/2025](judikatura/NSS-SR-5Shk-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/adfe46cb-3ba6-4dd9-9d4e-38ff9ae1b0f6)) — 30. 9. 2025, uznesenie, citovaná pasáž
   > „Uvedený § 171 SSP nemôže byť vykladaný izolovane, ale vždy v súvislosti s ustanoveniami … zákona, ktoré mu predchádzajú. O povinnosti nahradiť žalobcom trovy konania ostatným účastníkom konania je možné rozhodnúť, len ak sú splnené podmienky, za ktorých je možné im ich priznať.“
 
+### [§ 175 — Rozhodovanie o nároku na náhradu trov a o ich výške](08-druha-cast-piata-hlava-trovy-konania.md)
+
+- *NSS SR* [1Svk/22/2024](judikatura/NSS-SR-1Svk-22-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/10c52dda-dc3b-4d71-90e0-faa20bf5020b)) — 21. 2. 2025, uznesenie, citovaná pasáž
+  > „Kasačný súd primárne konštatuje, že otázka hodnotenia účelnosti trov konania je otázkou, ktorá nepatrí do predmetu tohto kasačného konania.“
+  >
+  > „Proti takémuto uzneseniu správneho súdu vydanému súdnym úradníkom je v zmysle § 152 ods. 1 SSP prípustná sťažnosť, o ktorej rozhodne správny súd.“
+  >
+  > „Táto námietka by mala relevanciu len vo vzťahu k výške priznaných trov konania, o ktorej rozhoduje súdny úradník samostatným uznesením vydaným podľa § 175 ods. 2 SSP.“
+
 ### [§ 177 — Konanie o správnej žalobe](09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md)
 
 - *NSS SR* [2Asan/25/2019](judikatura/NSS-SR-2Asan-25-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/ad1aeef6-d6ec-4265-97f0-f292f697e983)) — 30. 9. 2021, uznesenie, citovaná pasáž
   > „S ústavnou funkciou správneho súdnictva nie je automaticky v napätí, ak právna úprava prizná pre rôzne dôvody i nositeľom moci, aby mohli iniciovať konanie pred správnym súdom. V takomto prípade nepôjde už o ochranu subjektívnych práv, a preto legitimácia na podanie žaloby nebude vyplývať priamo z Ústavy Slovenskej republiky a z jej realizácie v podobe všeobecnej klauzuly § 177 ods. 1 SSP, ale musí byť založená zákonom (§ 177 ods. 2 SSP).“
   >
   > „Vychádzajúc práve z citovaného ustanovenia v spojení s ustanovením § 177 ods. 2 SSP musí kasačný súd konštatovať, že nie je postačujúce, ak sa žalobné oprávnenie dá „iba“ vyvodiť vzhľadom na účel právnej úpravy, ale je nevyhnutné, aby aktívna legitimácia na podanie správnej žaloby bola sťažovateľke výslovne priznaná osobitnou právnou úpravou.“
+
+### [§ 180 — Žalovaný](09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md)
+
+- *NS SR* [9Sk/35/2020](judikatura/NS-SR-9Sk-35-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/8020b1b1-0006-49aa-9e8b-50ebe08d66a2)) — 28. 4. 2021, uznesenie, citovaná pasáž
+  > „Rozhodnutie orgánu verejnej správy uvedené v § 177 SSP musí byť vydané žalovaným, ktorým je v zmysle § 180 ods. 1 SSP orgán, ktorý rozhodoval o riadnom opravnom prostriedku. Skutočnosť, že sa preskúmava rozhodnutie, ktoré vydal tento orgán, explicitne vyplýva z dikcie § 190 SSP, ktorý stanovuje možnosť zamietnuť žalobu po preskúmaní rozhodnutia žalovaného, nie orgánu, ktorý rozhodoval v prvom stupni.“
+  >
+  > „Z uvedeného vyplýva, že nikdy nie je možné zrušiť samostatne len prvostupňové rozhodnutie bez zrušenia rozhodnutia odvolacieho orgánu. Zákon teda ako spôsobilý predmet súdneho prieskumu vylučuje samostatné prvostupňové rozhodnutie, ak bolo v inštančnom postupe vydané rozhodnutie odvolacieho orgánu.“
+- *NS SR* [5Sžk/31/2017](judikatura/NS-SR-5Sžk-31-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/c9e2c910-0233-4895-8dc3-e1c1958d25ee)) — 28. 6. 2018, uznesenie, citovaná pasáž
+  > „V súvislosti s otázkou pasívnej procesnej legitimácie pri správnej žalobe prokurátora, kasačný súd taktiež uvádza, že v prípade tzv. prokurátorskej žaloby ustanovenia § 180 ods. 2 S.s.p. za žalovaného označuje orgán verejnej správy, ktorý rozhodol v poslednom stupni. Ako orgán verejnej správy tak prichádza do úvahy jednak orgán verejnej správy, ktorý rozhodol v prvom a zároveň aj v poslednom stupni, ak účastník v administratívnom konaní nevyčerpal riadny opravný prostriedok a jednak orgán verejnej správy, ktorý rozhodol o riadnom opravnom prostriedku podanom účastníkom konania.“
 
 ### [§ 181 — Lehota na podanie správnej žaloby](09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md)
 
@@ -198,19 +287,33 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
 - *NSS SR* [2Svk/2/2025](judikatura/NSS-SR-2Svk-2-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/fd17991a-2392-4a66-81b6-4deb6991343a)) — 22. 8. 2025, uznesenie, citovaná pasáž
   > „Preto bolo možné a nutné žalobcu (ako aj sťažovateľa) považovať za zainteresovanú (dotknutú) verejnosť chrániacu verejný záujem na životnom prostredí a v takomto kontexte aj posúdiť včasnosť podania správnej žaloby, a to podľa § 181 ods. 3 SSP. 49. Pokiaľ teda správny súd posudzoval včasnosť žaloby žalobcu podľa … a ako oneskorene podanú ju odmietol, rozhodol na základe nesprávneho právneho posúdenia veci.“
 
-### [§ 183 — Rozšírenie a doplnenie žaloby](09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md)
+### [§ 188 — Zamietnutie návrhu na priznanie odkladného účinku](09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md)
 
-- *NSS SR* [1Svk/32/2024](judikatura/NSS-SR-1Svk-32-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 25. 4. 2025, uznesenie, citovaná pasáž
-  > „Lehota, ktorá bola stanovená Krajským súdom v Bratislave na odstránenie vád podania podľa § 59 ods. 1 v spojení s 58 ods. 2 SSP v žiadnom prípade nemôže prelomiť koncentračnú zásadu vo vzťahu k špecifikácii žalobných bodov, ktorá vyplýva zo zákonných ustanovení § 183 SSP v spojitosti s § 181 ods. 1 a 4 SSP. V prípade, žeby tomu tak bolo, subjekty legitimované podať správne žaloby by si podávaním tzv. bianko správnych žalôb bez akéhokoľvek vymedzenia žalobných … bodov a ich dopĺňaním až na základe výzvy súdu mohli vo svojej podstate umelo predlžovať lehotu na podanie správnej žaloby, čím by sa obchádzal účel zákonných ustanovení § 183 SSP a § 181 ods. 1 a 4 SSP.“
-- *NSS SR* [5Svk/33/2024](judikatura/NSS-SR-5Svk-33-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/9f68e2cd-4ab5-4892-a40e-71d0f41f5e9d)) — 29. 1. 2026, rozsudok, citovaná pasáž
-  > „Postup správneho súdu podľa § 191 ods. 3 SSP (zrušenie aj rozhodnutia orgánu verejnej správy nižšieho stupňa) je tak možný iba na návrh žalobcu. Potreba výslovného návrhu na zrušenie skôr vydaného rozhodnutia alebo opatrenia zvýrazňuje v správnom súdnictve bezvýnimočne uplatňovaný dispozičný princíp.“
+- *NSS SR* [6Svk/5/2024](judikatura/NSS-SR-6Svk-5-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/d29468cd-4079-4963-a491-c6654bb714c8)) — 29. 10. 2024, uznesenie, citovaná pasáž
+  > „Najvyšší správny súd preto s poukazom na § 447 ods. 2 veta posledná SSP v spojení s § 188 SSP návrhu žalobcov na priznanie odkladného účinku kasačnej sťažnosti nevyhovel.“
   >
-  > „Sťažnostnú námietku sťažovateľa podľa … ktorou namietol zrušenie prvostupňového rozhodnutia bez návrhu (§ 191 ods. 3 SSP) podaného v lehote na podanie správnej žaloby (§ 183 SSP), preto kasačný súd vyhodnotil ako dôvodnú.“
+  > „Záverom najvyšší správny súd pripomína, že nepriznaním odkladného účinku kasačnej sťažnosti sa žiadnym spôsobom neprejudikuje rozhodnutie vo veci samej.“
+
+### [§ 194 — Vymedzenie správneho trestania a subsidiarita všeobecnej úpravy](10-tretia-cast-druha-hlava-zaloba-spravne-trestanie.md)
+
+- *NSS SR* [1SVs/5/2022](judikatura/NSS-SR-1SVs-5-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/1ebdbf81-f6e9-4390-961f-5628b44eee9f)) — 27. 9. 2023, rozsudok, citovaná pasáž
+  > „Pojem správneho trestania podľa § 194 ods. 1 SSP sa svojím rozsahom nekryje s pojmom trestného obvinenia podľa čl. 6 ods. 1 Dohovoru, keďže sa zaň napríklad nepovažujú kárne a disciplinárne delikty“
+  >
+  > „V dôsledku toho tak nemožno pri výklade rozsahu aplikácie § 194 ods. 1 SSP bez ďalšieho vychádzať z judikatúry Európskeho súdu pre ľudské práva k pojmu trestné obvinenie. Napriek tomu však treba prihliadať na to, že účelom úpravy § 194 a 195 SSP je práve zabezpečiť záruky z čl. 6 Dohovoru, ktoré sa týkajú trestného obvinenia. Preto je v rámci možností žiaduce uprednostniť výklad citovaných ustanovení, ktorý nebude viesť k rozporu s Dohovorom.“
 
 ### [§ 195 — Prelomenie viazanosti žalobnými bodmi](10-tretia-cast-druha-hlava-zaloba-spravne-trestanie.md)
 
 - *NSS SR* [8Stk/15/2025](judikatura/NSS-SR-8Stk-15-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 26. 3. 2026, rozsudok, citovaná pasáž
   > „jednou zo základných zásad trestného konania je zásada ne bis in idem (čl. 50 ods. 5 Ústavy a § 2 ods. 8 zákona č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov). Podstatou tejto zásady je to, aby tá istá osoba nebola za ten istý skutok viackrát trestaná. Ide pritom o zásadu, ktorú, resp. dodržanie ktorej musia tak správny ako aj kasačný súd vo veciach správneho trestania skúmať z úradnej povinnosti“
+
+### [§ 198 — Sankčná moderácia](10-tretia-cast-druha-hlava-zaloba-spravne-trestanie.md)
+
+- *NSS SR* [1Stk/1/2023](judikatura/NSS-SR-1Stk-1-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/9cf9b458-e77f-4525-a8a6-174c32b4474f)) — 30. 1. 2025, rozsudok, citovaná pasáž
+  > „K uvedenému kasačný súd uvádza, že krajský súd v tejto otázke postupoval správne, pretože sťažovateľ sa v správnej žalobe vskutku domáhal len upustenia od potrestania v zmysle § 198 ods. 1 písm. b) SSP, pričom správny súd je týmto návrhom viazaný. Ustanovenie § 195 písm. d) SSP upravuje viazanosť krajského súdu rozsahom a dôvodmi žaloby, nie však žalobným návrhom, ako sa mylne domnieva sťažovateľ.“
+- *NSS SR* [4Sfk/44/2025](judikatura/NSS-SR-4Sfk-44-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3bde1ecb-bb69-46bc-887b-f79aa1ef152c)) — 25. 9. 2025, rozsudok, citovaná pasáž
+  > „Vychádzajúc aj z vyššie uvedených ustanovení je vo všeobecnosti potrebné uviesť, že moderácia je nástrojom súdnej kontroly, ktorým môže správny súd zasiahnuť do výšky požadovaného peňažného plnenia, resp. sankcie, ak by jej plné uplatnenie bolo napr. neprimerané alebo neprimerane tvrdé.“
+- *NSS SR* [1Sfk/20/2025](judikatura/NSS-SR-1Sfk-20-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 26. 11. 2025, rozsudok, citovaná pasáž
+  > „Nakoľko sťažovateľ uplatnil návrh na peňažnú moderáciu správnym súdom ako eventuálny petit, t. j. až pre prípad, že by neuspel so zrušujúcim žalobným návrhom, správny súd sa v prípade nevyhovenia návrhu na zrušenie preskúmavaného rozhodnutia taktiež opätovne vysporiada aj s návrhom na peňažnú moderáciu. Tento posúdi na základe ustanovenia § 192 SSP a nie § 198 SSP, keďže úrok z odkladu platenia dane má charakter peňažného plnenia a nie sankcie.“
 
 ### [§ 199 — Sociálne veci](11-tretia-cast-tretia-hlava-zaloba-socialne-veci.md)
 
@@ -272,12 +375,26 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
 - *NSS SR* [4Svk/26/2024](judikatura/NSS-SR-4Svk-26-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/5975bc33-b83a-4fe9-bc27-f72a5955f35d)) — 11. 12. 2024, uznesenie, citovaná pasáž
   > „Kasačný súd naviac dodáva, že ustanovenie … mu neukladá povinnosť priznať odkladný účinok, ale len diskrečnú právomoc založenú na úvahe kasačného súdu, či zistí také závažné skutočnosti, ktoré by jeho priznanie odôvodňovali. Tu je potom potrebné zároveň doplniť, že keďže ide o návrhové konanie, bremeno preukázania toho, že okolnosti odôvodňujúce vyhovenie predmetnému návrhu zo strany súd, sú v skutočnosti na účastníkovi konania, ktorý o takýto úkon žiada.“
 
-### [§ 466 — Veľký senát](19-piata-cast-prva-hlava-kasacna-staznost.md)
+### [§ 450 — Postup správneho súdu po podaní kasačnej sťažnosti](19-piata-cast-prva-hlava-kasacna-staznost.md)
 
-- *NSS SR* [19SVs/8/2024](judikatura/NSS-SR-19SVs-8-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7a7d24a7-bd34-4128-bbb5-4c874081183f)) — 12. 5. 2026, uznesenie, citovaná pasáž
-  > „Veľký senát zároveň považoval za dostatočné rozhodnúť podľa § 466 ods. 5 písm. b) SSP len o samotnej (prvej) právnej otázke, ktorá je rozhodujúca pre posúdenie veci a postúpil vec senátu 2S, ktorý mu vec pôvodne postúpil. Tento senát následne na základe záverov veľkého senátu a v rozsahu sťažnostných bodov rozhodne o kasačnej sťažnosti sťažovateľa“
-- *NSS SR* [6Ssk/16/2024](judikatura/NSS-SR-6Ssk-16-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/3c2100bb-997d-424d-aa71-b744eb75dc69)) — 30. 1. 2025, rozsudok, citovaná pasáž
-  > „Najvyšší správny súd, viazaný záväzným právnym názorom veľkého senátu (§ 466 ods. 3 SSP), aplikoval jeho závery na prejednávanú vec, pričom dospel k záveru, že právne posúdenie preskúmavanej veci správnym súdom je správne a súladné so zákonom.“
+- *NSS SR* [7Ssk/97/2024](judikatura/NSS-SR-7Ssk-97-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/5e160f9d-7493-4f71-bddb-143b22814625)) — 26. 6. 2025, rozsudok, citovaná pasáž
+  > „Ustanovenie § 450 ods. 1 SSP upravuje len jednu situáciu, kedy správny súd vyzýva na odstránenie vád kasačnej sťažnosti. Je ňou situácia, keď sťažovateľ nie je v kasačnom konaní zastúpený advokátom a pritom nebol o tejto povinnosti riadne poučený. Iné vady kasačnej sťažnosti sa neodstraňujú“
+  >
+  > „Zároveň správny súd opomenul postup podľa § 450 ods. 3 SSP, teda doručiť kasačnú sťažnosť žalovanej na vyjadrenie, čo dodatočne urobil kasačný súd. Na tejto povinnosti nič nemení, ak kasačná sťažnosť prípadne nemá náležitosti podľa § 445 ods. 1 SSP.“
+- *NSS SR* [3Svk/37/2024](judikatura/NSS-SR-3Svk-37-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 24. 9. 2025, uznesenie, citovaná pasáž
+  > „Ak bola sťažovateľka o povinnosti spísania kasačnej sťažnosti advokátom riadne poučená a túto povinnosť nesplnila, kasačný súd môže kasačnú sťažnosť odmietnuť podľa § 459 písm. d) SSP bez toho, aby sťažovateľa na túto zásadnú vadu vyzýval podľa § 450 ods. 1 SSP. Spísanie kasačnej sťažnosti advokátom má svoj význam, pretože sa tým obmedzuje prípadné nebezpečenstvo ujmy, ktorá by mohla sťažovateľke eventuálne vzniknúť v dôsledku nekvalifikovanosti jej podania.“
+- *NSS SR* [4Stk/4/2025](judikatura/NSS-SR-4Stk-4-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0acf920a-d816-4e22-a465-9d4cf1f40a4d)) — 26. 3. 2025, uznesenie, citovaná pasáž
+  > „Predpokladom konania o kasačnej sťažnosti na kasačnom súde je predchádzajúce vykonanie úkonov a postupu podľa § 450 a 451 SSP správnym súdom (ktorý vydal napadnuté rozhodnutie) a následné riadne predloženie kasačnej sťažnosti spolu so súdnym spisom vecne príslušnému kasačnému súdu.“
+
+### [§ 454 — Rozhodujúci skutkový a právny stav](19-piata-cast-prva-hlava-kasacna-staznost.md)
+
+- *NSS SR* [4Sfk/9/2024](judikatura/NSS-SR-4Sfk-9-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/e666b103-6b53-4cb1-a96d-889c0a173d34)) — 22. 1. 2025, rozsudok, citovaná pasáž
+  > „po právoplatnom skončení konania na krajskom súde a vydaní napadnutého rozsudku síce kasačný súd v inom konaní zrušil rozhodnutie žalovaného vydané vo vyrubovacom konaní (sp. zn. 8Sžfk/44/2020), avšak táto zmena nastala až po rozhodnutí krajského súdu vo veci, pričom pre posúdenie zákonnosti postupu a rozsudku krajského súdu je pre kasačný súd rozhodujúci stav v čase vyhlásenia alebo vydania napadnutého rozhodnutia správneho súdu“
+
+### [§ 460 — Zastavenie konania](19-piata-cast-prva-hlava-kasacna-staznost.md)
+
+- *NSS SR* [7Ssk/32/2026](judikatura/NSS-SR-7Ssk-32-2026-0724100629-3.md) ([plný text](https://obcan.justice.sk/content/public/item/64033c6e-8637-45b6-9934-6bf3b4592810)) — 27. 5. 2026, uznesenie, citovaná pasáž
+  > „V zmysle ust. § 186 ods. 2 SSP v spojení s § 447 ods. 2 SSP odkladný účinok priznaný kasačnej sťažnosti zaniká právoplatnosťou meritórneho rozhodnutia o kasačnej sťažnosti, teda právoplatným skončením kasačného konania. Takýmto skončením konania je aj vydanie konečného procesného rozhodnutia, preto zánik odkladného účinku nastáva aj právoplatnosťou rozhodnutia o zastavení kasačného konania.“
 
 ### [§ 491 — Základné prechodné pravidlo](20-piata-cast-druha-hlava-obnova-konania.md)
 
@@ -386,15 +503,6 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
 - *NSS SR* [13SžNSS/3/2022](judikatura/NSS-SR-13SžNSS-3-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 18. 10. 2023, uznesenie, citovaná pasáž
   > „S odkazom na znenie § 493f ods. 3 SSP Najvyšší správny súd Slovenskej republiky dospel k záveru, že vo veci rozhodovania o podanej žalobe na obnovu konania nie je daná jeho vecná príslušnosť, pretože rozhodnutie o žalobe na ochranu pred nezákonným zásahom orgánu verejnej správy (uznesenie sp. zn. 9Sžz/3/2013 z 29.01.2014) nezodpovedá žiadnej z vecí upravených v § 11 písm. a) až g) Správneho súdneho poriadku a súčasne vecne a miestne príslušným na rozhodnutie je v zmysle § 493f ods. 2 SSP Správny súd v Bratislave, keďže v jeho obvode má sídlo žalovaný.“
 
-### [§ 175 — Rozhodovanie o nároku na náhradu trov a o ich výške](08-druha-cast-piata-hlava-trovy-konania.md)
-
-- *NSS SR* [1Svk/22/2024](judikatura/NSS-SR-1Svk-22-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/10c52dda-dc3b-4d71-90e0-faa20bf5020b)) — 21. 2. 2025, uznesenie, citovaná pasáž
-  > „Kasačný súd primárne konštatuje, že otázka hodnotenia účelnosti trov konania je otázkou, ktorá nepatrí do predmetu tohto kasačného konania.“
-  >
-  > „Proti takémuto uzneseniu správneho súdu vydanému súdnym úradníkom je v zmysle § 152 ods. 1 SSP prípustná sťažnosť, o ktorej rozhodne správny súd.“
-  >
-  > „Táto námietka by mala relevanciu len vo vzťahu k výške priznaných trov konania, o ktorej rozhoduje súdny úradník samostatným uznesením vydaným podľa § 175 ods. 2 SSP.“
-
 ### [§ 445 — Náležitosti kasačnej sťažnosti](19-piata-cast-prva-hlava-kasacna-staznost.md)
 
 - *NSS SR* [1Svk/11/2024](judikatura/NSS-SR-1Svk-11-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/125df9d5-ee50-4a36-97da-74326bb6b4d8)) — 30. 9. 2024, uznesenie, citovaná pasáž
@@ -432,6 +540,11 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   > „Právna úprava náhrady trov konania obsiahnutá v SSP je založená prevažne na princípe procesného úspechu (§ 167 až 169 SSP), kde nárok na náhradu vzniká procesne úspešnému účastníkovi konania (prípadne ďalším účastníkom konania) proti procesne neúspešnému účastníkovi konania. Táto zásada je doplnená osobitnou záujmovou zásadou (§ 170 SSP) a zásadou zavinenia (§ 171 SSP).“
   >
   > „V rámci osobitnej záujmovej zásady právna úprava vylučuje nárok účastníkov konania na náhradu trov konania, ak bolo konanie začaté na základe žaloby prokurátora (§ 170 písm. c) SSP).“
+
+### [§ 98 — Odmietnutie žaloby](05-druha-cast-druha-hlava-priebeh-konania.md)
+
+- *NSS SR* [6Svk/3/2026](judikatura/NSS-SR-6Svk-3-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/9225e22b-c112-408c-8128-05e2fd24e39a)) — 25. 3. 2026, uznesenie, citovaná pasáž
+  > „Odmietnutie druhej správnej žaloby správnym súdom pre litispendenciu je potrebné považovať za nezákonné a predčasné, a tým spôsobilé vo svojich dôsledkoch zmariť prístup žalobcu k súdu, keďže i prvá správna žaloba môže byť neskôr odmietnutá, a to ako podaná bez povinného právneho zastúpenia v zmysle § 49 ods. 1 alebo § 50 SSP. Otázka existencie povinného zastúpenia a následne i totožnosti žalobcu v zmysle § 98 ods. 1 písm. b) SSP konštituuje v konaní o druhej správnej žalobe predbežnú otázku, pre ktorú je z dôvodu právnej istoty vhodné konanie o druhej správnej žalobe prerušiť až do jej vyriešenia v konaní o prvej správnej žalobe.“
 
 ### [§ 5 — Základné princípy konania](01-prva-cast-prva-hlava-zakladne-ustanovenia.md)
 
@@ -512,3 +625,43 @@ Vyťažených bolo 113 judikatúrnych téz z 109 miestnych rozhodnutí.
   > „Správny súd nebol povinný námietky sťažovateľky v tomto smere za ňu sám dopĺňať.“
 - *NSS SR* [8Sfk/8/2024](judikatura/NSS-SR-8Sfk-8-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 27. 11. 2024, uznesenie, citovaná pasáž
   > „V súvislosti s podanou kasačnou sťažnosťou kasačný súd uvádza, že ustanovenie § 182 ods. 1 SSP upravuje osobitné náležitosti správnej žaloby. Jednou z týchto náležitostí je aj žalobný návrh - návrh výroku rozhodnutia súdu. Kasačný súd nespochybňuje úvahu správneho súdu, že petity (žalobné návrhy) v správnom súdnictve v zásade nie sú dané vôľou účastníkov konania, ale zákonom. Na druhej strane však dáva do pozornosti správneho súdu to, že každé podanie, vrátane správnej žaloby a jej náležitostí, je správny súd povinný posudzovať podľa obsahu (§ 55 ods. 3 SSP), pričom vady podania (vrátane správnej žaloby) sa stávajú dôvodom na jeho odmietnutie až v prípade, ak majú takú intenzitu, že predstavujú nepreklenuteľnú prekážku v konaní (§ 59 ods. 3 veta za bodkočiarkou SSP).“
+
+### [§ 100 — Prerušenie konania](05-druha-cast-druha-hlava-priebeh-konania.md)
+
+- *NSS SR* [6Ssk/92/2025](judikatura/NSS-SR-6Ssk-92-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/23586b79-45e3-4112-906b-d5ef406e9ce1)) — 27. 8. 2025, rozsudok, citovaná pasáž
+  > „V tejto súvislosti kasačný súd zdôrazňuje, že predpokladom postupu podľa … je skutočnosť, že správny súd dospeje pred rozhodnutím vo veci k záveru, že sú splnené podmienky na konanie o súlade právnych predpisov. Správny súd však k takémuto záveru nedospel, hoci sa uvedenými úvahami (keďže tieto podnecoval žalobca už v správnej žalobe) zaoberal.“
+- *NSS SR* [2Sfk/37/2025](judikatura/NSS-SR-2Sfk-37-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0e40db46-1e1d-4ea6-875f-8e4ec79a32d3)) — 25. 5. 2026, rozsudok, citovaná pasáž
+  > „Keďže Súdny dvor už v tomto ohľade rozhodol, pričom jeho závery sú bez pochybností jasné a zrejmé, kasačný súd, pretože za týchto okolností nebol povinný obrátiť sa naň, nepredkladal tomuto prejudiciálne otázky. Nepristúpil preto k prerušeniu konania podľa § 100 ods. 1 písm. c) SSP.“
+  >
+  > „Kasačný súd, pretože nevzhliadol dôvody na prerušenie konania v intenciách … rozhodol v súlade s § 25 SSP v spojení s § 162 ods. 2 CSP tak, že návrh na prerušenie kasačného konania zamietol.“
+- *NSS SR* [7Ssk/84/2025](judikatura/NSS-SR-7Ssk-84-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3e394de3-f65f-4a7d-acaa-0c77968beb23)) — 25. 11. 2025, uznesenie, citovaná pasáž
+  > „Za týchto skutkových okolností sa kasačný súd stotožnil s názorom žalobcu, že v danom prípade je správny taký postup správneho súdu, že prejedná vec bez prerušenia konania s prihliadnutím na skutkový stav, ktorý tu bol v čase vydania preskúmavaného rozhodnutia.“
+  >
+  > „Kasačný súd teda konštatuje, že neboli splnené podmienky na prerušenie súdneho konania podľa … pretože konanie, ktoré prebieha na Správnom súde v Bratislave nerieši otázku, ktorá by mohla mať význam pre rozhodnutie správneho súdu.“
+
+### [§ 13 — Miestna príslušnosť](02-prva-cast-druha-hlava-pravomoc-a-prislusnost.md)
+
+- *NSS SR* [8Spp/1/2026](judikatura/NSS-SR-8Spp-1-2026.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 20. 5. 2026, uznesenie, citovaná pasáž
+  > „Keďže, na rozdiel od právneho postavenia žalovaného v konaní o všeobecnej správnej žalobe (§ 180 ods. 3 SSP), zákonodarca neupravuje právne nástupníctvo medzi prvostupňovými orgánmi na účely určovania miestnej príslušnosti, pri určovaní miestnej príslušnosti je potrebné v predmetnej veci vychádzať z faktického a aktuálneho stavu, že ku dňu začatia konania už prvostupňový orgán neexistoval, a teda nemal ani sídlo. Za tohto stavu preto ide o situáciu, keď miestnu príslušnosť podľa § 13 ods. 1 SSP nemožno určiť, a je preto potrebné aplikovať § 13 ods. 2 SSP.“
+- *NSS SR* [3Spp/3/2022](judikatura/NSS-SR-3Spp-3-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/c0ef6efa-6726-4f2d-a824-782e03eef920)) — 28. 7. 2022, uznesenie, citovaná pasáž
+  > „Vychádzajúc zo zásady hospodárnosti konania je preto povinnosťou správneho súdu otázky príslušnosti a právomoci riešiť v zásade na začiatku konania, keďže ide o základné procesné podmienky určujúce rozhodujúci orgán.“
+  >
+  > „Keďže vykonávanie procesných úkonov po začatí konania v správnom súdnictve nie je spôsobilé založiť miestnu príslušnosť pôvodne miestne nepríslušného správneho súdu, na rozhodnutie a prejednanie predmetnej veci je miestne príslušný Krajský súd v Trnave.“
+- *NSS SR* [1Spp/3/2022](judikatura/NSS-SR-1Spp-3-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/bc4123d5-c17c-4edf-bb52-1a2694d82138)) — 28. 6. 2022, uznesenie, citovaná pasáž
+  > „Jedine na základe určitého a jednoznačného vymedzenia predmetu podania - žaloby je totiž následne možné stanoviť príslušnosť správneho súdu na jej prejednanie vrátane miestnej príslušnosti v zmysle § 13 SSP.“
+
+### [§ 466 — Veľký senát](19-piata-cast-prva-hlava-kasacna-staznost.md)
+
+- *NSS SR* [19SVs/8/2024](judikatura/NSS-SR-19SVs-8-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7a7d24a7-bd34-4128-bbb5-4c874081183f)) — 12. 5. 2026, uznesenie, citovaná pasáž
+  > „Veľký senát zároveň považoval za dostatočné rozhodnúť podľa § 466 ods. 5 písm. b) SSP len o samotnej (prvej) právnej otázke, ktorá je rozhodujúca pre posúdenie veci a postúpil vec senátu 2S, ktorý mu vec pôvodne postúpil. Tento senát následne na základe záverov veľkého senátu a v rozsahu sťažnostných bodov rozhodne o kasačnej sťažnosti sťažovateľa“
+- *NSS SR* [6Ssk/16/2024](judikatura/NSS-SR-6Ssk-16-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/3c2100bb-997d-424d-aa71-b744eb75dc69)) — 30. 1. 2025, rozsudok, citovaná pasáž
+  > „Najvyšší správny súd, viazaný záväzným právnym názorom veľkého senátu (§ 466 ods. 3 SSP), aplikoval jeho závery na prejednávanú vec, pričom dospel k záveru, že právne posúdenie preskúmavanej veci správnym súdom je správne a súladné so zákonom.“
+
+### [§ 183 — Rozšírenie a doplnenie žaloby](09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md)
+
+- *NSS SR* [1Svk/32/2024](judikatura/NSS-SR-1Svk-32-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 25. 4. 2025, uznesenie, citovaná pasáž
+  > „Lehota, ktorá bola stanovená Krajským súdom v Bratislave na odstránenie vád podania podľa § 59 ods. 1 v spojení s 58 ods. 2 SSP v žiadnom prípade nemôže prelomiť koncentračnú zásadu vo vzťahu k špecifikácii žalobných bodov, ktorá vyplýva zo zákonných ustanovení § 183 SSP v spojitosti s § 181 ods. 1 a 4 SSP. V prípade, žeby tomu tak bolo, subjekty legitimované podať správne žaloby by si podávaním tzv. bianko správnych žalôb bez akéhokoľvek vymedzenia žalobných … bodov a ich dopĺňaním až na základe výzvy súdu mohli vo svojej podstate umelo predlžovať lehotu na podanie správnej žaloby, čím by sa obchádzal účel zákonných ustanovení § 183 SSP a § 181 ods. 1 a 4 SSP.“
+- *NSS SR* [5Svk/33/2024](judikatura/NSS-SR-5Svk-33-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/9f68e2cd-4ab5-4892-a40e-71d0f41f5e9d)) — 29. 1. 2026, rozsudok, citovaná pasáž
+  > „Postup správneho súdu podľa § 191 ods. 3 SSP (zrušenie aj rozhodnutia orgánu verejnej správy nižšieho stupňa) je tak možný iba na návrh žalobcu. Potreba výslovného návrhu na zrušenie skôr vydaného rozhodnutia alebo opatrenia zvýrazňuje v správnom súdnictve bezvýnimočne uplatňovaný dispozičný princíp.“
+  >
+  > „Sťažnostnú námietku sťažovateľa podľa … ktorou namietol zrušenie prvostupňového rozhodnutia bez návrhu (§ 191 ods. 3 SSP) podaného v lehote na podanie správnej žaloby (§ 183 SSP), preto kasačný súd vyhodnotil ako dôvodnú.“

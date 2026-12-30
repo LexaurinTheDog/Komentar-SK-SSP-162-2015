@@ -16,6 +16,13 @@
 
 > „Z dikcie vyššie citovaného ustanovenia § 49 je zrejmé, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou, ktorá vyplýva z povahy správneho súdnictva, keďže sa … v ňom preskúmava zákonnosť rozhodnutí alebo opatrení orgánov verejnej správy a riešia sa prevažne právne otázky.“
 
+**K § 49 — Povinné zastúpenie žalobcu advokátom:**
+
+> „Z vyššie citovaného ustanovenia vyplýva, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou v zmysle § 97 SSP, ktorej splnenie musí správny súd vždy vyžadovať, pokiaľ nie je splnená niektorá z výnimiek podľa § 49 ods. 2 SSP.“
+>
+> „Zastúpenie advokátom musí byť v prípade každého úkonu žalobcu až do právoplatného skončenia konania, na ktoré sa povinné zastúpenie vzťahuje. Ak dôjde k zániku splnomocnenia počas konania (čo je predmetom preskúmavanej veci), je žalobca povinný zvoliť si advokáta bez zbytočného odkladu. Nezastúpeného žalobcu správny súd poučí a vyzve na odstránenie nedostatku povinného zastúpenia podľa § 49 ods. 1 SSP pod hrozbou zastavenia konania a to s poukazom na ust. § 161 ods. 3 posledná veta CSP v spojení s § 25 SSP. Ak si žalobca napriek výzve a poučeniu správneho súdu nového advokáta nezvolí, správny súd konanie podľa § 99 písm. b) SSP zastaví.“
+
 ## Citované v komentári
 
 - § 97 — Skúmanie podmienok konania — [05-druha-cast-druha-hlava-priebeh-konania.md](../05-druha-cast-druha-hlava-priebeh-konania.md)
+- § 49 — Povinné zastúpenie žalobcu advokátom — [04a-druha-cast-prva-hlava-a.md](../04a-druha-cast-prva-hlava-a.md)

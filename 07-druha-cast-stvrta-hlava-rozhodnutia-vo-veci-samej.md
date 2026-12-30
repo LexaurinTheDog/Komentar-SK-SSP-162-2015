@@ -204,6 +204,15 @@ Tretí odsek stanovuje lehotu na vyhotovenie a odoslanie rozsudku — spravidla 
 
 Ustanovenie upravuje inštitút opravy zrejmých nesprávností v rozsudku, ktorý slúži na odstránenie chýb formálnej, technickej povahy (preklepy, chyby vo výpočtoch, nesprávne uvedenie mena a podobné zrejmé omyly), nie na vecnú zmenu rozhodnutia. Súd môže konať kedykoľvek, teda aj po nadobudnutí právoplatnosti, a to aj bez návrhu (ex offo), keďže ide o zabezpečenie súladu písomného vyhotovenia so skutočne vysloveným (vyhláseným) rozsudkom, nie o prelomenie jeho záväznosti. O oprave sa rozhoduje samostatným opravným uznesením, ktoré sa doručuje rovnakému okruhu osôb ako samotný rozsudok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžk/20/2018](https://www.nsud.sk/data/att/cbb/513273.0794c3.pdf) — 5. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-20-2018.md)
+  > „Kasačný súd dáva do pozornosti krajského súdu, že neprichádza do úvahy, aby súd opravným uznesením menil formu svojho rozhodnutia z dôvodu, že si neskôr uvedomil jej nesprávnosť. A teda postupom podľa § 143 SSP nemožno meniť formu rozhodnutia súdu z rozsudku na uznesenie za situácie, kedy súd verejne vyhlásil rozsudok, čo je zaznamenané aj v zápisnici o vyhlásení rozhodnutia, hoci mal v zmysle zákona rozhodnúť formou uznesenia. Uvedené nemožno považovať za inú zrejmú nesprávnosť, tak ako to má na mysli § 143 SSP.“
+- *NSS SR* [10Sžfk/35/2021](https://obcan.justice.sk/content/public/item/8cf563ce-2254-43d4-9582-131ebe497408) — 21. 12. 2023, opravné uznesenie · [karta rozhodnutia](judikatura/NSS-SR-10Sžfk-35-2021.md)
+  > „Zvýrazňuje, že výrok II. rozsudku kasačného súdu je v zjavnom rozpore s jeho odôvodnením a ide o zrejmú chybu (omyl), ktorá vznikla pri koncipovaní rozsudku kasačného súdu. V prípade, ak by kasačný súd zvolil výklad, ktorý by uprednostnil absolútnu nemennosť hoc aj očividne nezmyselného a chybného výroku rozsudku kasačného súdu, došlo by tak k prehnane reštriktívneho výkladu tohto ustanovenia a kasačný súd by nezohľadnil právo žalobcu na zákonné (teda aj správne) rozhodnutie vyplývajúce z čl. 46 ods. 1 ústavy.“
+- *NSS SR* [6Asan/24/2019](https://www.nssud.sk/rozhodovacia-cinnost/) — 2. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Asan-24-2019.md)
+  > „Kasačný súd považuje vyššie uvedený formulačný nedostatok vo výroku I. napadnutého … rozsudku za chybu v písaní, resp. za inú zrejmú nesprávnosť v zmysle § 143 SSP, nakoľko ide celkom zjavne o rozpor medzi obsahom verejnomocenskej autoritatívnej vôle, ktorú krajský súd svojím rozhodnutím v okamihu jeho vyhlásenia (vydania) prejaviť chcel a ktorej obsah je bezpečne poznateľný.“
+
 ### § 144 — Doplnenie rozsudku
 
 > **§ 144**
@@ -249,6 +258,14 @@ Prvý odsek stanovuje základné pravidlo, podľa ktorého rozsudok nadobúda pr
 Vymedzenie okruhu vecí v druhom odseku zahŕňa najmä daňové konania po vyčerpaní riadneho opravného prostriedku, konania o dohľade nad verejným obstarávaním, veci správneho trestania a veci administratívneho vyhostenia a zákazu vstupu — teda oblasti s vyššou mierou zásahu do práv jednotlivca alebo s väzbou na osobitné odvetvové predpisy, kde má zmysel poskytnúť účastníkovi priestor na zváženie podania kasačnej sťažnosti skôr, než rozsudok nadobudne právne účinky. Tretí odsek reaguje na osobitnú naliehavosť vecí zaistenia skrátením lehoty na sedem dní, čím sa zohľadňuje potreba rýchleho vyjasnenia právneho postavenia zaistenej osoby.
 
 Štvrtý a piaty odsek vyjadrujú klasické účinky právoplatnosti — záväznosť výroku pre široký okruh subjektov (účastníkov, osoby zúčastnené, zainteresovanú verejnosť aj orgány verejnej moci) a prekážku rozhodnutej veci (res iudicata), ktorá bráni opätovnému prejednávaniu a rozhodovaniu tej istej veci. Tieto účinky sú kľúčové pre právnu istotu a stabilitu právnych vzťahov založených právoplatným rozhodnutím.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/16/2023](https://obcan.justice.sk/content/public/item/f23869b3-2453-49e9-90aa-a419d50dd63b) — 30. 3. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-16-2023.md)
+  > „Právny záver kasačného súdu podporuje aj účel odlišne upraveného momentu nadobudnutia právoplatnosti rozsudku v prípadoch podľa § 145 ods. 2 SSP. V odseku 2 § 145 SSP boli na základe pripomienok v medzirezortnom pripomienkovom konaní ako výnimka zohľadnené možné situácie, kedy krajský súd vyhovie žalobe, pričom toto rozhodnutie bude následne na základe kasačnej sťažnosti najvyšším súdom zrušené, pričom v medziobdobí od právoplatnosti rozhodnutia krajského súdu do rozhodnutia najvyššieho súdu vo veci samej alebo o priznaní odkladného účinku kasačnej sťažnosti (§ 447 SSP), by žalovaný orgán verejnej správy musel postupovať tak, že následné obnovenie stavu pred týmto postupom by bolo buď nemožné alebo len ťažko dosiahnuteľné“
+  *Poznámka:* Rozhodnutie sa týka lehoty na kasačnú sťažnosť podľa znenia, v ktorom sa pri výnimkách podľa ods. 2 uplatňovala lehota 30 dní; aktuálne znenie ods. 2 viaže právoplatnosť na lehotu jedného mesiaca.
+- *NSS SR* [7Ssk/60/2023](https://obcan.justice.sk/content/public/item/25aad646-9626-4c53-862d-0483dbb8798a) — 31. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-60-2023.md)
+  > „Ako už bolo vyššie uvedené, v zmysle § 145 ods. 4 SSP sú súdy pri riešení konkrétnej veci účastníka konania povinné rešpektovať právoplatné rozhodnutie vydané v inom konaní týkajúcom sa tohto účastníka. Tým sa však súdne rozhodnutie nestáva prameňom práva, pretože nezaväzujú neurčitý počet prijímateľov - nejde o všeobecne záväzný právny predpis, ale vzťahujú sa len na účastníkov konania.“
 
 ### § 146 — Vykonateľnosť rozsudku
 

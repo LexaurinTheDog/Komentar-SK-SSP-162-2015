@@ -109,6 +109,15 @@ Odsek 2 stanovuje osobitné pravidlo pre žaloby prokurátora a zainteresovanej 
 
 Odsek 3 rieši prípad sukcesie právomoci medzi orgánmi verejnej správy — ak rozhodovacia pôsobnosť pôvodne príslušného orgánu (podľa odsekov 1 alebo 2) prešla na iný orgán, stáva sa žalovaným tento nástupnícky orgán. Ide o riešenie situácie organizačných zmien vo verejnej správe (napr. zrušenie alebo reorganizácia úradu), aby procesné postavenie žalovaného zodpovedalo aktuálnemu nositeľovi príslušnej pôsobnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sk/35/2020](https://obcan.justice.sk/content/public/item/8020b1b1-0006-49aa-9e8b-50ebe08d66a2) — 28. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Sk-35-2020.md)
+  > „Rozhodnutie orgánu verejnej správy uvedené v § 177 SSP musí byť vydané žalovaným, ktorým je v zmysle § 180 ods. 1 SSP orgán, ktorý rozhodoval o riadnom opravnom prostriedku. Skutočnosť, že sa preskúmava rozhodnutie, ktoré vydal tento orgán, explicitne vyplýva z dikcie § 190 SSP, ktorý stanovuje možnosť zamietnuť žalobu po preskúmaní rozhodnutia žalovaného, nie orgánu, ktorý rozhodoval v prvom stupni.“
+  >
+  > „Z uvedeného vyplýva, že nikdy nie je možné zrušiť samostatne len prvostupňové rozhodnutie bez zrušenia rozhodnutia odvolacieho orgánu. Zákon teda ako spôsobilý predmet súdneho prieskumu vylučuje samostatné prvostupňové rozhodnutie, ak bolo v inštančnom postupe vydané rozhodnutie odvolacieho orgánu.“
+- *NS SR* [5Sžk/31/2017](https://obcan.justice.sk/content/public/item/c9e2c910-0233-4895-8dc3-e1c1958d25ee) — 28. 6. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžk-31-2017.md)
+  > „V súvislosti s otázkou pasívnej procesnej legitimácie pri správnej žalobe prokurátora, kasačný súd taktiež uvádza, že v prípade tzv. prokurátorskej žaloby ustanovenia § 180 ods. 2 S.s.p. za žalovaného označuje orgán verejnej správy, ktorý rozhodol v poslednom stupni. Ako orgán verejnej správy tak prichádza do úvahy jednak orgán verejnej správy, ktorý rozhodol v prvom a zároveň aj v poslednom stupni, ak účastník v administratívnom konaní nevyčerpal riadny opravný prostriedok a jednak orgán verejnej správy, ktorý rozhodol o riadnom opravnom prostriedku podanom účastníkom konania.“
+
 ### § 181 — Lehota na podanie správnej žaloby
 
 > **§ 181**
@@ -279,6 +288,13 @@ Odsek 3 upravuje lehotu na rozhodnutie o samotnom návrhu na priznanie odkladné
 **Výklad:**
 
 Ustanovenie dopĺňa procesný rámec rozhodovania o návrhu na priznanie odkladného účinku podľa § 185 pre prípad, že súd dôvody na jeho priznanie nezistí — v takom prípade návrh uznesením zamietne. Ide o formálne vyjadrenie zásady, že o návrhu musí byť vždy výslovne rozhodnuté, či už kladne (§ 185), alebo záporne (toto ustanovenie), pričom negatívne rozhodnutie má rovnakú procesnú formu (uznesenie) ako rozhodnutie kladné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/5/2024](https://obcan.justice.sk/content/public/item/d29468cd-4079-4963-a491-c6654bb714c8) — 29. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-5-2024.md)
+  > „Najvyšší správny súd preto s poukazom na § 447 ods. 2 veta posledná SSP v spojení s § 188 SSP návrhu žalobcov na priznanie odkladného účinku kasačnej sťažnosti nevyhovel.“
+  >
+  > „Záverom najvyšší správny súd pripomína, že nepriznaním odkladného účinku kasačnej sťažnosti sa žiadnym spôsobom neprejudikuje rozhodnutie vo veci samej.“
 
 ### § 189 — Zrušenie priznaného odkladného účinku
 

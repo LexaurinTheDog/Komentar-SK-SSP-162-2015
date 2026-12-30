@@ -24,6 +24,15 @@ Kľúčovou zásadou je materiálne (obsahové) posudzovanie podania podľa odse
 
 Odsek 4 rieši časový moment účinnosti hmotnoprávnych úkonov urobených podaním. Voči správnemu súdu nastáva účinnosť doručením, zatiaľ čo voči ostatným subjektom konania (napríklad protistrane) až okamihom, keď sa o obsahu úkonu skutočne dozvedeli — teda nie automaticky doručením súdu, ale osobitným upovedomením v priebehu konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžk/18/2018](https://www.nsud.sk/data/att/016/513460.e6a15c.pdf) — 30. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Sžk-18-2018.md)
+  > „Ustanovenie § 55 ods. 3 SSP predstavuje dôležité interpretačné pravidlo, podľa ktorého každé podanie je nutné posudzovať podľa jeho obsahu, teda podľa toho, ako bolo navonok prejavené, nie podľa toho ako bolo označené v nadpise, alebo či medzi uskutočneným podaním a tvrdenou vnútornou vôľou konajúcej osoby je skutočný súhlas. Zmyslom tohto ustanovenia je posúdiť podanie tak, aby jeho výklad zodpovedal skutočnej vôli konajúcej osoby v čase uskutočnenia podania.“
+  >
+  > „To však platí len v prípade, ak je podanie perfektné, to znamená že spĺňa predpoklady ustanovené v § 57 SSP, prípadne niektoré ďalšie náležitosti stanovené osobitnými ustanoveniami SSP.“
+- *NSS SR* [8Sfk/8/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-8-2024.md)
+  > „Na druhej strane však dáva do pozornosti správneho súdu to, že každé podanie, vrátane správnej žaloby a jej náležitostí, je správny súd povinný posudzovať podľa obsahu (§ 55 ods. 3 SSP), pričom vady podania (vrátane správnej žaloby) sa stávajú dôvodom na jeho odmietnutie až v prípade, ak majú takú intenzitu, že predstavujú nepreklenuteľnú prekážku v konaní (§ 59 ods. 3 veta za bodkočiarkou SSP).“
+
 ### § 56 — Forma podania
 
 > **§ 56**
@@ -263,6 +272,11 @@ Ustanovenie obsahuje komplexnú úpravu počítania procesných lehôt podľa je
 Osobitné pravidlo platí pre prípad, keď posledný deň lehoty pripadne na sobotu alebo deň pracovného pokoja — lehota sa posúva na najbližší nasledujúci pracovný deň, s výnimkou lehôt určených na hodiny, kde sa táto ochrana neuplatňuje pre ich krátkosť a špecifickú povahu.
 
 Odsek 6 upravuje zachovanie lehoty — postačuje, ak sa v posledný deň lehoty urobí úkon priamo na súde, alebo sa podanie odovzdá subjektu povinnému ho doručiť (napríklad poštovému alebo inému doručovaciemu orgánu), pričom táto zásada sa vzťahuje aj na elektronické podania doručené mimo pracovného času správneho súdu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/12/2023](https://obcan.justice.sk/content/public/item/e02f2b1e-491c-404b-a0f0-e779195a36f1) — 16. 8. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-12-2023.md)
+  > „Vychádzajúc zo skutkových zistení daného prípadu a z citovanej právnej úpravy pokiaľ žalobca podal žalobu elektronicky s elektronickým podpisom dňa 11.6.2020, podal žalobu v lehote určenej zákonom, keďže žalobca podanie žaloby odovzdal elektronickou poštou v súlade s právnou úpravou ustanovenou v § 69 ods.6 SSP. Z uvedeného dôvodu pre včasnosť podania žaloby nie je rozhodujúca skutočnosť, kedy žaloba bola elektronickou poštou doručená súdu“
 
 ### § 70
 

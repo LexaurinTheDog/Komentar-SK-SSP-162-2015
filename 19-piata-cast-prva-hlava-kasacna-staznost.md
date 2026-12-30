@@ -364,6 +364,17 @@ Odsek 3 ukladá správnemu súdu povinnosť doručiť kasačnú sťažnosť vše
 
 Odsek 5 dáva správnemu súdu procesný nástroj na vynútenie súčinnosti — možnosť ukladať pokuty s cieľom vynútiť predloženie administratívnych spisov alebo iných podkladov potrebných na rozhodnutie, čo je dôležité najmä vo vzťahu k orgánom verejnej správy, ktoré disponujú administratívnym spisom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/97/2024](https://obcan.justice.sk/content/public/item/5e160f9d-7493-4f71-bddb-143b22814625) — 26. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-97-2024.md)
+  > „Ustanovenie § 450 ods. 1 SSP upravuje len jednu situáciu, kedy správny súd vyzýva na odstránenie vád kasačnej sťažnosti. Je ňou situácia, keď sťažovateľ nie je v kasačnom konaní zastúpený advokátom a pritom nebol o tejto povinnosti riadne poučený. Iné vady kasačnej sťažnosti sa neodstraňujú“
+  >
+  > „Zároveň správny súd opomenul postup podľa § 450 ods. 3 SSP, teda doručiť kasačnú sťažnosť žalovanej na vyjadrenie, čo dodatočne urobil kasačný súd. Na tejto povinnosti nič nemení, ak kasačná sťažnosť prípadne nemá náležitosti podľa § 445 ods. 1 SSP.“
+- *NSS SR* [3Svk/37/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 24. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-37-2024.md)
+  > „Ak bola sťažovateľka o povinnosti spísania kasačnej sťažnosti advokátom riadne poučená a túto povinnosť nesplnila, kasačný súd môže kasačnú sťažnosť odmietnuť podľa § 459 písm. d) SSP bez toho, aby sťažovateľa na túto zásadnú vadu vyzýval podľa § 450 ods. 1 SSP. Spísanie kasačnej sťažnosti advokátom má svoj význam, pretože sa tým obmedzuje prípadné nebezpečenstvo ujmy, ktorá by mohla sťažovateľke eventuálne vzniknúť v dôsledku nekvalifikovanosti jej podania.“
+- *NSS SR* [4Stk/4/2025](https://obcan.justice.sk/content/public/item/0acf920a-d816-4e22-a465-9d4cf1f40a4d) — 26. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Stk-4-2025.md)
+  > „Predpokladom konania o kasačnej sťažnosti na kasačnom súde je predchádzajúce vykonanie úkonov a postupu podľa § 450 a 451 SSP správnym súdom (ktorý vydal napadnuté rozhodnutie) a následné riadne predloženie kasačnej sťažnosti spolu so súdnym spisom vecne príslušnému kasačnému súdu.“
+
 ### § 451 — Predloženie veci kasačnému súdu
 
 > **§ 451**
@@ -448,6 +459,11 @@ Naproti tomu sťažnostným návrhom, teda navrhovaným výrokom rozhodnutia, ka
 **Výklad:**
 
 Ustanovenie zakotvuje zásadu, podľa ktorej kasačný súd posudzuje zákonnosť napadnutého rozhodnutia podľa skutkového a právneho stavu, aký tu bol v čase vyhlásenia alebo vydania tohto rozhodnutia správnym súdom, nie podľa stavu v čase rozhodovania kasačného súdu. Táto zásada zodpovedá prieskumnej povahe kasačného konania, ktoré má overiť správnosť postupu a rozhodnutia správneho súdu k okamihu, keď toto rozhodnutie vznikalo, a nadväzuje na zákaz uplatňovania nových skutočností podľa § 441.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sfk/9/2024](https://obcan.justice.sk/content/public/item/e666b103-6b53-4cb1-a96d-889c0a173d34) — 22. 1. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sfk-9-2024.md)
+  > „po právoplatnom skončení konania na krajskom súde a vydaní napadnutého rozsudku síce kasačný súd v inom konaní zrušil rozhodnutie žalovaného vydané vo vyrubovacom konaní (sp. zn. 8Sžfk/44/2020), avšak táto zmena nastala až po rozhodnutí krajského súdu vo veci, pričom pre posúdenie zákonnosti postupu a rozsudku krajského súdu je pre kasačný súd rozhodujúci stav v čase vyhlásenia alebo vydania napadnutého rozhodnutia správneho súdu“
 
 ### § 455 — Pojednávanie
 
@@ -545,6 +561,11 @@ Odmietnutie kasačnej sťažnosti tak predstavuje procesné rozhodnutie predchá
 **Výklad:**
 
 Ak sťažovateľ vezme kasačnú sťažnosť späť, kasačný súd konanie zastaví uznesením. Ide o logický dôsledok dispozičnej zásady — sťažovateľ môže so svojou sťažnosťou disponovať a jej stiahnutím ukončiť konanie bez meritórneho rozhodnutia. Na rozdiel od žaloby, kde sa na zmenu a späťvzatie žaloby v kasačnom konaní ustanovenia nepoužijú (§ 452 ods. 2), späťvzatie samotnej kasačnej sťažnosti má vlastný, tu upravený následok.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/32/2026](https://obcan.justice.sk/content/public/item/64033c6e-8637-45b6-9934-6bf3b4592810) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-32-2026-0724100629-3.md)
+  > „V zmysle ust. § 186 ods. 2 SSP v spojení s § 447 ods. 2 SSP odkladný účinok priznaný kasačnej sťažnosti zaniká právoplatnosťou meritórneho rozhodnutia o kasačnej sťažnosti, teda právoplatným skončením kasačného konania. Takýmto skončením konania je aj vydanie konečného procesného rozhodnutia, preto zánik odkladného účinku nastáva aj právoplatnosťou rozhodnutia o zastavení kasačného konania.“
 
 ### § 461 — Zamietnutie kasačnej sťažnosti
 

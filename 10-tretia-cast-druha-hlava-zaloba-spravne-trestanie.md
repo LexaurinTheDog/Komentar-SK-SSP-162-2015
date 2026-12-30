@@ -18,6 +18,13 @@ Odsek 1 definuje pojem správneho trestania pre účely Správneho súdneho pori
 
 Odsek 2 zakotvuje vzťah subsidiarity medzi druhou hlavou a všeobecnou úpravou správnej žaloby (prvá hlava tretej časti). Druhá hlava obsahuje len osobitné odchýlky, ktoré sú vyvolané špecifickou povahou trestania — najmä posilnením úlohy súdu pri zisťovaní skutkového stavu a možnosťou moderácie sankcie. Vo všetkom ostatnom (lehoty na podanie žaloby, náležitosti žaloby, odkladný účinok, rozsah preskúmavacej právomoci, druhy rozhodnutí súdu a podobne) sa použijú ustanovenia o všeobecnej správnej žalobe. Táto konštrukcia zodpovedá všeobecnej systematike tretej časti zákona, kde osobitné hlavy dopĺňajú a modifikujú všeobecnú úpravu len v nevyhnutnom rozsahu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1SVs/5/2022](https://obcan.justice.sk/content/public/item/1ebdbf81-f6e9-4390-961f-5628b44eee9f) — 27. 9. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1SVs-5-2022.md)
+  > „Pojem správneho trestania podľa § 194 ods. 1 SSP sa svojím rozsahom nekryje s pojmom trestného obvinenia podľa čl. 6 ods. 1 Dohovoru, keďže sa zaň napríklad nepovažujú kárne a disciplinárne delikty“
+  >
+  > „V dôsledku toho tak nemožno pri výklade rozsahu aplikácie § 194 ods. 1 SSP bez ďalšieho vychádzať z judikatúry Európskeho súdu pre ľudské práva k pojmu trestné obvinenie. Napriek tomu však treba prihliadať na to, že účelom úpravy § 194 a 195 SSP je práve zabezpečiť záruky z čl. 6 Dohovoru, ktoré sa týkajú trestného obvinenia. Preto je v rámci možností žiaduce uprednostniť výklad citovaných ustanovení, ktorý nebude viesť k rozporu s Dohovorom.“
+
 ### § 195 — Prelomenie viazanosti žalobnými bodmi
 
 > **§ 195**
@@ -116,3 +123,12 @@ Odsek 3 zakotvuje zákaz reformácie v neprospech žalobcu (zákaz reformationis
 Odsek 4 vyjadruje substitučný účinok moderačného rozsudku — výrok súdu nenahrádza celé rozhodnutie orgánu verejnej správy, ale iba tú jeho časť, ktorou bolo rozhodnuté o zmene druhu či výšky sankcie alebo o upustení od jej uloženia. V ostatných výrokoch (napríklad vo výroku o vine, o povinnosti nahradiť trovy konania a podobne) zostáva rozhodnutie orgánu verejnej správy nedotknuté, pokiaľ ho súd osobitne nezrušil postupom podľa všeobecnej úpravy správnej žaloby.
 
 Odsek 5 stanovuje obligatórne náležitosti výroku moderačného rozsudku — súd musí presne označiť napadnuté rozhodnutie alebo opatrenie, uviesť pôvodný druh a výšku sankcie uloženej orgánom verejnej správy a napokon uviesť nový druh a výšku sankcie určenej súdom, prípadne konštatovať upustenie od jej uloženia. Táto štruktúra výroku zabezpečuje transparentnosť a preskúmateľnosť moderačného rozhodnutia, keďže z neho musí byť jednoznačne zrejmé, v čom presne spočíva zásah súdu do pôvodného rozhodnutia o sankcii.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/1/2023](https://obcan.justice.sk/content/public/item/9cf9b458-e77f-4525-a8a6-174c32b4474f) — 30. 1. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-1-2023.md)
+  > „K uvedenému kasačný súd uvádza, že krajský súd v tejto otázke postupoval správne, pretože sťažovateľ sa v správnej žalobe vskutku domáhal len upustenia od potrestania v zmysle § 198 ods. 1 písm. b) SSP, pričom správny súd je týmto návrhom viazaný. Ustanovenie § 195 písm. d) SSP upravuje viazanosť krajského súdu rozsahom a dôvodmi žaloby, nie však žalobným návrhom, ako sa mylne domnieva sťažovateľ.“
+- *NSS SR* [4Sfk/44/2025](https://obcan.justice.sk/content/public/item/3bde1ecb-bb69-46bc-887b-f79aa1ef152c) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sfk-44-2025.md)
+  > „Vychádzajúc aj z vyššie uvedených ustanovení je vo všeobecnosti potrebné uviesť, že moderácia je nástrojom súdnej kontroly, ktorým môže správny súd zasiahnuť do výšky požadovaného peňažného plnenia, resp. sankcie, ak by jej plné uplatnenie bolo napr. neprimerané alebo neprimerane tvrdé.“
+- *NSS SR* [1Sfk/20/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 26. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-20-2025.md)
+  > „Nakoľko sťažovateľ uplatnil návrh na peňažnú moderáciu správnym súdom ako eventuálny petit, t. j. až pre prípad, že by neuspel so zrušujúcim žalobným návrhom, správny súd sa v prípade nevyhovenia návrhu na zrušenie preskúmavaného rozhodnutia taktiež opätovne vysporiada aj s návrhom na peňažnú moderáciu. Tento posúdi na základe ustanovenia § 192 SSP a nie § 198 SSP, keďže úrok z odkladu platenia dane má charakter peňažného plnenia a nie sankcie.“

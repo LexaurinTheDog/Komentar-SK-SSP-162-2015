@@ -96,6 +96,15 @@ Toto ustanovenie je „slovníkom" zákona a jeho pochopenie je kľúčové pre 
 
 Definícia „orgánu verejnej správy" je funkčná, nie inštitucionálna — rozhodujúce je, či subjekt (bez ohľadu na svoju právnu formu) rozhoduje o právach a povinnostiach v oblasti verejnej správy na základe osobitného predpisu. Preto pod túto definíciu spadajú nielen klasické orgány štátnej správy (písm. a) a samosprávy (písm. b), ale aj orgány záujmovej samosprávy (napr. profesijné komory, písm. c), a dokonca súkromnoprávne subjekty — právnické či fyzické osoby (písm. d) —, ktorým zákon zveril výkon verejnej správy (tzv. verejnoprávna delegácia). Písm. e) je zvyškovou kategóriou pre akékoľvek ďalšie subjekty s obdobným poverením.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/3/2025](https://obcan.justice.sk/content/public/item/80ade755-a4ad-4455-8a49-87f5284e6b9c) — 18. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-19SVs-3-2025.md)
+  > „Veľký senát sa stotožnil so sťažnostnou námietkou žalovanej, že pri vydávaní stanoviska o ne/súhlase s úhradou lieku, ktorý nie je zaradený v zozname kategorizovaných liekov podľa § 88 ods. 9 a 10 zákona č. 363/2011 Z. z., nekonala ako orgán verejnej správy podľa § 4 SSP, preto ňou vydané právne akty nie sú rozhodnutiami v zmysle § 3 ods. 1 písm. b) SSP alebo opatreniami podľa písmena c) tohto ustanovenia. Naopak, tieto akty sú súkromnoprávnymi aktami pri hospodárení zdravotnej poisťovne, ktorého súčasťou je aj úhrada zdravotnej starostlivosti (vrátane liekov a zdravotníckych pomôcok), podobne ako napr. oznámenia poisťovne o ne/poskytnutí poistného plnenia.“
+- *NSS SR* [1Svk/1/2025](https://obcan.justice.sk/content/public/item/975be6a0-095b-4aa7-a8a8-c337162687ca) — 23. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-1-2025.md)
+  > „Je pravdou, že žalobca označil ako žalovaného primátora mesta Malacky, žalovaný je však pri všeobecnej správnej žalobe určený zákonom (§ 180 ods. 1 v spojitosti s § 4 písm. b/ SSP) a správny súd tak bol oprávnený ustáliť si ho aj odlišne od žalobcu, a to podľa predmetu prieskumu uvedeného v správnej žalobe.“
+  >
+  > „V tejto súvislosti však kasačný súd podotýka, že primátor mesta (starosta obce) je v zmysle § 13 ods. 1, ods. 4 písm. c) a ods. 5 zákona č. 369/1990 Zb. o obecnom zriadení predstaviteľom a štatutárnym orgánom mesta (obce), ktorý zastupuje mesto (obec) vo vzťahu k štátnym orgánom.“
+
 ### § 5 — Základné princípy konania
 
 > **§ 5**

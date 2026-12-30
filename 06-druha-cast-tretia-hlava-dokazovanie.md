@@ -14,6 +14,17 @@
 
 Ustanovenie formuluje základné pravidlo, na ktorom stojí prieskumné (kasačné) správne súdnictvo — správny súd v zásade nezisťuje skutkový stav odznova, ale vychádza zo skutkových zistení, ku ktorým dospel orgán verejnej správy v administratívnom konaní. Toto pravidlo odráža deľbu úloh medzi administratívnou a súdnou mocou: skutkové zisťovanie je primárne úlohou orgánu verejnej správy, kým správny súd preskúmava zákonnosť jeho postupu a rozhodnutia. Druhá veta zároveň pripúšťa výnimku — správny súd môže vykonať dôkazy, ak sú nevyhnutné buď na preskúmanie zákonnosti napadnutého rozhodnutia či opatrenia (napr. overenie procesných vád), alebo priamo na rozhodnutie vo veci samej (typicky pri plnej jurisdikcii podľa § 192). Slovné spojenie „ak tento zákon neustanovuje inak" odkazuje najmä na nasledujúci § 120, ktorý taxatívne vymedzuje situácie, keď väzba na skutkový stav orgánu verejnej správy neplatí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/28/2023](https://obcan.justice.sk/content/public/item/48360b2a-595e-4c28-b410-5cc150b09b14) — 26. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-28-2023.md)
+  > „Podľa § 119 SSP správny súd vychádza zo skutkového stavu zisteného orgánom verejnej správy (resp. je ním dokonca viazaný, porov. úvodnú vetu § 120 SSP a contrario). Môže však vykonať dôkazy nevyhnutné na preskúmanie zákonnosti napadnutého rozhodnutia alebo opatrenia alebo na rozhodnutie vo veci. Predpoklady, za ktorých tak súd môže a má urobiť, vyplývajú zo žalobných bodov, resp. z tých okolností, na ktoré správny súd prihliada aj nad rozsah žalobných bodov (§ 134 ods. 2 SSP).“
+- *NSS SR* [2Sfk/3/2025](https://obcan.justice.sk/content/public/item/2471274e-4777-4268-878a-3f9a97923cd8) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-3-2025.md)
+  > „Kasačný súd rovnako nemôže prisvedčiť sťažnostnému bodu žalovaného, že správny súd mal postupovať podľa ustanovenia § 119 SSP a doplniť vo veci dokazovanie napr. dožiadaním žalovaného, v ktorom by ho požiadal o konkretizáciu, či vysvetlenie podkladov administratívneho spisu, ktorých nezrozumiteľnosť konštatoval.“
+  >
+  > „Správne konanie má byť založené na preukázaní právne významného konania, nie na predpokladoch. K odstráneniu rozporov správneho konania nemá dochádzať v konaní pred správnym súdom.“
+- *NSS SR* [8Sfk/52/2024](https://obcan.justice.sk/content/public/item/5606352d-2aa5-446a-b0a6-f46cc639aa83) — 14. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-52-2024.md)
+  > „Pokiaľ sťažovateľ poukazuje na ustanovenie § 119 SSP, tak toto sa uplatňuje v rámci dokazovania, ktoré je naviazané na právnu argumentáciu. Teda, pokiaľ sťažovateľ konkrétnu skutočnosť netvrdil, správny súd nemal dôvod nad rozsah a dôvody správnej žaloby vyhľadávať za sťažovateľa dôkazy s argumentáciou nesúvisiace.“
+
 ### § 120 — Vykonanie vlastného dokazovania správnym súdom
 
 > **§ 120**
