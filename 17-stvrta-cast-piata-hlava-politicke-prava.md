@@ -228,6 +228,10 @@ Náležitosti žaloby zodpovedajú štruktúre obvyklej pri iných žalobách v 
 
 Zákon stanovuje pevnú šesťmesačnú lehotu na rozhodnutie, počítanú od podania žaloby, a súčasne predpisuje formu rozhodnutia rozsudkom vydaným na pojednávaní. Na rozdiel od konania vo veciach registrácie strán (kde rozhoduje súd uzneseniami, spravidla bez nariadenia pojednávania) tu zákonodarca vyžaduje kontradiktórne prejednanie veci na pojednávaní vzhľadom na závažnosť následku — zánik politickej strany. Zákonná lehota na rozhodnutie zároveň vyjadruje požiadavku na primeranú rýchlosť konania, v ktorom je až do jeho skončenia politická strana vystavená právnej neistote.
 
+**Žaloba podaná pred zavedením lehoty.** Žaloba došla súdu 24. mája 2017. Súd zohľadnil šesťmesačnú lehotu podľa prechodného ustanovenia § 493a a uviedol, že uplynie 30. júna 2019. Keďže trestné konania stále prebiehali a žalobca nenavrhol prerušenie konania, rozhodol podľa aktuálneho stavu veci.
+
+*NS SR, rozsudok z 29. 4. 2019, [4Volpp/1/2017](https://obcan.justice.sk/content/public/item/515ba773-582b-4247-9b12-fa0c3692c62d), ECLI:SK:NSSR:2019:9017200083.1, body 1, 69, 70 a 139.*
+
 ### § 389 — Zamietnutie žaloby
 
 > **§ 389**
@@ -237,6 +241,10 @@ Zákon stanovuje pevnú šesťmesačnú lehotu na rozhodnutie, počítanú od po
 **Výklad:**
 
 Na rozdiel od konania o registrácii politických strán, kde sa zamietavé rozhodnutie vydáva uznesením, tu zákon predpisuje formu rozsudku, čo zodpovedá už spomínanej požiadavke pojednávania a meritórnemu charakteru rozhodovania o samotnej existencii politickej strany.
+
+**Dôkazné bremeno pri rozpustení strany.** Najvyšší súd skúmal, či na jednotlivé prejavy členov strany postačujú miernejšie opatrenia vrátane stíhania konkrétnych osôb. Samotné prebiehajúce trestné konania nepreukazovali vinu. Súd rozlíšil aj politicky nekorektný jazyk a protiprávnosť prejavu. Po vyhodnotení dôkazov dospel k záveru, že generálny prokurátor neuniesol dôkazné bremeno, a žalobu zamietol.
+
+*NS SR, rozsudok z 29. 4. 2019, [4Volpp/1/2017](https://obcan.justice.sk/content/public/item/515ba773-582b-4247-9b12-fa0c3692c62d), ECLI:SK:NSSR:2019:9017200083.1, výrok a body 139, 140 a 165 až 169.*
 
 ### § 390 — Rozhodnutie o rozpustení politickej strany
 

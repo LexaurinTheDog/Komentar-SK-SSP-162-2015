@@ -377,6 +377,9 @@ Vyťažených bolo 181 judikatúrnych téz z 171 miestnych rozhodnutí.
 
 ### [§ 252 — Predmet žaloby proti inému zásahu](14-stvrta-cast-druha-hlava-iny-zasah.md)
 
+
+**Zrušené uznesenie.** Nález Ústavného súdu SR II. ÚS 37/2026 z 31. 8. 2026. Podrobnosti sú v karte rozhodnutia.
+
 - *NSS SR* [1Svk/19/2024](judikatura/NSS-SR-1Svk-19-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/ae11a535-30bc-496d-bc25-3db7fdf7c6f0)) — 26. 6. 2025, uznesenie, citovaná pasáž
   > „Kasačný súd v uvedenej právnej veci konštatuje, že ustanovenia druhej hlavy štvrtej časti Správneho súdneho poriadku, ktoré upravujú konania o žalobe proti inému zásahu, v skutočnosti upravujú dva relatívne samostatné podtypy tejto žaloby.“
   >

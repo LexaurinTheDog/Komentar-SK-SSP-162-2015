@@ -26,6 +26,9 @@ Zákon medzi oboma formami žaloby počíta aj s ich vzájomnou zameniteľnosťo
 
 **Judikatúra (z miestnych zdrojov):**
 
+
+**Zrušené uznesenie.** Nález Ústavného súdu SR z 31. 8. 2026, [II. ÚS 37/2026](https://www.ustavnysud.sk/docDownload/6b5bc9b4-a526-4137-885a-edc29251962c). Ústavný súd v bodoch 18 a 19 posúdil jednotlivé zásahy ako samostatné. Pri zásahu z 2. februára 2022 preto nebolo možné počítať subjektívnu lehotu od prvého zásahu. Vec vrátil najvyššiemu správnemu súdu na ďalšie konanie a nové rozhodnutie.
+
 - *NSS SR* [1Svk/19/2024](https://obcan.justice.sk/content/public/item/ae11a535-30bc-496d-bc25-3db7fdf7c6f0) — 26. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-19-2024.md)
   > „Kasačný súd v uvedenej právnej veci konštatuje, že ustanovenia druhej hlavy štvrtej časti Správneho súdneho poriadku, ktoré upravujú konania o žalobe proti inému zásahu, v skutočnosti upravujú dva relatívne samostatné podtypy tejto žaloby.“
   >
@@ -34,6 +37,14 @@ Zákon medzi oboma formami žaloby počíta aj s ich vzájomnou zameniteľnosťo
   > „Z výkladu ustanovenia § 256 SSP tiež nijako nemožno dospieť k záveru, že v prípade trvajúceho zásahu … by mal začiatok subjektívnej dvojmesačnej lehoty „kĺzať“ počas celého trvania iného zásahu.“
   >
   > „Takýto výklad by totiž ignoroval jasné znenie § 256 SSP, podľa ktorého sa subjektívna dvojmesačná lehota aplikuje na každú žalobu proti inému zásahu a plynie vždy od okamihu, keď sa o ňom dotknutá osoba dozvedela (porovnaj uznesenie NSS SR sp. zn. 7Svk/57/2022).“
+
+**Subsidiarita zásahovej žaloby.** Žalobca namietal, že správca dane nepostúpil jeho odvolanie odvolaciemu orgánu. Podľa súdu mala námietka miesto v prieskume oznámenia o tom, že odvolanie sa považuje za nepodané. Žalobca nemohol tento prieskum nahradiť požiadavkou na ochranu pred iným zásahom (body 20 a 21).
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
+
+**Hranica zásahovej žaloby v posudzovanej veci.** Podľa krajského súdu sa vytýkaný postup v disciplinárnom konaní viazal na výkon trestu. Predpoklad zásahu orgánu verejnej správy tak podľa jeho posúdenia chýbal. Uznesenie neriešilo zákonnosť uloženej disciplinárnej sankcie.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
 
 ### § 253 — Účastníci konania
 
@@ -92,6 +103,10 @@ Zákon stanovuje kombinovanú subjektívno-objektívnu lehotu. Subjektívna dvoj
 Objektívna dvojročná lehota plynúca od vykonania zásahu predstavuje krajnú hranicu, po uplynutí ktorej žalobu nemožno podať bez ohľadu na to, kedy sa o zásahu žalobca dozvedel. Obe lehoty musia byť dodržané súčasne — žaloba podaná po uplynutí ktorejkoľvek z nich je oneskorená.
 
 ---
+
+**Rozdiel medzi tvrdeným doručením a doručenkou.** V bode 8 súd porovnal dátum uvádzaný žalobcom (24. apríl 2022) s doručenkou (25. apríl 2022). Pri elektronickom odoslaní žaloby 12. mája 2022 jednodňový rozdiel výsledok nezmenil. Súd považoval obe lehoty za zachované.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
 
 ### § 257 — Náležitosti žaloby proti inému zásahu
 
@@ -161,6 +176,10 @@ Podmienkou zastavenia je, že žalobca sám nevyužil možnosť podľa § 257 od
 
 ---
 
+**Skončenie exekúcie počas súdneho konania.** Správca dane exekúciu zastavil, žalobca však na žalobe trval pre nepostúpenie odvolania. V tejto situácii súd konanie podľa § 260 nezastavil. Posúdil aj povahu namietaného postupu a žalobu zamietol podľa § 261 (body 19 až 21).
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
+
 ### § 261 — Zamietnutie žaloby
 
 > **§ 261**
@@ -172,6 +191,10 @@ Podmienkou zastavenia je, že žalobca sám nevyužil možnosť podľa § 257 od
 Ak súd po vecnom preskúmaní žaloby dospeje k záveru, že namietaný zásah nebol nezákonný, prípadne že neboli splnené predpoklady žalobnej ochrany podľa § 252, žalobu ako nedôvodnú zamietne. Na rozdiel od konania o žalobe proti rozhodnutiu orgánu verejnej správy, kde súd rozhoduje rozsudkom, v konaní o žalobe proti inému zásahu súd rozhoduje vo veci samej uznesením — táto forma rozhodnutia sa jednotne uplatňuje aj pri zamietnutí žaloby (§ 261), aj pri vyhovení žalobe (§ 262 a § 263).
 
 ---
+
+**Dva dôvody zamietnutia.** Pokračovanie v exekúcii, ktoré mal súd zakázať, už nebolo preukázané. Výhrady k postupu pri vybavení odvolania patrili podľa súdu do prieskumu oznámenia všeobecnou správnou žalobou. Súd preto zásahovú žalobu uznesením zamietol (body 19 až 22).
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
 
 ### § 262 — Rozhodnutie o dôvodnosti žaloby proti trvajúcemu zásahu
 

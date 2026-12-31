@@ -31,6 +31,14 @@ Formulácia „ak tento zákon neustanovuje inak" naznačuje, že v osobitných 
 - *NSS SR* [4Svk/35/2025](https://obcan.justice.sk/content/public/item/14f2ed80-c95d-4b97-98d1-d0dc2af0d5db) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-35-2025.md)
   > „Z dikcie vyššie citovaného ustanovenia § 49 je zrejmé, že povinné zastúpenie žalobcu advokátom je procesnou podmienkou, ktorá vyplýva z povahy správneho súdnictva, keďže sa … v ňom preskúmava zákonnosť rozhodnutí alebo opatrení orgánov verejnej správy a riešia sa prevažne právne otázky.“
 
+**Procesné podmienky po zrušení rozsudku ústavným súdom.** Po doručení nálezu najvyšší súd overil, či má ďalšie rozhodovanie o zaistení ešte účel. Vychádzal z prepustenia navrhovateľa a z toho, že ústavný súd vec nevrátil na ďalšie konanie. Pri posúdení podmienok konania dospel k dôvodu na jeho zastavenie podľa § 99 písm. g).
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [10Sžz/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142654), ECLI:SK:NSSR:2017:9014010114.1.*
+
+**Právomoc ako podmienka konania.** Súd pri skúmaní podmienok konania vyhodnotil povahu postupu príslušníkov ústavu a osobitný režim dozoru. Nedostatok právomoci označil za neodstrániteľný a následne použil § 18 ods. 1.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
+
 ### § 98 — Odmietnutie žaloby
 
 > **§ 98**
@@ -63,6 +71,10 @@ Odsek 2 rieši špecifickú situáciu procesnej ochrany žalobcu, ktorý sa spo�
 
 - *NSS SR* [6Svk/3/2026](https://obcan.justice.sk/content/public/item/9225e22b-c112-408c-8128-05e2fd24e39a) — 25. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-3-2026.md)
   > „Odmietnutie druhej správnej žaloby správnym súdom pre litispendenciu je potrebné považovať za nezákonné a predčasné, a tým spôsobilé vo svojich dôsledkoch zmariť prístup žalobcu k súdu, keďže i prvá správna žaloba môže byť neskôr odmietnutá, a to ako podaná bez povinného právneho zastúpenia v zmysle § 49 ods. 1 alebo § 50 SSP. Otázka existencie povinného zastúpenia a následne i totožnosti žalobcu v zmysle § 98 ods. 1 písm. b) SSP konštituuje v konaní o druhej správnej žalobe predbežnú otázku, pre ktorú je z dôvodu právnej istoty vhodné konanie o druhej správnej žalobe prerušiť až do jej vyriešenia v konaní o prvej správnej žalobe.“
+
+**Odmietnutie žaloby pri výluke z prieskumu.** Krajský súd žalobu proti zaisteniu zbrojného preukazu odmietol ako neprípustnú podľa odseku 1 písm. g). Kasačný súd potvrdil jeho východisko, že rozhodnutie spadá pod § 7 písm. e). Predmetom posúdenia bola prípustnosť prieskumu dočasného zásahu, otázka trestnej viny zostala mimo tohto konania (body 23 až 32).
+
+*NS SR, uznesenie zo dňa 22. 1. 2019, [6Sžk/25/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132901), ECLI:SK:NSSR:2019:5015201046.3.*
 
 ### § 99 — Zastavenie konania
 
@@ -98,6 +110,10 @@ Písmeno e) sankcionuje dlhodobú procesnú nečinnosť žalobcu po prerušení 
   > „K zrušeniu rozhodnutia môže dôjsť i na základe protestu prokurátora. Ak dôjde k uvedenej situácii, zaniká preskúmavané rozhodnutie ako predmet prieskumu v správnom súdnom konaní. Logickým následkom zániku predmetu prieskumu v správnom súdnom konaní v takýchto prípadoch je zákonom predpokladané zastavenie konania.“
   >
   > „Kasačný súd má za to, že správny súd zvolil procesný postup súladný s § 99 písm. c) SSP, keď po zistení, že voči rozhodnutiu o vyhovení protestu prokurátora nebola v zákonnej dvojmesačnej lehote podaná všeobecná správna žaloba (osobou odlišnou od sťažovateľky), pristúpil k zastaveniu konania z dôvodu odpadnutia predmetu súdneho konania, a to bez súhlasu sťažovateľky.“
+
+**Odpadnutie dôvodu pokračovať v konaní o zaistení.** Pôvodný rozsudok bol zrušený pre porušenie práva na slobodu a bezpečnosť. Navrhovateľ bol však už pred vydaním nálezu zo zaistenia prepustený. Keďže rozhodovanie o jeho ďalšom zaistení už nemalo účel, najvyšší súd v bode 6 konanie zastavil podľa písm. g).
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [10Sžz/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142654), ECLI:SK:NSSR:2017:9014010114.1.*
 
 ### § 100 — Prerušenie konania
 
@@ -299,6 +315,10 @@ Odsek 2 potvrdzuje, že mimo týchto dôvodov súd rozhoduje bez pojednávania �
   > „Pochybenie súdu, keď zrejme omylom odignoroval skutočnosť, že sťažovatelia výslovne žiadali nariadenie pojednávania v zmysle § 107 ods. 1 písm. a) SSP, tak spôsobilo porušenie ich práva na spravodlivý proces.“
 - *NSS SR* [4Svk/7/2023](https://obcan.justice.sk/content/public/item/f1ab090f-d90d-4538-adc9-bcb107b8b333) — 28. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-7-2023.md)
   > „Navyše pokiaľ sťažovateľ požadoval nariadiť pojednávanie, mal možnosť podľa § 107 ods. 1 písm. a) SSP o nariadenie pojednávania požiadať v správnej žalobe. V opačnom prípade je vecou individuálnej úvahy správneho súdu, či pojednávanie nariadi alebo nie.“
+
+**Žiadosť o pojednávanie a neskoršie ospravedlnenie.** Na žiadosť žalobcu súd pojednávanie nariadil. Po ospravedlnení pre kolíziu termínov a súhlase s rozhodnutím v neprítomnosti vec na pojednávaní prejednal bez žalobcu aj jeho zástupcu (body 7 a 9).
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
 
 ### § 108 — Príprava a predvolanie na pojednávanie
 

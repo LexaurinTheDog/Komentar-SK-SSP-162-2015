@@ -16,7 +16,7 @@ Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidovan�
 
 ## Judikatúra
 
-Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
+Pri rozhodnutiach Najvyššieho súdu SR a Najvyššieho správneho súdu SR uvádza pôvodný výber spisovú značku, dátum, odkaz na plný text a doslovnú citáciu z odôvodnenia. Doplnené rozbory zahŕňajú aj rozhodnutia Ústavného súdu SR. [Prehľad rozhodnutí](judikatura/README.md) Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia
 

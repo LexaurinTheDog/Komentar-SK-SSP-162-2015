@@ -185,6 +185,10 @@ Ustanovenie vymedzuje okruh rozhodnutí iných orgánov, ktorými je správny s�
   >
   > „Kasačný súd veľmi starostlivo zvažoval aj to, či sa v rozhodovanej veci neobráti na ESĽP so žiadosťou o poradné stanovisko v zmysle protokolu č. 16 k Dohovoru, avšak vzhľadom na len odporúčací charakter daného stanoviska, ktorý by nebol spôsobilý prelomiť zákonom ustanovenú viazanosť vyššie uvedeným rozhodnutím ústavného súdu, dospel k záveru, že takýto postup nie je namieste.“
 
+**Vznesenie obvinenia a rozhodnutie o vine.** V konaní o rozpustení politickej strany žalobca predložil uznesenia o vznesení obvinenia. Ku dňu vyhlásenia rozsudku nebol nikto z dotknutých predstaviteľov právoplatne odsúdený. S ohľadom na prezumpciu neviny najvyšší súd nemohol pričítať strane ako priťažujúcu okolnosť trestnosť opísaných skutkov.
+
+*NS SR, rozsudok z 29. 4. 2019, [4Volpp/1/2017](https://obcan.justice.sk/content/public/item/515ba773-582b-4247-9b12-fa0c3692c62d), ECLI:SK:NSSR:2019:9017200083.1, body 83 až 86, 139 a 140.*
+
 ### § 132 — Prejudicialita
 
 > **§ 132**
@@ -207,3 +211,7 @@ Ustanovenie dopĺňa § 131 o pravidlo riešenia prejudiciálnych otázok, teda 
   > „Vo vzťahu k posudzovaniu predbežných otázok kasačný súd upriamuje pozornosť na ustanovenie § 132 SSP, ktoré rieši prejudiciálne otázky v užšom slova zmysle. Na tieto otázky sa nevzťahuje absolútna prekážka nedostatku právomoci správneho súdu (ako je to pri ustanovení § 131 SSP), ale iba prekážka relatívna, to znamená, že hoci nepatria do právomoci správneho súdu, tento je oprávnený si o nich vytvoriť vlastný, prejudiciálny záver bez toho, aby o nich rozhodoval.“
   >
   > „Dikcia § 132 ods. 2 SSP primárne predpokladá viazanosť správneho súdu rozhodnutiami kompetentných orgánov o otázkach, o ktorých im prislúcha rozhodovať, a zaväzuje správny súd ich rešpektovať. Situácie, kedy by sa správny súd mohol pri ich predbežnom riešení odchýliť od vysloveného názoru takéhoto orgánu, sú výnimočné a pripúšťa ich len extenzívny výklad ustanovenia § 132 ods. 2 SSP.“
+
+**Medze posúdenia predbežnej otázky.** Pri rozhodovaní o rozpustení politickej strany najvyšší súd odlíšil vlastné posúdenie predbežnej otázky od otázok vyhradených orgánom podľa § 131. Ani ako predbežnú otázku nemohol posúdiť, či predstavitelia strany spáchali trestný čin. Preto sám neposudzoval skutky opísané v bodoch 83 až 85.
+
+*NS SR, rozsudok z 29. 4. 2019, [4Volpp/1/2017](https://obcan.justice.sk/content/public/item/515ba773-582b-4247-9b12-fa0c3692c62d), ECLI:SK:NSSR:2019:9017200083.1, body 86 a 139.*

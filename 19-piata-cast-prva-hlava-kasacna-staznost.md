@@ -74,6 +74,10 @@ Súhrnne teda prípustnosť kasačnej sťažnosti nezávisí len od formálnej e
 - *NSS SR* [1Sfk/28/2022](https://obcan.justice.sk/content/public/item/5acd07b9-a0e3-4dd0-aafa-da01f564276d) — 29. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-28-2022.md)
   > „Podmienky prípustnosti kasačnej sťažnosti sú upravené v § 439 SSP; naopak v § 440 SSP sú upravené dôvody podania kasačnej sťažnosti. Nesprávne právne posúdenie veci a porušenie práva na spravodlivý proces zo strany krajského súdu nie sú podmienkami prípustnosti kasačnej sťažnosti podľa § 439 SSP, ale v zmysle § 440 SSP sú dôvodmi, ktorými možno odôvodniť kasačnú sťažnosť.“
 
+**Rozhoduje obsah napadnutého uznesenia.** Krajský súd konanie zastavil pre nedostatok právomoci a určil vec na postúpenie prokuratúre. Najvyšší súd preto v bodoch 7 a 8 uplatnil výluku podľa odseku 2 písm. d). Vecnú správnosť záveru o právomoci nepreskúmal.
+
+*Najvyšší súd SR, uznesenie zo dňa 11. 12. 2017, [2Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=141379), ECLI:SK:NSSR:2017:3016200393.1.*
+
 ### § 440 — Dôvody kasačnej sťažnosti
 
 > **Dôvody kasačnej sťažnosti**
@@ -110,6 +114,26 @@ Odsek 2 stanovuje kvalifikované požiadavky na vymedzenie dôvodov podľa písm
   > „Kasačný súd uvádza, že pojem „právo na spravodlivý proces“ nahradil doterajší pojem „odňatie možnosti konať pred súdom“, nakoľko obsahové znaky pojmu „právo na spravodlivý proces“ vyplývajú z konštantnej judikatúry Európskeho súdu pre ľudské práva i Ústavného súdu Slovenskej republiky a v zmysle tohto pojmu musí konanie ako celok vykazovať znaky spravodlivosti.“
   >
   > „Nepreskúmateľnosť rozsudku je daná v prípade, ak chýbajú zásadné vysvetlenia dôvodov rozhodnutia súdu, pričom subjektívnu nespokojnosť sťažovateľa s obsahom odôvodnenia nemožno považovať za vyhovujúcu dôvodu kasačnej sťažnosti v zmysle § 440 ods. 1 písm. f) SSP.“
+
+**Nesprávne právne posúdenie a procesná vada.** V bodoch 31 a 32 súd pod ods. 1 písm. g) zahrnul nesprávnu aplikáciu normy na zistené skutočnosti aj chybný výber ustanovenia či predpisu. V tejto veci krajský súd nesprávne posúdil zákonnosť zaistenia tabaku. Osobitne súd vytkol rozpor medzi výrokom a odôvodnením, ktorý znemožnil účinné uplatnenie procesných práv.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
+**Rozdielne čísla zmien príloh povolenia.** Úpravy technických zariadení sa týkali prílohy č. 1. Mapa územia v prílohe č. 2 sa nemenila. Žalovaný jej aktuálnosť nespochybnil a súd počas konania nenaznačil, že o nej pochybuje. Všeobecná výzva na nové dôkazy za týchto okolností neodôvodňovala požiadavku, aby žalobca preukazoval, že k zmene mapy nedošlo. Kasačný súd vytkol aj chýbajúce zdôvodnenie záveru o polohe parcely a nerešpektovanie skoršieho právneho názoru. Súhrn týchto vád posúdil podľa § 440 ods. 1 písm. g) (body 7 až 10).
+
+*NSS SR, uznesenie zo dňa 30. 5. 2024, [3Svk/42/2022](https://obcan.justice.sk/content/public/item/fc6143b1-7ded-479e-814c-b3d10596c334), ECLI:SK:NSSSR:2024:5021200176.1.*
+
+**Námietka odklonu od skorších rozhodnutí o DPH.** V bode 46 kasačný súd reagoval na odkaz na rozhodnutia 8Sžf/86/2013, 8Sžf/1/2014 a 8Sžf/2/2014. Ich právny názor považoval za prekonaný a odkázal na vec 1Sžf/2/2016. Tomuto záveru predchádzal rozbor jednotného zdaňovacieho obdobia a času vzniku nedoplatku v posudzovanej veci.
+
+*NS SR, rozsudok zo dňa 25. 8. 2020, [10Sžfk/61/2018](https://obcan.justice.sk/content/public/item/2236b37e-ff04-4d59-8165-6bca0ab8b44b), ECLI:SK:NSSR:2020:1014200598.1.*
+
+**Odlišný predmet skoršieho rozhodnutia.** V bode 24 najvyšší súd vysvetlil, prečo na výber dane z príjmov zo závislej činnosti nepreniesol závery skorších vecí týkajúcich sa DPH. Rozhodujúci bol osobitný spôsob výpočtu dane pri ročnom zúčtovaní. Vzhľadom na tento rozdiel súd nezistil namietaný odklon.
+
+*NS SR, rozsudok zo dňa 28. 4. 2021, [8Sžfk/50/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=172732), ECLI:SK:NSSR:2021:1014200597.4.*
+
+**Prednosť skúmania prípustnosti.** Podľa bodu 9 sa súd nemohol vecne zaoberať doplnenými námietkami, keďže napadnuté uznesenie o právomoci patrilo pod výluku podľa § 439 ods. 2. Uplatnenie sťažnostného dôvodu túto prekážku neodstránilo.
+
+*Najvyšší súd SR, uznesenie zo dňa 11. 12. 2017, [2Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=141379), ECLI:SK:NSSR:2017:3016200393.1.*
 
 ### § 441 — Zákaz uplatňovania nových skutočností
 
@@ -205,6 +229,10 @@ Odsek 5 vylučuje odpustenie zmeškania ktorejkoľvek z uvedených lehôt, čím
   >
   > „Sumarizujúc vyššie uvedené skutočnosti kasačný súd konštatuje, že zmeškanie lehoty na podanie kasačnej sťažnosti je neodstrániteľnou vadou konania, … pretože zmeškanie lehoty na podanie kasačnej sťažnosti nemožno v zmysle § 443 ods. 5 SSP odpustiť a o také odpustenie sťažovateľ ani nežiadal.“
 
+**Doručenie konkrétnemu sťažovateľovi.** Pri kasačnej sťažnosti žalobcu súd počítal mesiac od doručenia jeho zástupkyni. Neskoršia právoplatnosť termín neposunula. Výnimky podľa odseku 2 na vec nevztiahol. V bode 13 osobitne odlíšil postavenie generálneho prokurátora podľa odseku 3.
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 5. 2018, [7Sžk/13/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=137063), ECLI:SK:NSSR:2018:1015202094.1.*
+
 ### § 444 — Miesto podania kasačnej sťažnosti
 
 > **§ 444**
@@ -252,6 +280,14 @@ Sťažnostné body vymedzujú rozsah kasačného prieskumu — kasačný súd je
   > „Vzhľadom na uvedené skutočnosti je zrejmé, že kasačná sťažnosť má vadu, spočívajúcu v absencii jej obligatórnych zákonných náležitostí podľa § 445 ods. 1 SSP, a uvedený nedostatok predstavuje prekážku brániacu vecnému preskúmaniu napadnutého rozsudku správneho súdu v konaní o kasačnej sťažnosti“
 - *NSS SR* [4Svk/17/2024](https://obcan.justice.sk/content/public/item/c201d622-c3da-4b6e-b740-030b2b98db2a) — 11. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-17-2024.md)
   > „Z citovanej právnej úpravy vyplýva, že správny súd sťažovateľku nevyzýva na doplnenie kasačnej sťažnosti, ak neobsahuje náležitosti podľa § 445 SSP, vyzýva len na odstránenie vád podľa § 449 SSP, ak sťažovateľka nebola riadne o povinnosti povinného zastúpenia advokátom a spísania kasačnej sťažnosti advokátom poučená, ak je právne zastúpenie v kasačnom konaní obligatórne.“
+
+**Prvé dôvody až v doplnení.** Podanie z 25. augusta 2018 bolo včasné, do 27. augusta však neobsahovalo žiadny sťažnostný bod. Podľa bodu 9 sa na dôvody z 25. septembra neprihliadlo. Nešlo o spresnenie už včas vymedzenej námietky.
+
+*Najvyšší súd SR, uznesenie zo dňa 12. 12. 2018, [8Sžk/37/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133379), ECLI:SK:NSSR:2018:3018200085.1.*
+
+**Chýbajúce body aj návrh výroku.** Podľa bodu 11 nebolo z podania zrejmé, v akom rozsahu a z akých dôvodov sa napáda odmietnutie žaloby. Chýbal aj návrh rozhodnutia kasačného súdu. Z podania sa tak nedalo určiť, v čom má byť záver krajského súdu nesprávny.
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 2. 2020, [5Sžk/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127472), ECLI:SK:NSSR:2020:3018200230.1.*
 
 ### § 446 — Odkladný účinok kasačnej sťažnosti zo zákona
 
@@ -561,6 +597,22 @@ Odmietnutie kasačnej sťažnosti tak predstavuje procesné rozhodnutie predchá
 - *NSS SR* [1Svk/4/2025](https://obcan.justice.sk/content/public/item/58143b2e-2147-4b2b-a7c1-e2b21656eff2) — 26. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-4-2025.md)
   > „Uvedené závery však kasačný súd pri svojom rozhodovaní nemohol zohľadniť, aj keby ich sťažovateľ v kasačnej sťažnosti namietal, hoci tak neučinil, pretože pri odmietnutí kasačnej sťažnosti pre jej neprípustnosť sa dôvodnosť argumentácie obsiahnutej v kasačnej sťažnosti neposudzuje.“
 
+**Odmietnutie podľa písmena c).** Kasačný súd odmietol sťažnosť proti uzneseniu o zastavení konania a postúpení veci prokuratúre. V bode 8 vychádzal z neprípustnosti sťažnosti proti uzneseniu o právomoci podľa § 439 ods. 2 písm. d).
+
+*Najvyšší súd SR, uznesenie zo dňa 11. 12. 2017, [2Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=141379), ECLI:SK:NSSR:2017:3016200393.1.*
+
+**Oneskorenosť predchádza vecnému prieskumu.** Po márnom uplynutí mesačnej lehoty súd odmietol kasačnú sťažnosť podľa písmena a). V bode 18 vysvetlil, prečo už neposudzoval námietky žalobcu. V bode 15 doplnil, že podanie by bolo oneskorené aj pri výpočte podľa poučenia o odvolaní.
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 5. 2018, [7Sžk/13/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=137063), ECLI:SK:NSSR:2018:1015202094.1.*
+
+**Včasné podanie bez bodov.** Súd v bodoch 7 až 10 odlíšil včasnosť sťažnosti od jej obsahu. Napriek riadnemu poučeniu sa dôvody objavili až po lehote. Pre prekážku vecného prieskumu použil písmeno e), bez posúdenia nároku na právnu pomoc.
+
+*Najvyšší súd SR, uznesenie zo dňa 12. 12. 2018, [8Sžk/37/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133379), ECLI:SK:NSSR:2018:3018200085.1.*
+
+**Bez reakcie na osobitnú výzvu.** Okrem poučenia v napadnutom uznesení dostal sťažovateľ aj výzvu z 29. októbra 2018 s poučením o následku nedoplnenia. Ani potom nevymedzil body a návrh. Podľa bodov 10 a 11 preto nasledovalo odmietnutie podľa písmena e).
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 2. 2020, [5Sžk/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127472), ECLI:SK:NSSR:2020:3018200230.1.*
+
 ### § 460 — Zastavenie konania
 
 > **§ 460**
@@ -585,6 +637,22 @@ Ak sťažovateľ vezme kasačnú sťažnosť späť, kasačný súd konanie zast
 **Výklad:**
 
 Ak kasačný súd po meritórnom preskúmaní veci (teda po tom, čo sťažnosť neodmietol podľa § 459) dospeje k záveru, že uplatnené sťažnostné dôvody nie sú dôvodné, sťažnosť zamietne. Tým potvrdzuje správnosť napadnutého rozhodnutia správneho súdu — na rozdiel od odmietnutia, ktoré rieši procesnú prípustnosť, zamietnutie je už meritórnym rozhodnutím o nedôvodnosti sťažnosti.
+
+**Kasačná sťažnosť proti odmietnutiu žaloby.** Kasačný súd preskúmal aj odpoveď krajského súdu na tvrdenie o ujme spôsobenej nemožnosťou vykonávať poľovníctvo. Keďže krajský súd vysvetlil dočasnosť zaistenia a vyriešil sporné právne otázky, kasačný súd nezistil porušenie práva na spravodlivý proces. Kasačnú sťažnosť zamietol ako nedôvodnú (body 30 až 33).
+
+*NS SR, uznesenie zo dňa 22. 1. 2019, [6Sžk/25/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132901), ECLI:SK:NSSR:2019:5015201046.3.*
+
+**Zamietnutie kasačnej sťažnosti vo veci zaistenia.** Sťažovateľ nespochybnil úspešne splnenie podmienok zaistenia podľa § 88a ods. 1 písm. b) zákona o pobyte cudzincov. Kasačný súd odlíšil preskúmanie týchto podmienok od rozhodovania o samotnej žiadosti o azyl. Keďže nezistil pochybenie krajského súdu pri zamietnutí správnej žaloby, kasačnú sťažnosť po vecnom preskúmaní zamietol (body 34 až 36).
+
+*NS SR, rozsudok zo dňa 21. 11. 2019, [1Szak/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128396), ECLI:SK:NSSR:2019:7019200748.1.*
+
+**Zamietnutie po preskúmaní dôvodov nevydania preukazu.** Kasačný súd posúdil námietku týkajúcu sa účastníctva na násilnom čine aj použitia staršieho posudku z trestného konania. Záver o nesplnení oboch podmienok obstál po vecnom preskúmaní (body 22 až 28). Odkaz na § 170 písm. a) v bode 29 pri trovách nemení povahu výroku o zamietnutí sťažnosti.
+
+*NS SR, rozsudok zo dňa 31. 7. 2019, [5Sžk/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130161), ECLI:SK:NSSR:2019:3016200519.1.*
+
+**Preskúmanie postupu po zrušujúcom rozhodnutí.** Pri preskúmaní uznesenia o povinnosti doručiť rozhodnutie žalobkyni najvyšší súd porovnal postup krajského súdu so záväzným právnym názorom zo skoršieho rozhodnutia. Krajský súd podľa neho odstránil vytknuté pochybenia. Kasačnú sťažnosť preto zamietol (body 28 a 29).
+
+*NS SR, uznesenie zo dňa 29. 3. 2017, [10Sžak/3/2017](https://obcan.justice.sk/content/public/item/d19d1dbf-9f09-46ce-bee2-eaf842fbba8c), ECLI:SK:NSSR:2017:1014201277.2.*
 
 ### § 462 — Zrušenie napadnutého rozhodnutia
 
@@ -616,6 +684,18 @@ Tieto reformačné právomoci umožňujú kasačnému súdu v presne vymedzenýc
 - *NSS SR* [1Sžfk/36/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-36-2021.md)
   > „Napriek opodstatnenosti uplatnených procesných dôvodov kasačnej sťažnosti sa kasačnému súdu z hľadiska efektívnosti a hospodárnosti konania a v záujme zachovania práv sťažovateľa na účinnú súdnu ochranu nejaví ako účelné, aby bol postupom podľa § 462 ods. 1 SSP rozsudok krajského súdu zrušený a vec mu bola vrátená na odstránenie nedostatkov odôvodnenia rozsudku.“
 
+**Hranice zmeny rozsudku.** Krajský súd zrušil napadnuté administratívne rozhodnutie. Podľa výkladu v bode 40 zostala možnosť zmeny podľa vtedajšej úpravy zachovaná len pri zamietnutí žaloby. Kasačný súd preto po zistení dôvodnosti sťažnosti nemohol sám žalobu zamietnuť. Rozsudok zrušil a vec vrátil na ďalšie konanie.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
+**Návrh na doručenie a rozsah kasačného výroku.** Sťažovateľ žiadal zmenu uznesenia tak, aby obec musela doručiť rozhodnutie. Kasačný súd podľa § 462 ods. 1 zrušil uznesenie Krajského súdu v Žiline a vec vrátil Správnemu súdu v Banskej Bystrici. Odlišný súd vo výroku vysvetlil zmenou organizácie správneho súdnictva. Samotný výrok obci doručenie neuložil (výrok a body 3, 11 a 12).
+
+*NSS SR, uznesenie zo dňa 30. 5. 2024, [3Svk/42/2022](https://obcan.justice.sk/content/public/item/fc6143b1-7ded-479e-814c-b3d10596c334), ECLI:SK:NSSSR:2024:5021200176.1.*
+
+**Úloha po vrátení veci.** Pre chýbajúcu odpoveď na rozhodujúce námietky najvyšší súd zrušil rozsudok krajského súdu. Uložil mu znovu sa vysporiadať so žalobnými námietkami a konkrétne odôvodniť výsledok. Otázku, či mal správca dane vydať výzvu, tým sám definitívne nevyriešil (body 171 až 173).
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 7. 2020, [4Sžfk/32/2019](https://obcan.justice.sk/content/public/item/aaecbfab-4a27-4f89-883c-85492ce64308), ECLI:SK:NSSR:2020:8017200712.1.*
+
 ### § 463 — Písomné vyhotovenie rozhodnutia
 
 > **§ 463**
@@ -644,6 +724,14 @@ Odsek 2 ide ešte ďalej pre prípad, keď ide o vec toho istého sťažovateľa
 
 - *NSS SR* [8Sfk/41/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-41-2024.md)
   > „S ohľadom na vyššie uvedené, napriek odlišnostiam v dodávanom tovare a v identite deklarovaného dodávateľa, kasačný súd konštatuje, že po právnej stránke je táto vec vo svojej podstate obdobná, ako boli veci sťažovateľky a žalovaného, o ktorých kasačný súd už rozhodol“
+
+**Použitie skoršieho odôvodnenia.** Pri tej istej kasačnej námietke sťažovateľa súd označil rozsudok 1Sžfk/6/2019 a prevzal jeho relevantné dôvody s úpravami. Doplnil vlastné vysvetlenie o odvolacej lehote a rozsahu preskúmania podľa § 74 ods. 2 daňového poriadku (body 15 až 17).
+
+*Najvyšší správny súd SR, rozsudok zo dňa 30. 6. 2022, [5Sfk/38/2021](https://obcan.justice.sk/content/public/item/11ed3169-09fe-4f3b-bde9-86267bc47f52), ECLI:SK:NSSSR:2022:8020200746.1.*
+
+**Ústavné preskúmanie odkazu na obdobnú vec.** Pri kontrole rozsudku 5Sfk/38/2021 ústavný súd zohľadnil, že kasačný súd uviedol prevzatú časť odôvodnenia priamo v rozsudku. Preskúmal jej obsah vo vzťahu k námietkam o prerokovateľnosti odvolania a nezistil svojvôľu (body 17 a 18).
+
+*Ústavný súd SR, uznesenie zo dňa 29. 11. 2022, [IV. ÚS 614/2022](https://www.ustavnysud.sk/docDownload/d7584511-d907-4eed-8831-e52e92d29121).*
 
 ### § 465 — Odlišné stanovisko sudcu
 
@@ -725,6 +813,34 @@ Ak kasačný súd sám zmení rozhodnutie správneho súdu (reformačným rozhod
   >
   > „Pokiaľ kasačný súd zrušuje napadnuté rozhodnutie, sám nerozhoduje o trovách kasačného konania, ale v zmysle § 467 ods. 3 SSP o nároku na náhradu trov celého konania, vrátane kasačného konania, rozhoduje správny súd v konečnom rozhodnutí. Tento súd rozhoduje o náhrade všetkých trov konania v zmysle zásad stanovených pre rozhodovanie o trovách konania pred správnym súdom (§ 167 a nasl. SSP). Kritérium konečného úspechu v súdnom konaní teda determinuje rozhodovanie o náhrade všetkých trov konania, vrátane trov predchádzajúceho kasačného konania bez ohľadu na to, kto bol v tomto kasačnom konaní úspešný.“
 
+**Trovy po vrátení veci.** Keď kasačný súd zrušil rozsudok a vec vrátil na ďalšie konanie, rozhodnutie o nároku na náhradu trov kasačného konania podľa ods. 3 ponechal krajskému súdu, ktorý mal o veci opätovne rozhodnúť.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
+**Výrok o trovách a nepresný odkaz v odôvodnení.** Súd náhradu trov nepriznal žiadnemu účastníkovi. V bode 29 spojil ods. 1 s § 170 písm. a), ktorý v rozhodnom znení upravoval odmietnutie žaloby. Kasačnú sťažnosť však po vecnom preskúmaní zamietol podľa § 461. Rozhodnutie preto neposkytuje spoľahlivý podklad na zovšeobecnenie uvedeného odkazu.
+
+*NS SR, rozsudok zo dňa 31. 7. 2019, [5Sžk/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130161), ECLI:SK:NSSR:2019:3016200519.1.*
+
+**Úspech žalobkyne pri obrane príkazu na doručenie.** Pri zamietnutí kasačnej sťažnosti proti uzneseniu ukladajúcemu povinnosť doručiť rozhodnutie priznal najvyšší súd žalobkyni náhradu trov kasačného konania. V bode 30 vychádzal z jej úspechu v tomto konaní a použil ods. 1 s analogickým použitím § 167 ods. 1.
+
+*NS SR, uznesenie zo dňa 29. 3. 2017, [10Sžak/3/2017](https://obcan.justice.sk/content/public/item/d19d1dbf-9f09-46ce-bee2-eaf842fbba8c), ECLI:SK:NSSR:2017:1014201277.2.*
+
+**Trovy pri neskoršom spore o výrok o trovách.** Po zamietnutí kasačnej sťažnosti proti výroku o trovách pri zastavení konania najvyšší súd náhradu trov kasačného konania nepriznal žiadnemu účastníkovi. V bode 19 uviedol pre každého osobitný dôvod. Sťažovateľka nebola úspešná a žalovanému trovy nevznikli.
+
+*NS SR, uznesenie zo dňa 30. 5. 2018, [10Sžak/4/2018](https://obcan.justice.sk/content/public/item/7ca5ac62-5a06-4019-8875-b9f35721165f), ECLI:SK:NSSR:2018:1014201277.3.*
+
+**Trovy pri odmietnutí pre oneskorenosť.** V bode 19 súd prirovnal účinky a výsledok odmietnutia kasačnej sťažnosti k zastaveniu konania. Použil odseky 1 a 4 v spojení s § 170 písm. b) a žiadnemu účastníkovi nepriznal právo na náhradu trov kasačného konania.
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 5. 2018, [7Sžk/13/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=137063), ECLI:SK:NSSR:2018:1015202094.1.*
+
+**Výsledok samotného kasačného konania.** Krajský súd odmietol žalobu pre vady petitu. Pre trovy kasačného konania však bod 12 vychádza z odmietnutia samotnej sťažnosti. V spojení s § 170 písm. a) preto žiadnemu účastníkovi nevzniklo právo na ich náhradu.
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 2. 2020, [5Sžk/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127472), ECLI:SK:NSSR:2020:3018200230.1.*
+
+**Trovy po zrušení rozsudku.** Keďže najvyšší súd vrátil vec krajskému súdu na ďalšie konanie, rozhodovanie o nároku na náhradu trov kasačného konania ponechal podľa odseku 3 krajskému súdu (body 175 a 176).
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 7. 2020, [4Sžfk/32/2019](https://obcan.justice.sk/content/public/item/aaecbfab-4a27-4f89-883c-85492ce64308), ECLI:SK:NSSR:2020:8017200712.1.*
+
 ### § 468 — Doručenie rozhodnutia po vrátení veci
 
 > **Ďalší priebeh konania**
@@ -757,6 +873,18 @@ Ustanovenie zakotvuje záväznosť právneho názoru kasačného súdu pre ďal�
   > „Obrátiac sa k práve rozhodovanej veci, Najvyšší správny súd konštatuje, že krajský súd v napadnutom rozsudku celkom otvorene nerešpektoval kasačne záväzný právny názor kasačného súdu, a to bez toho, aby prípadne identifikoval mimoriadne okolnosti, ktoré by ho k tomu výnimočne oprávňovali.“
   >
   > „Väčšina senátu, ktorý vydal napadnutý rozsudok, ako dôvod prípustnosti nerešpektovania § 469 SSP uvádzala existenciu rozpornej judikatúry na úrovni Najvyššieho súdu, čo však práve neaktivuje, v zmysle vyššie prezentovaných úvah, výnimku z § 469 SSP.“
+
+**Viazanosť pri opätovnom posúdení zaistenia.** Kasačný súd v bode 41 pripomenul krajskému súdu viazanosť vysloveným právnym názorom. Pri posúdení zákonnosti dôkazu bolo podstatné, že podľa zápisnice zaistenie vykonali privolaní colníci v rámci svojich oprávnení. Výsledok trestného konania sám neurčoval výsledok priestupkového konania.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
+**Ako sa prejaví viazanosť pri opätovnom posúdení dôkazov.** Skorší kasačný názor určil, ktorú otázku má súd podrobne preskúmať. Išlo o polohu pozemkov vo vymedzenom území dodávateľa. Správny súd v takmer totožnom odôvodnení opäť nevysvetlil, prečo z mapy nemožno polohu parcely určiť. V tom kasačný súd videl nerešpektovanie záväzného názoru. Súvislosť s § 469 vyplýva z obsahu bodov 7 až 10. Súd v bode 10 výslovne použil § 440 ods. 1 písm. g).
+
+*NSS SR, uznesenie zo dňa 30. 5. 2024, [3Svk/42/2022](https://obcan.justice.sk/content/public/item/fc6143b1-7ded-479e-814c-b3d10596c334), ECLI:SK:NSSSR:2024:5021200176.1.*
+
+**Zmena skutkového základu po vrátení veci.** V bodoch 25 až 28 najvyšší súd zdôraznil význam právneho názoru, ktorý bol skutočným základom zrušenia rozhodnutia. Viazanosť sa týka aj procesného postupu. Odpadá pri takej zmene skutkového základu, ktorá vylučuje uplatnenie skoršieho právneho názoru. V tejto veci súd takú zmenu nezistil a potvrdil správnosť postupu krajského súdu.
+
+*NS SR, uznesenie zo dňa 29. 3. 2017, [10Sžak/3/2017](https://obcan.justice.sk/content/public/item/d19d1dbf-9f09-46ce-bee2-eaf842fbba8c), ECLI:SK:NSSR:2017:1014201277.2.*
 
 ### § 470 — Ochrana práv tretích osôb
 

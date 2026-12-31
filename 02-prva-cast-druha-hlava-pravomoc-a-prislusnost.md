@@ -49,6 +49,14 @@ Odsek 2 dopĺňa generálnu klauzulu taxatívnym výpočtom typov konaní, v kto
 - *NSS SR* [4Svk/30/2023](https://obcan.justice.sk/content/public/item/25b8c021-131a-4106-ad1c-336f7f215437) — 29. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-30-2023.md)
   > „Z konceptu Správneho súdneho poriadku je zrejmé, že rozlišuje tri „základné“ typy správnych žalôb, ktorými sú správna žaloba proti rozhodnutiu / opatreniu orgánu verejnej správy (§ 6 ods. 2 písm. a/ - d/ SSP; § 177 a nasl. SSP), žaloba proti nečinnosti orgánu verejnej správy (§ 6 ods. 2 písm. e/ SSP v spojení s § 242 a nasl. SSP) a žaloba proti inému zásahu orgánu verejnej správy (§ 6 ods. 2 písm. f/ SSP v spojení s § 252 a nasl. SSP). Najvyšší správny súd len pre úplnosť dodáva, že popri týchto troch „základných“ typoch správnych žalôb existujú aj ďalšie žalobné typy, avšak vymedzenie „základných“ žalobných typov zodpovedá najčastejším spôsobom, ktorými orgány verejnej správy zasahujú do práv, právom chránených záujmov a povinností fyzických a právnických osôb na úseku verejnej správy.“
 
+**Rozsah prieskumu právoplatného rozhodnutia.** V bodoch 25 až 30 súd vychádzal zo všeobecnej preskúmateľnosti správnych rozhodnutí o právach a povinnostiach. Požiadavku právoplatnosti odlíšil od otázky, či účinky rozhodnutia definitívne upravujú právne pomery. Aj pri rozhodnutí o zaistení zbrojného preukazu preto skúmal, či patrí do taxatívneho výpočtu výluk v § 7.
+
+*NS SR, uznesenie zo dňa 22. 1. 2019, [6Sžk/25/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132901), ECLI:SK:NSSR:2019:5015201046.3.*
+
+**Povaha konkrétnej činnosti.** Pri námietke porušenia práva na právnu pomoc v disciplinárnom konaní odsúdeného krajský súd v roku 2016 vychádzal z toho, že príslušníci ústavu zabezpečovali výkon trestu uloženého v trestnom konaní. Preto v tomto postupe nevidel výkon verejnej správy.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
+
 ### § 7 — Vylúčenie z právomoci správneho súdu
 
 > **§ 7**
@@ -87,6 +95,10 @@ Písmená b) a c) vylučujú z prieskumu akty, ktoré nemajú povahu individuál
   > „Uvedené ustanovenie je teda potrebné vykladať tak, že povinnosť vyčerpať opravné prostriedky sa týka priamo sťažovateľa podávajúceho správnu žalobu, ak mal podľa osobitných zákonov oprávnenie riadny opravný prostriedok podať.“
 - *NSS SR* [3Svk/17/2026](https://obcan.justice.sk/content/public/item/06caf85b-b3eb-4e0e-8789-d65be3485b64) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-17-2026.md)
   > „Inak povedané, je v súlade s Aarhuským dohovorom, ako aj Smernicou EIA, ak vnútroštátne právo stanovuje prístup k súdu za podmienky, že žalobca predtým vyčerpal opravné prostriedky v administratívnom konaní, ak na ich podanie bol oprávnený. Preto je podľa kasačného súdu v súlade s danými ustanoveniami, ak slovenský právny poriadok v ustanovení § 7 písm. a) SSP v spojení s § 42 a § 178 SSP zabezpečuje zainteresovanej verejnosti prístup k súdu za podmienky, že vyčerpala riadne opravné prostriedky v administratívnom konaní, ak na ich podanie bola oprávnená“
+
+**Trvanie zaistenia a tvrdená ujma.** Pri aplikácii písm. e) na zaistenie zbrojného preukazu podľa § 54 ods. 1 zákona č. 190/2003 Z. z. súd viazal účinky opatrenia na čas do právoplatného rozhodnutia v trestnom konaní. K námietke straty možnosti vykonávať poľovníctvo uviedol, že dočasnosť zásahu oslabuje jeho spôsobilosť zasiahnuť do základných práv. V tejto veci preto prijal záver o vylúčení rozhodnutia z prieskumu (body 29 až 31).
+
+*NS SR, uznesenie zo dňa 22. 1. 2019, [6Sžk/25/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132901), ECLI:SK:NSSR:2019:5015201046.3.*
 
 ### § 8 — Kompetenčné spory
 
@@ -263,3 +275,7 @@ Odsek 2 rieši bežnejší prípad nedostatku vecnej, miestnej alebo kauzálnej 
   > „Vychádzajúc zo skutočností uvedených v predchádzajúcom bode najvyšší správny súd konštatuje, že správny súd postupoval správne, keď v bode 14 napadnutého uznesenia uzavrel, že … Zároveň vychádzajúc z § 18 SSP na postúpenie veci v zmysle § 18 ods. 4 SSP kompetenčnému senátu Najvyššieho správneho súdu účastník konania nemá návrhové oprávnenie, preto súd o návrhu žalobcu podľa § 18 ods. 4 SSP nerozhodoval.“
 - *NSS SR* [8SžNSS/1/2023](https://obcan.justice.sk/content/public/item/749fa870-7fa2-4fef-b8c9-035453715bf0) — 27. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8SžNSS-1-2023.md)
   > „V rozsahu, v akom žalobkyňa požaduje zrušiť ňou označené uznesenia Najvyššieho súdu Slovenskej republiky, resp. brojí proti nečinnosti tohto súdu, Najvyšší správny súd Slovenskej republiky konštatuje, že nie je daná právomoc žiadneho súdu vymedzeného v druhom oddiele siedmej hlavy Ústavy (upravujúcim súdy Slovenskej republiky) na takéto zrušenie, keďže Najvyšší súd Slovenskej republiky ako dovolací súd nemá nad sebou nadriadený súd. Preto musel Najvyšší správny súd Slovenskej republiky konanie o žalobe v tejto časti bez ďalšieho zastaviť, zistiac, že vec nepatrí do právomoci súdov, a súčasne nezistiac iný orgán, do ktorého právomoci by vec patrila (§ 18 ods. 1 SSP).“
+
+**Zastavenie a postúpenie.** Krajský súd posúdil namietaný postup v disciplinárnom konaní ako súčasť výkonu trestu. Pre nedostatok právomoci konanie zastavil a rozhodol o postúpení veci po právoplatnosti krajskej prokuratúre. O samotnom zásahu do práva na právnu pomoc nerozhodol.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*

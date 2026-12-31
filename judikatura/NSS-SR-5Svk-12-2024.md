@@ -19,3 +19,19 @@
 ## Citované v komentári
 
 - § 49 — Povinné zastúpenie žalobcu advokátom — [04a-druha-cast-prva-hlava-a.md](../04a-druha-cast-prva-hlava-a.md)
+
+# NSS SR · 5Svk/12/2024
+
+[Judikatúra](README.md)
+
+## [§ 49](../04a-druha-cast-prva-hlava-a.md#jud-sk-49-zastupenie-4523572)
+
+**Neskorší podpis pôvodného splnomocnenia.** Správny súd dostal v máji 2018 sken splnomocnenia z 30. apríla 2018. Na výzvu dostal ten istý sken s kvalifikovanými elektronickými podpismi žalobcu a konateľa advokátskej kancelárie z 25. septembra 2023. Kasačný súd z obsahu a okolností podania vyvodil vôľu strán preukázať zastúpenie už od 30. apríla 2018. Nedostatok preukázania zastúpenia považoval za odstránený. Otázku, či už pôvodné podanie obsahovalo priamu autorizáciu žalobcu, ponechal na posúdenie správnemu súdu. Uznesenie zrušil a vec vrátil.
+
+*NSS SR, uznesenie [5Svk/12/2024](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b) z 11. 7. 2025, ECLI:SK:NSSSR:2025:1018200692.1, body 26 až 33.*
+
+## [§ 25](../04a-druha-cast-prva-hlava-a.md#jud-sk-25-zastupenie-4523572)
+
+**Komu doručiť výzvu pri pochybnostiach o zastúpení.** Pri pochybnostiach o splnení podmienky podľa § 49 ods. 1 odkázal kasačný súd cez § 25 na § 161 ods. 3 CSP. Správny súd zaslal výzvu iba advokátskej kancelárii. Sťažovateľovi mal vysvetliť potrebu zastúpenia, dôvod vyžiadania dokumentov, spôsob ich doloženia a následky nevyhovenia výzve. Samotnému určeniu kancelárie Centrom právnej pomoci súd v tejto veci nepripísal osobitný význam pre preukázanie zastúpenia.
+
+*NSS SR, uznesenie [5Svk/12/2024](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b) z 11. 7. 2025, ECLI:SK:NSSSR:2025:1018200692.1, body 31 až 33.*
