@@ -244,6 +244,14 @@ Písmeno d) sa týka zabezpečenia dokazovania na pojednávaní vrátane možnos
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/6/2024](https://obcan.justice.sk/content/public/item/af51d063-8202-4e05-a094-797bf7cc5eb6) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-6-2024.md)
+  > „Vo všeobecnosti platí, že výzvy a pokyny súdu, osobitne ak ide o výzvu na vykonanie úkonu v stanovenej lehote, je účastník povinný rešpektovať, ak vyzývajúci súd nestanoví inak (§ 103 ods. 1, 2 SSP). Preto ak správny súd v konaní o správnej žalobe nemá v úmysle ukladať účastníkom konania povinnosť vyjadriť sa k podaniu alebo k inej písomnosti pripojenej k výzve, má to v jej texte jasne signalizovať. V prípade výzvy na vyjadrenie k správnej žalobe podľa § 105 SSP adresovanej ďalším účastníkom by malo z jej textu zreteľne vyplynúť, či sa doručením písomnosti adresát informuje o podanej žalobe a o možnosti sa k nej vyjadriť, ak to uzná za vhodné (ako to urobil krajský súd vo vzťahu k doručovanému vyjadreniu žalovaného), alebo ho súd k podaniu vyjadrenia zaväzuje, keď ho informuje o následkoch porušenia tejto „povinnosti“, naviac „bez vážneho dôvodu“ (čo vyplynulo z formulácie výzvy na vyjadrenie k žalobe). V druhom prípade musí súd počítať s tým, že s rešpektovaním takejto výzvy musí byť následne spojený aj nárok na náhradu vzniknutých trov konania“
+- *NS SR* [4Sžfk/58/2018](https://obcan.justice.sk/content/public/item/0f6dbffe-6a2c-4f10-8bd4-e11ad33fa60c) — 15. 1. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžfk-58-2018.md)
+  > „Najvyšší súd Slovenskej republiky dodáva, že správny súd môže o predmete konania rozhodnúť na pojednávaní, alebo bez nariadenia pojednávania. Súdny prieskum zákonnosti je založený na zisteniach z napadnutého administratívneho rozhodnutia a z administratívneho spisu v konfrontácii s tvrdeniami v žalobe. Žalované orgány verejnej správy nie sú oprávnené sa v rámci procesnej obrany správať pasívne. Zákon im priamo ukladá povinnosť súčinnosti voči správnemu súdu, ktorá spočíva v povinnosti predložiť správnemu súdu riadne vedený administratívny spis, t.j. spis žurnalizovaný, v ktorom sú jednotlivé listy spisu chronologicky usporiadané a očíslované a v ktorom sa na začiatku, alebo na konci spisu nachádza chronologický prehľad.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, v ktorom bola povinnosť predložiť administratívne spisy upravená v § 105 ods. 2 písm. c); v aktuálnom znení ju obsahuje § 105 písm. c).
+
 ### § 106 — Doručenie vyjadrení
 
 > **§ 106**

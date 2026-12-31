@@ -275,6 +275,15 @@ Odsek 2 taxatívne vymenúva situácie, keď odkladný účinok nastáva priamo 
 
 Zákonný odkladný účinok podľa tohto ustanovenia treba odlišovať od odkladného účinku priznaného na návrh podľa § 447 — ten nastupuje len na základe osobitného uznesenia kasačného súdu po vyhodnotení konkrétnych okolností prípadu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/8/2020](https://obcan.justice.sk/content/public/item/2b1994ec-0443-4259-b38b-2acf2eea63ed) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-8-2020.md)
+  > „Odkladný účinok kasačnej sťažnosti predstavuje osobitný právny inštitút nadväzujúci procesne i materiálne na odkladný účinok správnej žaloby (§ 184 až 189 SSP). Okrem prípadov … normatívne vymedzených v § 446 ods. 2 SSP nemá podanie kasačnej sťažnosti odkladný účinok ex lege (§ 446 ods. 1 SSP). Sťažovateľ má však možnosť domáhať sa ochrany svojich práv aj prostredníctvom návrhu na priznanie odkladného účinku kasačnej sťažnosti.“
+- *NSS SR* [5Sžfk/10/2021](https://obcan.justice.sk/content/public/item/61bb2cce-48ec-4d0b-aa31-968a992ba36f) — 27. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžfk-10-2021.md)
+  > „O návrhu na odkladný účinok kasačnej sťažnosti kasačný súd nerozhodoval, nakoľko mal za to, že v uvedenom prípade nastúpil automaticky ex lege.“
+  >
+  > „Hoci zákon pamätá v danej súvislosti len na prípady, kedy je žalovaným správca dane, resp. orgán rozhodujúci o riadnom opravnom prostriedku voči rozhodnutiu správcu dane, poukazujúc najmä na charakter osobitného odvodu (daňové opatrenie s účinkami priamej dane) možno podľa kasačného súdu analogicky vztiahnuť odkladný účinok kasačnej sťažnosti aj na prípady, kedy žalovaný orgán vystupuje v pozícii správcu odvodu (resp. orgánu rozhodujúceho o riadnom opravnom prostriedku voči rozhodnutiu správcu odvodu).“
+
 ### § 447 — Priznanie odkladného účinku na návrh
 
 > **§ 447**

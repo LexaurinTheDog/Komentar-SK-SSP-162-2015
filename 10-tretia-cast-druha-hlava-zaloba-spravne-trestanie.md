@@ -82,6 +82,17 @@ Východiskom pre rozhodovanie správneho súdu je spravidla skutkový stav ziste
 
 Zákon však súdu priznáva oprávnenie doplniť dokazovanie vykonané orgánom verejnej správy. Toto oprávnenie môže súd využiť tak z vlastnej iniciatívy, ako aj na návrh niektorého z účastníkov konania. Podstatné je, že súd nie je návrhom účastníka na doplnenie dokazovania viazaný — má teda plnú diskréciu posúdiť, či je navrhované doplnenie dokazovania potrebné a účelné na náležité zistenie skutkového stavu, respektíve na posúdenie dôvodnosti žaloby. Táto úprava posilňuje vyšetrovaciu zásadu v konaní o veciach správneho trestania oproti štandardnému prejednaciemu modelu všeobecnej správnej žaloby a súvisí s funkciou súdu ako garanta zákonnosti trestania, ktorý má k dispozícii nástroje na overenie skutkových záverov orgánu verejnej správy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/5/2021](https://obcan.justice.sk/content/public/item/992232f5-43d8-4de7-83fd-abc23c56d607) — 21. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-5-2021.md)
+  > „Kasačný súd je toho názoru, že krajský súd postupoval správne, keď s ohľadom na dostatočne zistený skutkový stav orgánmi verejnej správy a pri zohľadnení zásady plnej jurisdikcie neaplikoval § 197 SSP v tom smere, že by vykonával ďalšie dôkazy (predložený znalecký posudok) pre ustálenie klasifikácie pracovného úrazu poškodeného zamestnanca.“
+  >
+  > „Citované ustanovenie sa týka konaní vo veciach správneho trestania, v ktorých je pre správny súd základom pre rozhodnutie skutkový stav zistený orgánom verejnej správy, ktorým ale nie je viazaný. Správny súd môže doplniť dokazovanie, avšak už z povahy správneho súdnictva vyplýva, že potreba dokazovania pred správnym súdom musí byť ponechaná výlučne na úvahe správneho súdu, a to aj s ohľadom na skutočnosť, že správny súd nie je súdom skutkovým.“
+- *NS SR* [7Sžsk/105/2019](https://obcan.justice.sk/content/public/item/d1e4e090-c28d-4c06-8456-afca5c460286) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-105-2019.md)
+  > „Vychádzajúc z citovanej právnej úpravy ustanovenej v §§ 194 a nasl. správneho súdneho poriadku vyplýva, že zákonodarca do právnej úpravy v druhej hlave tretej časti Správneho súdneho poriadku, upravujúcej konanie o správnej žalobe vo veciach správneho trestania, zakotvil požiadavku tzv. „plnej jurisdikcie“ ako atribútu práva na spravodlivý proces, v súlade s čl. 6 ods. 1 veta prvá Dohovoru o ochrane ľudských práv a základných slobôd v spojení s čl. 154c Ústavy SR, v zmysle ktorej súd pri svojom rozhodovaní nesmie byť obmedzený v skutkových otázkach len tým, čo vo veci zistil správny orgán, a to ani čo do rozsahu vykonaných dôkazov, ani ich obsahu a hodnotenia zo známych hľadísk závažnosti, zákonnosti a pravdivosti.“
+  >
+  > „Zákonodarca v právnej úprave Správneho súdneho poriadku §§ 194 nasl. v konaní súdneho prieskumu zákonnosti rozhodnutia a postupu orgánu verejnej správy o žalobe vo veciach správneho trestania predpokladá doplniť dokazovanie vykonané orgánom verejnej správy. Za takéto doplnenie je možné považovať aj oboznámenie sa s predmetným znaleckým posudkom preloženým žalobcom až v procese súdneho prieskumu zákonnosti rozhodnutia žalovaného.“
+
 ### § 198 — Sankčná moderácia
 
 > **§ 198**

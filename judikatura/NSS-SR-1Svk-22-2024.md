@@ -20,6 +20,11 @@
 >
 > „Táto námietka by mala relevanciu len vo vzťahu k výške priznaných trov konania, o ktorej rozhoduje súdny úradník samostatným uznesením vydaným podľa § 175 ods. 2 SSP.“
 
+**K § 65 — Spojenie vecí:**
+
+> „Kasačný súd primárne poukazuje na skutočnosť, že spojenie vecí na spoločné konanie na základe § 65 ods. 1 SSP je fakultatívnym procesným inštitútom, k využitiu ktorého správny súd môže ale nemusí pristúpiť. K spojeniu vecí dochádza na základe uznesenia správneho súdu, ktorým sa upravuje vedenie konania, a proti ktorému kasačná sťažnosť nie je prípustná (§ 439 ods. 2 písm. a/ SSP).“
+
 ## Citované v komentári
 
 - § 175 — Rozhodovanie o nároku na náhradu trov a o ich výške — [08-druha-cast-piata-hlava-trovy-konania.md](../08-druha-cast-piata-hlava-trovy-konania.md)
+- § 65 — Spojenie vecí — [04b-druha-cast-prva-hlava-b.md](../04b-druha-cast-prva-hlava-b.md)

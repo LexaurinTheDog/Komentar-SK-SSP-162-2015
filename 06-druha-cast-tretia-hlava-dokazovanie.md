@@ -41,6 +41,13 @@ Ustanovenie formuluje základné pravidlo, na ktorom stojí prieskumné (kasačn
 
 Ustanovenie prelamuje pravidlo viazanosti skutkovým stavom z § 119 a vymedzuje tri okruhy prípadov, keď správny súd môže vykonať vlastné dokazovanie nezávisle od skutkových zistení orgánu verejnej správy. Písmeno a) je všeobecnou (generálnou) výnimkou založenou na úvahe súdu o nevyhnutnosti dokazovania pre rozhodnutie vo veci. Písmeno b) viaže možnosť vlastného dokazovania na konkrétne typy konaní vymedzené v § 6 ods. 2 (ide o osobitné konania, v ktorých zákon predpokladá aktívnejšiu úlohu súdu pri zisťovaní skutkového stavu). Písmeno c) sa vzťahuje na konania podľa § 192, teda na prípady, keď správny súd rozhoduje s plnou jurisdikciou (meritórne nahrádza rozhodnutie orgánu verejnej správy) — v takých konaniach je logické, že súd musí mať možnosť zistiť skutkový stav sám, keďže jeho rozhodnutie nahrádza správny akt. Tieto tri dôvody nie sú kumulatívne, postačuje naplnenie ktoréhokoľvek z nich.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/47/2022](https://obcan.justice.sk/content/public/item/86ff7198-c26f-4b2e-acdb-b53e461822e2) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-47-2022.md)
+  > „Kasačný súd v nadväznosti na uvedené zdôrazňuje, že nevyužitie procesných práv sťažovateľky v administratívnom konaní nemožno in genere suplovať nariaďovaním … dokazovania správnym súdom odkazujúc na jeho potrebu v zmysle § 120 SSP, a to zvlášť za situácie, keď je dokazovanie vykonané v správnom konaní dostatočné pre rozhodnutie vo veci a keď spochybnenie dôkazu (znaleckého posudku) získaného v stavebnom konaní stojí len na subjektívnej nespokojnosti sťažovateľky s jeho závermi.“
+- *NSS SR* [7Ssk/79/2021](https://obcan.justice.sk/content/public/item/1e159dbd-eb32-47a0-ac78-a7b72250a416) — 19. 12. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-79-2021.md)
+  > „Kasačný súd predovšetkým považuje za podstatné, že podľa § 119 SSP správny súd vychádza zo skutkového stavu zisteného orgánom verejnej správy (resp. je ním dokonca viazaný, porov. úvodnú vetu § 120 SSP a contrario). Môže však vykonať dôkazy nevyhnutné na preskúmanie zákonnosti napadnutého rozhodnutia alebo opatrenia alebo na rozhodnutie vo veci. Citované ustanovenia však nemožno vykladať ako možnosť ničím neobmedzenej voľnej úvahy správneho súdu. Formulácia „môže vykonať“ tu naznačuje skôr kompetenciu, resp. oprávnenie správneho súdu tak urobiť, nie voľnú úvahu. Predpoklady, za ktorých tak súd môže a má urobiť, vyplývajú zo žalobných bodov, resp. z tých okolností, na ktoré správny súd prihliada aj nad rozsah žalobných bodov (§ 134 ods. 2 SSP).“
+
 ### § 121 — Dôkazná povinnosť
 
 > **§ 121**
@@ -171,6 +178,13 @@ Ustanovenie upravuje procesný dôsledok zákonnej vyvrátiteľnej domnienky (pr
 
 Ustanovenie vymedzuje okruh rozhodnutí iných orgánov, ktorými je správny súd pri svojom rozhodovaní viazaný — teda situácie, keď súd nemôže vykonávaním vlastného dokazovania alebo úvahy prehodnocovať závery, ktoré už boli s konečnou platnosťou ustálené inde. Prvá veta sa týka rozhodnutí ústavného súdu o (ne)súlade právneho predpisu s ústavou, ústavným zákonom alebo medzinárodnou zmluvou. Druhá veta rozširuje viazanosť na rozhodnutia ústavného súdu a Európskeho súdu pre ľudské práva týkajúce sa základných ľudských práv a slobôd. Tretia veta zakotvuje viazanosť rozhodnutiami o spáchaní trestného činu a jeho páchateľovi a rozhodnutiami o osobnom stave (napr. o rozvode, určení otcovstva) a o vzniku či zániku spoločnosti — ide o oblasti, v ktorých má rozhodovanie iného orgánu (najmä trestného súdu alebo súdu v civilnom konaní) konštitutívny alebo autoritatívne deklaratórny účinok. Štvrtá veta obsahuje dôležité obmedzenie pri rozhodnutiach o priestupku a inom správnom delikte — viazanosť takým rozhodnutím platí len vtedy, ak samotné toto rozhodnutie nie je predmetom prejednávaného konania (t. j. ak nejde práve o žalobu proti tomuto rozhodnutiu).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžrk/4/2021](https://obcan.justice.sk/content/public/item/731d06a6-66de-40ac-bcb9-487e5c2de22f) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžrk-4-2021.md)
+  > „Toto rozhodnutie ústavného súdu predstavuje nielen prekážku res iudicata vo vzťahu k posudzovaniu ústavnej súladnosti znenia § 6 ods. 3 zákona č. 229/1991 Zb., ktorá znemožňuje správnemu (kasačnému) súdu opätovne sa obrátiť na ústavný súd s návrhom na začatie konania o súlade právnych predpisov, … ale súčasne je pre správny (kasačný) súd aj záväzné v zmysle § 131 SSP.“
+  >
+  > „Kasačný súd veľmi starostlivo zvažoval aj to, či sa v rozhodovanej veci neobráti na ESĽP so žiadosťou o poradné stanovisko v zmysle protokolu č. 16 k Dohovoru, avšak vzhľadom na len odporúčací charakter daného stanoviska, ktorý by nebol spôsobilý prelomiť zákonom ustanovenú viazanosť vyššie uvedeným rozhodnutím ústavného súdu, dospel k záveru, že takýto postup nie je namieste.“
+
 ### § 132 — Prejudicialita
 
 > **§ 132**
@@ -184,3 +198,12 @@ Ustanovenie vymedzuje okruh rozhodnutí iných orgánov, ktorými je správny s�
 **Výklad:**
 
 Ustanovenie dopĺňa § 131 o pravidlo riešenia prejudiciálnych otázok, teda otázok, o ktorých má právomoc rozhodovať iný orgán verejnej moci, než sú orgány vymenované v § 131 (kde platí priama viazanosť). Odsek 1 oprávňuje správny súd, aby si takú otázku posúdil sám ako predbežnú (prejudiciálnu) pre účely svojho rozhodnutia, výslovne mu však zakazuje o nej záväzne rozhodnúť — právomoc meritórne rozhodnúť o veci zostáva príslušnému orgánu. Toto pravidlo umožňuje správnemu súdu nezastaviť konanie a nečakať na rozhodnutie iného orgánu, ale posúdiť prejudiciálnu otázku vo vlastnej réžii pre potreby svojho rozhodnutia. Odsek 2 rieši nadväzujúcu situáciu — ak už o predmetnej prejudiciálnej otázke bolo iným príslušným orgánom rozhodnuté, správny súd také rozhodnutie nemôže ignorovať; musí naň prihliadnuť a v odôvodnení svojho rozhodnutia sa s ním vysporiadať (aj keď ním nie je formálne viazaný tak, ako pri rozhodnutiach z § 131).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/59/2022](https://obcan.justice.sk/content/public/item/4a444283-62ca-472d-8405-b9b3d6d0e342) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-59-2022.md)
+  > „Na tomto mieste považuje Najvyšší správny súd SR za dôležité zdôrazniť, že z hľadiska prejudiciálnych otázok v zmysle § 132 ods. 1 SSP pôjde o riešenie takých právnych otázok, ktoré samy nie sú predmetom daného konania, ale od ktorých vyriešenia závisí rozhodnutie správneho súdu vo veci samej.“
+- *NSS SR* [6Ssk/30/2023](https://obcan.justice.sk/content/public/item/f52b2127-36af-4d97-91d6-1ef59474267a) — 22. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-30-2023.md)
+  > „Vo vzťahu k posudzovaniu predbežných otázok kasačný súd upriamuje pozornosť na ustanovenie § 132 SSP, ktoré rieši prejudiciálne otázky v užšom slova zmysle. Na tieto otázky sa nevzťahuje absolútna prekážka nedostatku právomoci správneho súdu (ako je to pri ustanovení § 131 SSP), ale iba prekážka relatívna, to znamená, že hoci nepatria do právomoci správneho súdu, tento je oprávnený si o nich vytvoriť vlastný, prejudiciálny záver bez toho, aby o nich rozhodoval.“
+  >
+  > „Dikcia § 132 ods. 2 SSP primárne predpokladá viazanosť správneho súdu rozhodnutiami kompetentných orgánov o otázkach, o ktorých im prislúcha rozhodovať, a zaväzuje správny súd ich rešpektovať. Situácie, kedy by sa správny súd mohol pri ich predbežnom riešení odchýliť od vysloveného názoru takéhoto orgánu, sú výnimočné a pripúšťa ich len extenzívny výklad ustanovenia § 132 ods. 2 SSP.“

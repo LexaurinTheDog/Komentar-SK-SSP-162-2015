@@ -247,6 +247,13 @@ Písmeno a) vymedzuje všeobecný, hmotnoprávne formulovaný dôvod priznania �
 
 Písmeno b) upravuje osobitný dôvod naviazaný na právo Európskej únie — ak napadnutý akt má podklad v právne záväznom akte Únie, o ktorého platnosti možno mať vážne pochybnosti, a žalobcovi by inak hrozila vážna a nenapraviteľná ujma, pričom priznanie odkladného účinku nesmie byť v rozpore so záujmom Únie. Tento dôvod je procesne prepojený s nasledujúcim § 187 ods. 2, podľa ktorého priznanie odkladného účinku z tohto dôvodu zakladá súdu povinnosť podať na Súdny dvor Európskej únie návrh týkajúci sa platnosti dotknutého aktu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sfk/28/2026](https://obcan.justice.sk/content/public/item/d77e9207-3021-46ed-a32e-7f0e3a65e192) — 30. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-28-2026.md)
+  > „Správny súd sa mýli, pokiaľ pri vyvodzovaní účinkov a zmyslu odkladu vykonateľnosti podľa § 250c ods. 1 OSP vychádza z právnej úpravy odkladného účinku podľa § 185 a § 186 SSP. Ide totiž o odlišné právne inštitúty. Kasačný súd poukazuje na to, že prijatie odkladného účinku správnej žaloby reflektovalo práve na záujem zákonodarcu rozšíriť pôvodný koncept odkladu vykonateľnosti.“
+  >
+  > „Už z doteraz uvedeného ako aj zo samotného textu predmetných ustanovení je zrejmé, že odklad vykonateľnosti a odkladný účinok nie sú identické pojmy, ani to nie sú právne inštitúty s rovnakými účinkami.“
+
 ### § 186 — Účinky priznania odkladného účinku
 
 > **§ 186**

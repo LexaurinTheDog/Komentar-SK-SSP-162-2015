@@ -24,6 +24,17 @@ Zákon medzi oboma formami žaloby počíta aj s ich vzájomnou zameniteľnosťo
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/19/2024](https://obcan.justice.sk/content/public/item/ae11a535-30bc-496d-bc25-3db7fdf7c6f0) — 26. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-19-2024.md)
+  > „Kasačný súd v uvedenej právnej veci konštatuje, že ustanovenia druhej hlavy štvrtej časti Správneho súdneho poriadku, ktoré upravujú konania o žalobe proti inému zásahu, v skutočnosti upravujú dva relatívne samostatné podtypy tejto žaloby.“
+  >
+  > „V tejto súvislosti kasačný súd uvádza, že účel žaloby podľa § 252 ods. 1 S.s.p. (podľa ktorého bola podaná aj správna žaloba sťažovateľa) je teda preventívny - žalobca sa ňou má ochrániť pred dôsledkami faktického postupu, ktorého účinky alebo následky pretrvávajú alebo hrozia opakovaním. Táto žaloba poskytuje žalobcovi možnosť požiadať súd, aby ho pred týmito účinkami ochránil tým, že orgánu verejnej správy zakáže pokračovať v napadnutom inom zásahu, prípadne nariadi obnoviť pôvodný stav.“
+- *NSS SR* [4Svk/30/2023](https://obcan.justice.sk/content/public/item/25b8c021-131a-4106-ad1c-336f7f215437) — 29. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-30-2023.md)
+  > „Z výkladu ustanovenia § 256 SSP tiež nijako nemožno dospieť k záveru, že v prípade trvajúceho zásahu … by mal začiatok subjektívnej dvojmesačnej lehoty „kĺzať“ počas celého trvania iného zásahu.“
+  >
+  > „Takýto výklad by totiž ignoroval jasné znenie § 256 SSP, podľa ktorého sa subjektívna dvojmesačná lehota aplikuje na každú žalobu proti inému zásahu a plynie vždy od okamihu, keď sa o ňom dotknutá osoba dozvedela (porovnaj uznesenie NSS SR sp. zn. 7Svk/57/2022).“
+
 ### § 253 — Účastníci konania
 
 > **§ 253**

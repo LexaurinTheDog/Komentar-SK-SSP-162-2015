@@ -673,6 +673,15 @@ Okruh aktívne legitimovaných osôb je oproti predchádzajúcim dielom výrazne
 
 Písmeno b) priznáva legitimáciu politickej strane, hnutiu alebo koalícii, ktorá podala platnú kandidátnu listinu, bez ohľadu na volebný výsledok. Písmeno c) predstavuje kolektívnu legitimáciu samotných voličov, opäť viazanú na kvórum 10 % oprávnených voličov príslušného volebného obvodu — praktické naplnenie tejto podmienky (súhrn podpisov či iný spôsob preukázania) vyplýva z osobitného predpisu. Zmienka o generálnom prokurátorovi v § 312f písm. c) naznačuje, že aj tento orgán môže byť žalobcom mimo výslovného výpočtu v tomto ustanovení.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [14Svp/1/2023](https://obcan.justice.sk/content/public/item/4d4920fc-6395-4b0f-bffb-9628f91622fc) — 31. 1. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-14Svp-1-2023.md)
+  > „Najvyšší správny súd teda k uzatvára, že platná právna úprava aktívnej vecnej legitimácie podľa § 312c písm. a/ SSP značne sťažuje a v prípade, že vo volebnom obvode sa volí deväť a viac poslancov do obecného zastupiteľstva, prakticky vylučuje prístup neúspešných nezávislých kandidátov k súdnej ochrane.“
+  >
+  > „Zastáva však názor, že platná právna úprava aktívnej vecnej legitimácie na podanie žaloby je jednoznačná (hovorí výslovne o „10% platných hlasov“).“
+  >
+  > „Nakoľko Najvyšší správny súd nevzhliadol jazykové znenie § 312c písm. a/ SSP ako nejednoznačné či obsahujúce medzeru v práve, nevidel ani priestor pre použitie iných metód výkladu (teleologického či systematického), ktoré by mohli viesť k iným výsledkom vo výpočte percentuálnej hranice pre získanie aktívnej legitimácie žalobcu, resp. ktoré by umožnili stotožniť sa s jeho právnym výkladom.“
+
 ### § 312d — Žalovaný
 
 > **§ 312d**
@@ -717,6 +726,11 @@ Písmeno c) ukladá žalobcovi preukázať vlastnú žalobnú legitimáciu (dôk
 
 Písmeno d) núti žalobcu jasne odlíšiť medzi dvoma kvalitatívne odlišnými dôvodmi — neústavnosťou a nezákonnosťou volieb — s konkrétnym označením porušených predpisov, čo zodpovedá dvom alternatívnym (alebo kumulatívnym) petitom podľa § 312j ods. 2 písm. a).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [12Svp/5/2022](https://obcan.justice.sk/content/public/item/5d22b0c9-bc5f-4c0d-903b-e418025d07f7) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-12Svp-5-2022.md)
+  > „V tejto súvislosti má Najvyšší správny súd za to, že dôvody ako jedna z náležitostí volebnej žaloby [§ 312f písm. e) SSP] sú kľúčovým determinantom pre posúdenie prípustnosti dokazovania a preto tieto musia byť dostatočne konkrétne skutkovo vymedzené tak, aby bolo zrejmé, pravdivosť akej konkrétnej skutočnosti sa má dokazovaním preverovať.“
+
 ### § 312g — Vyjadrenie žalovaného a doručovanie
 
 > **§ 312g**
@@ -759,6 +773,13 @@ Odseky 3 až 6 upravujú osobitosti dokazovania typické pre volebné spory — 
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [11Svp/2/2022](https://obcan.justice.sk/content/public/item/d64fd4f1-87fe-4e56-afea-df30d6273c8a) — 18. 1. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-11Svp-2-2022.md)
+  > „Podľa najvyššieho správneho súdu takto všeobecne formulovaný dôvod neústavnosti a nezákonnosti volieb nemôže byť sám osebe predmetom ďalšej verifikácie v konaní o vyslovenie neústavnosti a nezákonnosti volieb. Aj keby teda toto všeobecné a špekulatívne tvrdenie (teoreticky) bolo pravdivé, nebolo by ho možné v ďalšom konaní takýmto postupom preveriť a tak by nebolo možné žalobe žalobcu vyhovieť. Za týchto okolností tak je daný dôvod odmietnutia žaloby podľa § 312h ods. 2 SSP v znení účinnom od 18. novembra 2022.“
+- *NSS SR* [13Svp/22/2022](https://obcan.justice.sk/content/public/item/5e12343e-1a47-4de6-8519-c60b08531282) — 7. 2. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-13Svp-22-2022.md)
+  > „Pre rozhodnutie najvyššieho správneho súdu je podstatný záver, že medzi namietaným porušením volebných predpisov a výsledkom volieb neexistuje taká príčinná súvislosť, ktorá by umožnila podanej žalobe vyhovieť ani v prípade meritórneho prejednania veci. Je preto daný dôvod odmietnutia žaloby podľa § 312h ods. 2 SSP v znení účinnom od 18. novembra 2022.“
+
 ### Rozhodnutie o žalobe (§ 312i – § 312k)
 
 ### § 312i — Lehota na rozhodnutie
@@ -791,6 +812,13 @@ Na rozdiel od všetkých predchádzajúcich dielov, kde súd rozhoduje uznesení
 Odsek 2 ponúka tri alternatívne petitmi viazané výroky zodpovedajúce trom mieram vyhovenia žalobe: najprísnejšie vyhlásenie volieb za neplatné (písmeno a, typicky pri zásadných vadách postihujúcich celý volebný proces), zrušenie napadnutého výsledku volieb (písmeno b, čiastočnejší zásah), alebo zrušenie rozhodnutia volebnej komisie o výsledku s priamym vyhlásením toho, kto bol riadne zvolený (písmeno c, nahradzujúci výrok bez potreby opakovania volieb) — tieto tri varianty korešpondujú s petitom, ktorý musí žalobca formulovať už v žalobe podľa § 312f písm. f).
 
 Odsek 3 stanovuje trojdňovú lehotu na odoslanie rozsudku od jeho vyhlásenia — kratšiu než „bezodkladné" doručenie pri predchádzajúcich dieloch, čo je vzhľadom na už prebehnuté verejné vyhlásenie rozsudku (na rozdiel od uznesení v ostatných dieloch, ktoré sa doručujú bez predchádzajúceho verejného vyhlásenia) primerané.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [14Svp/19/2022](https://obcan.justice.sk/content/public/item/ea0d218d-d9dc-4cb2-8b56-dd117dcbe7cc) — 31. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-14Svp-19-2022.md)
+  > „Vo vzťahu ku všetkým žalobcom uplatneným žalobným bodom možno skonštatovať, že ich spoločným menovateľom je nemožnosť zasiahnuť relevantným spôsobom do výsledku volieb. V žiadnom z namietaných prípadov totiž nedošlo k hrubému alebo závažnému porušeniu zákonov upravujúcich prípravu a priebeh volieb, na podklade ktorého by bolo možné dospieť k záveru o neústavnosti alebo nezákonnosti volieb … a ktoré by odôvodňovalo záver o inom volebnom výsledku“
+  >
+  > „Podaná žaloba tak podľa najvyššieho správneho súdu nie je dôvodná, preto ju postupom podľa § 312j SSP zamietol.“
 
 ### § 312k — Právoplatnosť a upovedomenie orgánov
 

@@ -20,6 +20,15 @@ Odsek 2 upravuje osobitný prípad nečinnosti spočívajúcej v porušení povi
 
 Z konštrukcie ustanovenia vyplýva, že žaloba proti nečinnosti smeruje k odstráneniu procesnej nečinnosti orgánu verejnej správy, nie k meritórnemu preskúmaniu veci – správny súd v tomto konaní neposudzuje dôvodnosť požiadaviek účastníka administratívneho konania, ale iba to, či orgán verejnej správy koná v zákonom predpokladaných lehotách a spôsobom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/2/2022](https://obcan.justice.sk/content/public/item/f9cd9b0b-0286-436f-8e08-2a7d393d944b) — 26. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-2-2022.md)
+  > „Žalobou proti nečinnosti orgánu verejnej správy sa môže žalobca domáhať odstránenia nečinnosti orgánu verejnej správy v začatom administratívnom konaní (§ 242 ods. 1 SSP). Žalobným návrhom sa pritom nemožno domáhať konkrétneho spôsobu rozhodnutia v administratívnom konaní, ale žalobca - fyzická osoba sa má domáhať, aby žalovaný orgán verejnej správy v určenej lehote konal a rozhodol, vydal opatrenie alebo vykonal úkon (§ 250 ods. 1 SSP).“
+  >
+  > „Predpokladom úspešnosti žaloby fyzickej osoby proti nečinnosti orgánu verejnej správy je teda preukázanie toho, že: - žaloba sa týka začatého administratívneho konania (§ 242 ods. 1 SSP), - žalobca je účastníkom daného administratívneho konania (§ 244 ods. 1 SSP), - žalobca neúspešne vyčerpal sťažnosť alebo podnet na prokuratúru (§ 244 ods. 1 SSP), - žalovaný je nečinný, t.j. protiprávne nepokračuje v začatom administratívnom konaní [§ 3 ods. 1 písm. d/ SSP].“
+- *NSS SR* [2Sžk/2/2020](https://obcan.justice.sk/content/public/item/1cf7b1cd-ef74-47a1-9a40-da1892aeca32) — 31. 1. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-2-2020.md)
+  > „V súvislosti so žalobnou legitimáciou na podanie nečinnostnej žaloby je náležité pripomenúť a prisvedčiť záveru krajského súdu, že odstránenia protiprávneho stavu vzniknutého nečinnosťou orgánu verejnej správy prostredníctvom žaloby proti nečinnosti orgánu verejnej správy sa môže domáhať žalobca a prokurátor. Prokurátor sa však ako jediný oprávnený subjekt môže domáhať aj nečinnosti, spočívajúcej v porušení povinnosti začať administratívne konanie z úradnej povinnosti. Procesnou podmienkou prípustnosti nečinnostnej žaloby je však skutočnosť, že prokurátor túto nečinnosť u orgánu verejnej správy ešte pred podaním žaloby neúspešne namietal prostredníctvom upozornenia prokurátora podľa § 28 zákona o prokuratúre.“
+
 ### § 243 — Účastníci konania
 
 > **§ 243**

@@ -82,6 +82,15 @@ Ustanovenie je procesným prejavom zákazu zneužitia práva v správnom súdnic
 
 Druhá veta rozširuje tento nástroj aj na možnosť sankcionovať jednotlivé procesné úkony účastníkov, ktoré slúžia na zneužitie práv, s osobitným zdôraznením prípadov, keď takéto úkony smerujú k prieťahom v konaní. Ide o doplnkový mechanizmus k všeobecnej zásade hospodárnosti a rýchlosti konania, ktorý dáva súdu procesný nástroj proti obštrukčnému správaniu účastníkov bez toho, aby tým bolo dotknuté ich právo na prístup k súdu v prípadoch, keď o zneužitie práva nejde.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/6/2023](https://obcan.justice.sk/content/public/item/95837b33-fe61-43ed-b133-6b616dc4abbc) — 20. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-6-2023.md)
+  > „Súčasne je však potrebné klásť dôraz na výnimočnosť aplikácie ustanovenia § 28 SSP, ktorá musí byť zo strany správneho súdu dôkladne odôvodnená. Je neprípustné, aby správne súdnictvo skĺzlo do schematického posudzovania a hodnotenia správnych žalôb žalobcu ako šikanóznych len na základe všeobecne známych nelichotivých informácií o konaní žalobcu a kvalite jeho podaní.“
+  >
+  > „V uznesení sp. zn. 2Svk/30/2023 z 24. septembra 2024 kasačný súd jednoznačne vyzdvihol mimoriadnosť aplikácie ustanovenia § 28 SSP, keď konštatoval: inštitút odmietnutia žaloby ustanovený v § 28 SSP musí byť aplikovaný ako výnimočný prostriedok ultima ratio a splnenie podmienok pre jeho aplikáciu musí byť vykladané reštriktívne a zároveň prísne individuálne tak, aby nebolo v neprípustnom rozsahu zasahované do práva na súdnu ochranu ustanoveného v čl. 46 ods. 1 Ústavy SR. Správny súd preto musí aplikáciu tohto inštitútu starostlivo odôvodniť.“
+  >
+  > „Skutočnosť, že nijaký iný subjekt nenapáda rozhodnutie preskúmavané v danom konaní, nemôže predstavovať dôvod šikanóznosti správnej žaloby žalobcu.“
+
 ### § 29 — Zásada jednoinštančnosti konania
 
 > **§ 29**
@@ -341,6 +350,17 @@ Odsek 3 upravuje procesnú aktívnu legitimáciu na podanie návrhu podľa odsek
 Ustanovenie upravuje osobitné procesné postavenie zainteresovanej (dotknutej) verejnosti vo veciach životného prostredia, ktorej právo na účasť v administratívnom konaní vyplýva z osobitného predpisu (typicky z právnej úpravy transponujúcej medzinárodné a únijné environmentálne záväzky, napr. Aarhuský dohovor). Odsek 1 priznáva tejto verejnosti štyri okruhy procesných oprávnení — podať správnu žalobu proti rozhodnutiu či opatreniu (písm. a), podať žalobu proti nečinnosti (písm. b), podať žalobu proti všeobecne záväznému nariadeniu (písm. c) a zúčastniť sa na konaní o správnej žalobe v postavení, na ktoré sa primerane vzťahujú ustanovenia o osobe zúčastnenej na konaní podľa § 41 ods. 2 (písm. d). Ide o špecifický prejav širšie koncipovanej procesnej legitimácie vo veciach životného prostredia, ktorá presahuje bežný okruh priamo dotknutých osôb.
 
 Odsek 2 upravuje spôsob, akým zainteresovaná verejnosť pred súdom koná — výlučne prostredníctvom určených zástupcov, čím sa má zabezpečiť riadny a koordinovaný výkon jej procesných práv (zainteresovaná verejnosť totiž typicky nepredstavuje jeden subjekt, ale širší, ťažko individualizovateľný okruh osôb). Touto úpravou nie je dotknuté ustanovenie § 49 ods. 1 o povinnom zastúpení advokátom — teda aj určený zástupca zainteresovanej verejnosti musí spĺňať všeobecné požiadavky na zastúpenie žalobcu v konaní pred správnym súdom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/7/2026](https://obcan.justice.sk/content/public/item/996571b8-bc9c-4b99-92ea-0ee310f11a11) — 21. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-7-2026.md)
+  > „Inak povedané, ak sa fyzická osoba rozhodne vstúpiť do administratívneho konania podľa zákona EIA v zoskupení s inými fyzickými osobami ako občianska iniciatíva, žalobnú legitimáciu bude mať občianska iniciatíva ako celok, ale nie jej jednotliví členovia - fyzické osoby, ktoré ju tvoria a za túto iniciatívu (ako subjekt vystupujúci v pozícii zainteresovanej verejnosti) bude konať jej zástupca podľa § 42 ods. 2 SSP.“
+  >
+  > „Preto je podľa kasačného súdu v súlade s danými ustanoveniami, ak slovenský právny poriadok v ustanovení § 7 písm. a) SSP v spojení s § 42 a § 178 SSP zabezpečuje zainteresovanej verejnosti prístup k súdu za podmienky, že vyčerpala riadne opravné prostriedky v administratívnom konaní, ak na ich podanie bola oprávnená.“
+- *NSS SR* [1Svk/21/2025](https://obcan.justice.sk/content/public/item/81cc6d76-15b9-493e-8a45-5ff3f34f0e97) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-21-2025.md)
+  > „Kasačný súd dospel k právnemu záveru, že čl. 9 ods. 3 Aarhuského dohovoru zaväzuje zmluvné strany dohovoru prijať takú legislatívu, v zmysle ktorej bude mať verejnosť prístup k spravodlivosti prostredníctvom účasti v administratívnom alebo súdnom konaní, pričom postačuje jedna z uvedených alternatív. Zároveň kasačný súd dospel k záveru, že v prejednávanom prípade je záväzok Slovenskej republiky splnený, nakoľko ustanovenie § 42 SSP priznáva žalobcovi ako zainteresovanej verejnosti právo účinne brániť práva spojené s ochranou životného prostredia na súde, a to priznaním aktívnej vecnej legitimácie.“
+  >
+  > „SSP reflektoval na záväzky Slovenskej republiky ako zmluvnej strany Aahurského dohovoru a konkrétne záväzok vyplývajúci z jeho čl. 9 ods. 3 a to prijatím § 42 SSP, podľa ktorého majú členovia verejnosti prístup k súdnemu konaniu umožňujúcemu napadnutie úkonov a opomenutí súkromných osôb a orgánov verejnej moci, ktoré sú v rozpore s jej vnútroštátnym právom v oblasti životného prostredia.“
 
 ### § 43 — Primerané použitie ustanovenia o procesnej spôsobilosti
 

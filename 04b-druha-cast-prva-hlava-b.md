@@ -171,6 +171,19 @@ Možnosť meniť rozsah a dôvody žaloby je časovo obmedzená lehotou na podan
 
 Zmenená žaloba sa musí doručiť ostatným účastníkom konania a osobám zúčastneným na konaní do vlastných rúk, čím sa im zabezpečuje riadna vedomosť o zmenenom predmete sporu a možnosť na zmenu reagovať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/10/2024](https://obcan.justice.sk/content/public/item/4ea4a85d-ef42-41b6-b84c-de5beda09dd1) — 30. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-10-2024.md)
+  > „S ohľadom na špecifickosť posudzovaného druhu žaloby, ktorej podaniu nepredchádza formalizované administratívne konanie, možno dospieť k záveru, že za rozsah žaloby je potrebné považovať rozsah, v akom sa tvrdený zásah napáda (t. j. či žalobca požaduje, aby súd určil nezákonnosť zásahu alebo aby uložil pôvodcovi zásahu povinnosť nepokračovať v ňom).“
+  >
+  > „Preto ak žalobcovia pristúpili k doplneniu určovacieho petitu po lehote na podanie zásahovej žaloby (čo mal kasačný súd z pripojeného súdneho spisu preukázané), správny súd nepochybil v konštatovaní o oneskorenom podaní žaloby v tejto časti.“
+- *NSS SR* [4Sžfk/38/2019](https://obcan.justice.sk/content/public/item/a95e200d-5371-432f-a2b9-24eae792dc1f) — 28. 7. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžfk-38-2019.md)
+  > „V tejto súvislosti je potrebné pripomenúť, že v správnom súdnom konaní sa uplatňuje koncentračná zásada, podľa ktorej žalobca môže rozšíriť správnu žalobu alebo doplniť správnu žalobu o ďalší žalobný návrh alebo o ďalšie žalobné body len do konca lehoty na podanie žaloby (§ 183 SSP).“
+  >
+  > „Po uplynutí tejto lehoty už nie je možné v priebehu konania vznášať ďalšie námietky a výhrady proti žalobou napadnutému rozhodnutiu, a to ani v replike na vyjadrenie žalovaného, ani na pojednávaní, samozrejme s výnimkami ustanovenými v § 134 ods. 2 SSP, o ktoré v danom prípade nejde. To znamená, že k žalobným bodom uplatneným po uplynutí lehoty na podanie žaloby správny súd nemôže prihliadnuť“
+- *NSS SR* [7Svk/4/2021](https://obcan.justice.sk/content/public/item/7cd81c73-2b5f-4691-970c-e9a1bf46d3aa) — 27. 10. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-4-2021.md)
+  > „Na záver kasačný súd poznamenáva, že postup správneho súdu, pokiaľ predlžoval žalobcovi lehotu na opravu žaloby aj po uplynutí zákonnej lehoty na podanie správnej žaloby bol nadbytočný, pretože aj v prípade pokiaľ by správna žaloba bola doplnená v sudcovských lehotách na odstránenie vád žaloby, avšak bola by doplnená po uplynutí zákonnej lehoty na podanie správne žaloby, na takto doplnené žalobné body by v zmysle § 62 ods. 1 SSP nebolo možné prihliadnuť.“
+
 ### § 63 — Späťvzatie žaloby
 
 > **§ 63**
@@ -212,6 +225,13 @@ Odsek 2 zdôrazňuje limity tohto postavenia: osoba zúčastnená na konaní nem
 Spojenie vecí je procesným nástrojom hospodárnosti konania, ktorý umožňuje správnemu súdu prejednať v jednom konaní veci, ktoré spolu skutkovo súvisia alebo sa týkajú tých istých účastníkov. Rozhodovanie o spojení je fakultatívne (odsek 1), s výnimkou situácie podľa odseku 3, kde je spojenie obligatórne — ak sa preskúmania zákonnosti tej istej veci domáhajú súčasne viacerí žalobcovia, predseda senátu veci spojí vždy.
 
 Pri kolízii príslušnosti viacerých senátov alebo sudcov toho istého súdu rozhoduje o spojení ten, u koho sa konanie začalo skôr, čím sa predchádza sporom o právomoc rozhodnúť o spojení. Žalobca má procesnú povinnosť pri podávaní viacerých súvisiacich žalôb upozorniť na ich súvislosť a môže sám navrhnúť ich spojenie, čím aktívne prispieva k hospodárnosti konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/22/2024](https://obcan.justice.sk/content/public/item/10c52dda-dc3b-4d71-90e0-faa20bf5020b) — 21. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-22-2024.md)
+  > „Kasačný súd primárne poukazuje na skutočnosť, že spojenie vecí na spoločné konanie na základe § 65 ods. 1 SSP je fakultatívnym procesným inštitútom, k využitiu ktorého správny súd môže ale nemusí pristúpiť. K spojeniu vecí dochádza na základe uznesenia správneho súdu, ktorým sa upravuje vedenie konania, a proti ktorému kasačná sťažnosť nie je prípustná (§ 439 ods. 2 písm. a/ SSP).“
+- *NSS SR* [8Sžfk/60/2020](https://obcan.justice.sk/content/public/item/4d950709-e633-42f7-b2fa-55fc6d05adce) — 30. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sžfk-60-2020.md)
+  > „Kasačný súd konštatuje, že za predpokladu, že krajský súd chce pristúpiť k postupu podľa 65 ods. 1 SSP, jedná sa o fakultatívne spojenie vecí, na aplikáciu ktorého musí ísť o procesnú situáciu, kedy sa veci začali na správnom súde na základe samostatnej žaloby a skutkovo spolu súvisia alebo veci sa začali na správnom súde na základe samostatných žalôb a tieto sa týkajú tých istých účastníkov konania (napr. žalobca napáda viacerými žalobami nie totožné rozhodnutia alebo opatrenia toho istého orgánu verejnej správy). Spoločným kritériom, na ktoré musí konajúci súd zároveň prihliadnuť, je hospodárnosť konania. Zároveň podľa § 65 ods. 2 SSP platí, že pri podaní viacerých súvisiacich žalôb je žalobca povinný označiť ich súvislosť a vzájomný vzťah, a to aj vtedy, ak ich spojenie nežiada.“
 
 ### § 66 — Vylúčenie veci
 
