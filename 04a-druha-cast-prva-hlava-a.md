@@ -27,6 +27,12 @@ Ustanovenie tak plní funkciu základného výkladového kľúča pre celú prv�
 - *NSS SR* [8Svk/20/2024](https://obcan.justice.sk/content/public/item/111025b6-a654-46ed-916f-263acb2c305f) — 30. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-20-2024.md)
   > „Kasačný súd dáva v predmetnej veci do pozornosti, že podľa § 111 ods. 3 CSP v spojení s § 25 SSP sa písomnosť, doručovaná do vlastných rúk na adresu trvalého pobytu fyzickej osoby (alebo na adresu ňou uvedenú), považuje za doručenú dňom vrátenia nedoručenej zásielky súdu, a to aj vtedy ak sa adresát o tom nedozvie.“
 
+<a name="jud-sk-25-zastupenie-4523572"></a>
+
+**Komu doručiť výzvu pri pochybnostiach o zastúpení.** Pri pochybnostiach o splnení podmienky podľa § 49 ods. 1 odkázal kasačný súd cez § 25 na § 161 ods. 3 CSP. Správny súd zaslal výzvu iba advokátskej kancelárii. Sťažovateľovi mal vysvetliť potrebu zastúpenia, dôvod vyžiadania dokumentov, spôsob ich doloženia a následky nevyhovenia výzve. Samotnému určeniu kancelárie Centrom právnej pomoci súd v tejto veci nepripísal osobitný význam pre preukázanie zastúpenia.
+
+*NSS SR, uznesenie [5Svk/12/2024](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b) z 11. 7. 2025, ECLI:SK:NSSSR:2025:1018200692.1, body 31 až 33.* · [Karta rozhodnutia](judikatura/NSS-SR-5Svk-12-2024.md)
+
 ### § 26 — Poučovacia povinnosť správneho súdu
 
 > **§ 26**
@@ -488,6 +494,18 @@ Odsek 3 dopĺňa procesnú flexibilitu substitúciou — advokát zastupujúci �
   > „Zastúpenie advokátom musí byť v prípade každého úkonu žalobcu až do právoplatného skončenia konania, na ktoré sa povinné zastúpenie vzťahuje. Ak dôjde k zániku splnomocnenia počas konania (čo je predmetom preskúmavanej veci), je žalobca povinný zvoliť si advokáta bez zbytočného odkladu. Nezastúpeného žalobcu správny súd poučí a vyzve na odstránenie nedostatku povinného zastúpenia podľa § 49 ods. 1 SSP pod hrozbou zastavenia konania a to s poukazom na ust. § 161 ods. 3 posledná veta CSP v spojení s § 25 SSP. Ak si žalobca napriek výzve a poučeniu správneho súdu nového advokáta nezvolí, správny súd konanie podľa § 99 písm. b) SSP zastaví.“
 - *NSS SR* [5Svk/12/2024](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b) — 11. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Svk-12-2024.md)
   > „Kasačný súd má taktiež za to, že pokiaľ mal správny súd pochybnosti o splnení procesnej podmienky zastúpenia advokátom v zmysle § 49 ods. 1 SSP, na odstránenie uvedeného nedostatku a na následky jeho neodstránenia mal aplikovať § 161 ods. 3 zákona č. 160/ 2015 Z. z. Civilný sporový poriadok v spojení s § 25 SSP a vo výzve poukázať na potrebu obligatórneho právneho zastúpenia, uviesť dôvody, pre ktoré požaduje doručenie uvedených dokumentov, uviesť, akým spôsobom žiada predmetné dokumenty doložiť a poučiť sťažovateľa o následkoch prípadného nesplnenia si povinnosti uloženej mu predmetnou výzvou.“
+
+<a name="jud-sk-49-zastupenie-4523572"></a>
+
+**Neskorší podpis pôvodného splnomocnenia.** Správny súd dostal v máji 2018 sken splnomocnenia z 30. apríla 2018. Na výzvu dostal ten istý sken s kvalifikovanými elektronickými podpismi žalobcu a konateľa advokátskej kancelárie z 25. septembra 2023. Kasačný súd z obsahu a okolností podania vyvodil vôľu strán preukázať zastúpenie už od 30. apríla 2018. Nedostatok preukázania zastúpenia považoval za odstránený. Otázku, či už pôvodné podanie obsahovalo priamu autorizáciu žalobcu, ponechal na posúdenie správnemu súdu. Uznesenie zrušil a vec vrátil.
+
+*NSS SR, uznesenie [5Svk/12/2024](https://obcan.justice.sk/content/public/item/eab17f8c-81e1-457a-8207-a5b10065741b) z 11. 7. 2025, ECLI:SK:NSSSR:2025:1018200692.1, body 26 až 33.* · [Karta rozhodnutia](judikatura/NSS-SR-5Svk-12-2024.md)
+
+<a name="jud-sk-49-zastupenie-4629803"></a>
+
+**Splnomocnenie pre iné zdaňovacie obdobia.** Z doručeného splnomocnenia nevyplývalo zastúpenie vo veci za november 2013. Kasačný súd neprijal ani vysvetlenie o chybe v písaní. Zohľadnil však, že súd s kanceláriou roky konal ako so zástupcom, poplatok zaplatil žalobca a sprievodný text spájal podanie s touto vecou. Väčšina senátu videla pochybenie v tom, že žalobca nedostal príležitosť napraviť konkrétnu vadu. Uznesenie o odmietnutí žaloby zrušila a vec vrátila.
+
+*NSS SR, uznesenie [5Sfk/43/2025](https://obcan.justice.sk/content/public/item/6cd90cb3-3d48-43ca-9c27-ec5191d359b7) z 26. 3. 2026, ECLI:SK:NSSSR:2026:1022200517.1, body 18 až 22 a 26 až 30.* · [Karta rozhodnutia](judikatura/NSS-SR-5Sfk-43-2025.md)
 
 ### § 50 — Zastúpenie odborovou organizáciou a inými právnickými osobami
 

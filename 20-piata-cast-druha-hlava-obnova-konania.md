@@ -289,6 +289,10 @@ Odsek 2 chráni nadobudnuté procesné účinky úkonov vykonaných pred účinn
 - *NSS SR* [5Sžk/9/2021](https://obcan.justice.sk/content/public/item/7f847723-5e70-4035-8905-4bf8c195f054) — 22. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-9-2021.md)
   > „K námietke sťažovateľa týkajúcej sa výroku o trovách konania, keď sťažovateľ namietal, že žaloba bola podaná v čase účinnosti OSP, počas účinnosti ktorého žalovaný nemal právo na náhradu trov konania kasačný súd s poukazom na právny názor vyjadrený v bode 17 tohto rozsudku, považuje za dôležité opätovne poukázať na prechodné ustanovenie SSP, a to konkrétne na § 491 ods. 1 SSP, podľa ktorého, ak nie je ďalej ustanovené inak, platí tento zákon aj na konania začaté podľa piatej časti OSP pred dňom nadobudnutia jeho účinnosti. Preto pokiaľ správny súd rozhodol o trovách konania podľa § 171 ods. 1 SSP s odôvodnením, že hoci bola žaloba odmietnutá, žalovanému priznal právo na úplnú náhradu dôvodne vynaložených trov konania, pretože žalobca procesne zavinil odmietnutie žaloby, keď ňou napadol rozhodnutie, ktoré je vylúčené zo súdneho prieskumu, rozhodol vecne správne.“
 
+**Medze použitia nového procesného predpisu.** Najvyšší súd pri zmene procesnej úpravy k 1. júlu 2016 vychádzal zo všeobecného pravidla ods. 1 aj pri konaniach začatých podľa piatej časti Občianskeho súdneho poriadku. Pre už začaté odvolacie konanie však uplatnil osobitnú úpravu § 492 ods. 2.
+
+*NS SR, rozsudok zo dňa 28. 9. 2017, [8Sžo/265/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143737), ECLI:SK:NSSR:2017:1013201061.1.*
+
 ### § 492 — Osobitné prechodné pravidlá pre niektoré konania
 
 > **§ 492**
@@ -307,6 +311,42 @@ Na rozdiel od základného pravidla v § 491 ods. 1 zákon tu pre vymedzené kat
 
 - *NSS SR* [6Ssk/62/2024](https://obcan.justice.sk/content/public/item/bd593bc1-7acd-489e-9d46-978e0ec83ab1) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-62-2024.md)
   > „Napadnutý rozsudok správneho súdu bol vydaný v konaní o opravnom prostriedku podľa tretej hlavy piatej časti (§ 250l až 250s) OSP, ktoré sa začalo podaním opravného prostriedku dňa 20. júna 2014, teda pred 1. júlom 2016. Podľa … sa konania podľa tretej hlavy piatej časti OSP začaté predo dňom nadobudnutia účinnosti SSP dokončia podľa doterajších predpisov, teda podľa OSP.“
+
+**Dokončenie odvolania podľa skorších predpisov.** Najvyšší súd rozhodoval v októbri 2017 o odvolaní proti rozsudku krajského súdu z 25. mája 2016 vo veci priestupku. Výslovne odkázal na ods. 2 a odvolacie konanie dokončil podľa Občianskeho súdneho poriadku v znení účinnom do 30. júna 2016. Rozsudok krajského súdu potvrdil.
+
+*NS SR, rozsudok zo dňa 25. 10. 2017, [10Sžo/77/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=72491), ECLI:SK:NSSR:2017:5016200108.1.*
+
+**Dokončenie odvolania podľa skorších predpisov.** Pri preskúmaní rozsudku vo veci protestu prokurátora Najvyšší súd v bodoch 8 až 11 vychádzal z odseku 2. Odvolanie v správnom súdnictve prejednal podľa Občianskeho súdneho poriadku. Rozsudok krajského súdu v spojení s opravným uznesením potvrdil.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [5Sžo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=138716), ECLI:SK:NSSR:2018:9013010007.1.*
+
+**Odvolanie podané pred účinnosťou SSP.** O odvolaní proti rozsudku o nezahladení disciplinárnych trestov rozhodoval Najvyšší súd až vo februári 2017. Odvolanie však bolo krajskému súdu doručené už v auguste 2013. Na dokončenie začatého odvolacieho konania podľa piatej časti OSP preto použil osobitné pravidlo odseku 2 a postupoval podľa OSP.
+
+*NS SR, rozsudok zo dňa 23. 2. 2017, [8Sžo/48/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=149095), ECLI:SK:NSSR:2017:4010200612.2.*
+
+**Dokončenie už začatého odvolacieho konania.** V apríli 2019 NS preskúmal ako odvolací súd rozsudok krajského súdu z mája 2016. Podľa odseku 2 dokončil začaté odvolacie konanie podľa dovtedajších predpisov. Pre nedostatočné vyhodnotenie žalobných námietok rozsudok zrušil. Odvolací súd nemal vlastným odôvodnením nahradiť chýbajúci prieskum na prvom stupni.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [2Sžr/151/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=131694), ECLI:SK:NSSR:2019:3014200580.1.*
+
+**Dokončenie odvolania podaného za účinnosti OSP.** O odvolaní proti rozsudku krajského súdu zo 16. októbra 2015 rozhodol najvyšší súd až v septembri 2017. Podľa ods. 2 dokončil už začaté odvolacie konanie podľa Občianskeho súdneho poriadku a pri potvrdení rozsudku si podľa jeho § 219 ods. 2 osvojil dôvody krajského súdu.
+
+*NS SR, rozsudok zo dňa 28. 9. 2017, [8Sžo/265/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143737), ECLI:SK:NSSR:2017:1013201061.1.*
+
+**Nesprávne poučenie pri zmene procesného režimu.** Rozsudok krajského súdu z 15. júna 2016 bol doručený 21. júla 2016 s poučením o kasačnej sťažnosti. Najvyšší súd podanie podľa tohto poučenia posúdil ako včasné odvolanie podľa § 204 ods. 2 OSP. V závere odkázal na § 491 ods. 1 a § 492 ods. 2 SSP. Osobitne nevysvetlil, ako sa s podmienkou začatia odvolacieho konania pred 1. júlom 2016 vyrovnáva neskoršie doručenie rozsudku.
+
+*NS SR, rozsudok zo dňa 31. 1. 2019, [8Sžfk/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=132940), ECLI:SK:NSSR:2019:1014200599.1.*
+
+**Procesný režim odvolania v daňovej veci.** Pri preskúmaní rozsudku krajského súdu z 2. septembra 2014 najvyšší súd v auguste 2016 použil ods. 2. Podľa Občianskeho súdneho poriadku posúdil rozsah odvolacieho prieskumu aj možnosť prejednať odvolanie bez nariadenia odvolacieho pojednávania. Rozsudok potvrdil.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/2/2015](https://obcan.justice.sk/content/public/item/dea5027d-d4f2-442b-8128-814f048e4d44), ECLI:SK:NSSR:2016:1011201238.2.*
+
+**Rozsudok vydaný pred zmenou procesného predpisu.** Krajský súd rozhodol 28. júna 2016, ale rozsudok bol zástupkyni doručený až 6. júla. Najvyšší súd v bode 17 nepoužil odsek 3, lebo lehota začala plynúť až za účinnosti SSP. Výpočet podľa odvolacieho poučenia v bode 15 bol iba alternatívny.
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 5. 2018, [7Sžk/13/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=137063), ECLI:SK:NSSR:2018:1015202094.1.*
+
+**Odvolanie začaté pred 1. júlom 2016 (ods. 2).** Najvyšší súd aj v septembri 2017 preskúmal rozsudok krajského súdu vo veci opravy chyby v katastrálnom operáte ako odvolací súd podľa Občianskeho súdneho poriadku. Zmenil prvý výrok a žalobu zamietol. O druhom výroku nerozhodoval, lebo proti nemu odvolanie nesmerovalo.
+
+*Najvyšší súd SR, rozsudok zo dňa 20. 9. 2017, [3Sžo/108/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143811), ECLI:SK:NSSR:2017:2013200780.1.*
 
 ### § 493 — Kompetenčné konflikty
 
@@ -327,6 +367,10 @@ Ustanovenie rieši prechod agendy kompetenčných konfliktov (§ 8) na kompeten�
 **Výklad:**
 
 Novelizačné prechodné ustanovenie reagujúce na zmenu právnej úpravy konania o rozpustení politickej strany. Na konania začaté a právoplatne neskončené do konca roka 2018 sa použije novelizované znenie účinné od 1. januára 2019, pričom lehota podľa § 388 sa neviaže na pôvodný začiatok konania, ale osobitne začína plynúť až od 1. januára 2019.
+
+**Začiatok plynutia lehoty v prebiehajúcom konaní.** Pri žalobe doručenej v roku 2017, o ktorej sa do konca roka 2018 právoplatne nerozhodlo, najvyšší súd počítal lehotu podľa § 388 od 1. januára 2019. Za deň jej uplynutia označil 30. jún 2019.
+
+*NS SR, rozsudok z 29. 4. 2019, [4Volpp/1/2017](https://obcan.justice.sk/content/public/item/515ba773-582b-4247-9b12-fa0c3692c62d), ECLI:SK:NSSR:2019:9017200083.1, body 1, 69, 70 a 139.*
 
 ### § 493b — Prechodné ustanovenie k úpravám účinným od 1. júna 2023
 

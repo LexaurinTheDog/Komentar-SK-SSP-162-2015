@@ -27,6 +27,10 @@ Konanie o všeobecnej správnej žalobe tak stojí na dvoch pilieroch — subjek
   >
   > „Vychádzajúc práve z citovaného ustanovenia v spojení s ustanovením § 177 ods. 2 SSP musí kasačný súd konštatovať, že nie je postačujúce, ak sa žalobné oprávnenie dá „iba“ vyvodiť vzhľadom na účel právnej úpravy, ale je nevyhnutné, aby aktívna legitimácia na podanie správnej žaloby bola sťažovateľke výslovne priznaná osobitnou právnou úpravou.“
 
+**Rozsah prieskumu oznámenia.** Podľa krajského súdu sa pri preskúmaní oznámenia, že odvolanie sa považuje za nepodané, skúma aj postup pred jeho vydaním. Námietku proti vybaveniu odvolania preto v bodoch 20 a 21 odkázal na všeobecnú správnu žalobu.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
+
 ### § 178 — Žalobná legitimácia
 
 > **§ 178**
@@ -90,6 +94,22 @@ Odsek 4 upravuje ukončenie tohto osobitného konania — po právoplatnosti uzn
 Odseky 5 a 6 upravujú následné procesné možnosti opomenutého účastníka po tom, čo mu bolo rozhodnutie alebo opatrenie doručené. Ak proti nemu nie je prípustný riadny opravný prostriedok, môže podať opätovnú správnu žalobu podľa odseku 1, a to v lehote počítanej od vykonania nariadeného doručenia. Ak naopak riadny opravný prostriedok prípustný je, opomenutý účastník ho môže využiť a následne podať novú správnu žalobu proti rozhodnutiu o tomto opravnom prostriedku — teda štandardnou cestou podľa všeobecných ustanovení tejto hlavy.
 
 Napokon odsek 7 rieši opačný scenár — ak sa súd s tvrdením o opomenutí účastníctva nestotožní (t. j. nezistí, že žalobca mal byť účastníkom administratívneho konania, alebo že rozhodnutie mu skutočne nebolo doručené), nekončí konanie zastavením, ale vo veci ďalej koná. To znamená, že podaná žaloba sa v takom prípade posudzuje ako riadna všeobecná správna žaloba podľa predchádzajúcich ustanovení, vrátane posúdenia dodržania lehoty na jej podanie.
+
+**Nedoručenie stanoviska obce dodávateľovi tepla.** Obec so žalobkyňou nekonala a stanovisko jej nedoručila. Sporné zostalo, či s ňou mala konať. Pri overovaní tejto podmienky podľa § 179 ods. 1 bolo potrebné vychádzať z osobitnej úpravy účastníctva účinnej 5. 4. 2018. Absencia zmluvy so žiadateľom nepostačovala na odmietnutie žaloby. Kasačný súd zrušil uznesenie a ponechal otvorenú otázku polohy pozemkov vo vymedzenom území dodávateľa (body 26 až 30, 35 a 41 až 44).
+
+*NS SR, uznesenie zo dňa 30. 3. 2021, [8Sžk/23/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122666), ECLI:SK:NSSR:2021:5018200513.1.*
+
+**Uloženie povinnosti doručiť oznámenie.** Po zrušení prvého rozsudku krajský súd skúmal, či sa so žalobkyňou malo konať ako s účastníčkou a či jej bolo doručené oznámenie o nezaradení do programu pomoci. Po overení jej postavenia, nedoručenia a zachovania trojročnej lehoty uložil žalovanému doručiť rozhodnutie do štrnástich dní od doručenia uznesenia (body 29 až 32 a výrok).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 7. 9. 2016, [6S/162/2014](https://obcan.justice.sk/content/public/item/8ea766a2-ce9d-464a-9fd5-12e931229489), ECLI:SK:KSBA:2016:1014201277.4.*
+
+**Zastavenie konania po právoplatnosti príkazu na doručenie.** Krajský súd v bodoch 19 a 20 vychádzal z právoplatnosti skoršieho uznesenia zo 7. septembra 2016, ktorým uložil žalovanému povinnosť doručiť rozhodnutie. Konanie zastavil podľa prvej vety vtedajšieho ods. 4.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 19. 10. 2017, [6S/162/2014](https://obcan.justice.sk/content/public/item/473beac0-a51e-4828-8d16-edd90ae9ea55), ECLI:SK:KSBA:2017:1014201277.5.*
+
+**Medze súdneho prieskumu po úspešnej žalobe.** V bodoch 15 a 17 najvyšší súd vysvetlil, že ak žaloba zabezpečila doručenie s možnosťou ďalšieho postupu v správnom konaní, po právoplatnosti uznesenia podľa ods. 1 nasledovalo zastavenie konania zo zákona. Súd pri ňom neposudzoval samotnú zákonnosť správneho rozhodnutia.
+
+*NS SR, uznesenie zo dňa 30. 5. 2018, [10Sžak/4/2018](https://obcan.justice.sk/content/public/item/7ca5ac62-5a06-4019-8875-b9f35721165f), ECLI:SK:NSSR:2018:1014201277.3.*
 
 ### § 180 — Žalovaný
 
@@ -196,6 +216,14 @@ Odsek 2 upravuje prílohy žaloby. Písmeno a) sa týka plnomocenstva udeleného
 - *NSS SR* [8Sfk/8/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-8-2024.md)
   > „V súvislosti s podanou kasačnou sťažnosťou kasačný súd uvádza, že ustanovenie § 182 ods. 1 SSP upravuje osobitné náležitosti správnej žaloby. Jednou z týchto náležitostí je aj žalobný návrh - návrh výroku rozhodnutia súdu. Kasačný súd nespochybňuje úvahu správneho súdu, že petity (žalobné návrhy) v správnom súdnictve v zásade nie sú dané vôľou účastníkov konania, ale zákonom. Na druhej strane však dáva do pozornosti správneho súdu to, že každé podanie, vrátane správnej žaloby a jej náležitostí, je správny súd povinný posudzovať podľa obsahu (§ 55 ods. 3 SSP), pričom vady podania (vrátane správnej žaloby) sa stávajú dôvodom na jeho odmietnutie až v prípade, ak majú takú intenzitu, že predstavujú nepreklenuteľnú prekážku v konaní (§ 59 ods. 3 veta za bodkočiarkou SSP).“
 
+**Prepojenie výhrad s napadnutým opatrením.** V bode 60 súd rozobral tvrdenia o ťažkostiach pri rozlišovaní práce pre dve spoločnosti. Chýbalo vysvetlenie, prečo by práve z týchto okolností vyplývala nezákonnosť opatrenia uloženého za porušenie povinnosti viesť evidenciu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
+**Výslovný, ale nepoužiteľný petit.** Žalobca uviedol, ako má súd rozhodnúť, žiadal však výrok mimo možností správneho súdu. Podľa bodov 8 a 9 viazanosť návrhom bránila súdu nahradiť ho vlastným znením odvodeným z ostatného obsahu žaloby. Kasačná sťažnosť 5Sžk/1/2019 bola odmietnutá bez preskúmania tohto záveru.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 10. 9. 2018, [13S/35/2018](https://obcan.justice.sk/content/public/item/10e6a667-34e0-43a0-8431-b44303519f0d), ECLI:SK:KSTN:2018:3018200230.2.*
+
 ### § 183 — Rozšírenie a doplnenie žaloby
 
 > **§ 183**
@@ -254,6 +282,18 @@ Písmeno b) upravuje osobitný dôvod naviazaný na právo Európskej únie — 
   >
   > „Už z doteraz uvedeného ako aj zo samotného textu predmetných ustanovení je zrejmé, že odklad vykonateľnosti a odkladný účinok nie sú identické pojmy, ani to nie sú právne inštitúty s rovnakými účinkami.“
 
+<a name="jud-sk-185-odklad-1506104"></a>
+
+**Povolenie výstavby garáže.** Súd priznal žalobe odkladný účinok až do právoplatného rozhodnutia vo veci samej. Pri posúdení hrozby podľa písmena a) vychádzal z toho, že okamžitý výkon povolenia by umožnil garáž postaviť. Ak by súd povolenie neskôr zrušil, následky výstavby a prípadného odstránenia garáže by už nebolo možné napraviť. Osobitne posúdil verejný záujem. Podľa súdu dočasná ochrana v tejto veci nebola na úkor iných osôb.
+
+*Správny súd v Košiciach, uznesenie [PO-8S/20/2023](https://obcan.justice.sk/content/public/item/7fec08a9-5f14-4905-b44f-d7d1e7fa884a) z 31. 7. 2023, ECLI:SK:SpSKE:2023:8023200202.2, body 10 až 12, s. 2 až 3.* · [Karta rozhodnutia](judikatura/SpS-KE-PO-8S-20-2023.md)
+
+<a name="jud-sk-185-odklad-1602058"></a>
+
+**Dodatočne povolená stavba v pokročilom štádiu.** Súd rozlíšil istotu vzniku ujmy od osvedčenia jej reálnej hrozby. Žalobca poukázal na ohrozenie vlastníckych práv a na sťažené užívanie okolitých nehnuteľností. Nekonkretizoval však, ako sa výkon rozhodnutia dotkne priamo jeho. Súd ako príklady uviedol odtok zrážkovej vody, prašnosť či hlučnosť. Pri hodnotení účelu dočasnej ochrany prihliadol aj na vysoký stupeň rozostavanosti polyfunkčného objektu. Návrh zamietol.
+
+*Správny súd v Košiciach, uznesenie [PO-4S/11/2023](https://obcan.justice.sk/content/public/item/3e2bfba0-9415-4d5d-ad33-e6883c3ef0b7) z 27. 7. 2023, ECLI:SK:SpSKE:2023:8023200112.2, s. 2 až 3.* · [Karta rozhodnutia](judikatura/SpS-KE-PO-4S-11-2023.md)
+
 ### § 186 — Účinky priznania odkladného účinku
 
 > **§ 186**
@@ -303,6 +343,12 @@ Ustanovenie dopĺňa procesný rámec rozhodovania o návrhu na priznanie odklad
   >
   > „Záverom najvyšší správny súd pripomína, že nepriznaním odkladného účinku kasačnej sťažnosti sa žiadnym spôsobom neprejudikuje rozhodnutie vo veci samej.“
 
+<a name="jud-sk-188-odklad-1602058"></a>
+
+**Kedy súd už neskúmal verejný záujem.** Súd zamietol návrh na priznanie odkladného účinku, pretože žalobca neosvedčil konkrétnu hrozbu ujmy v súvislosti s výkonom rozhodnutia o dodatočnom povolení stavby. Keďže podmienky podľa § 185 písm. a) posudzoval ako kumulatívne, k otázke možného rozporu s verejným záujmom už nepristúpil. Výrokom rozhodol iba o návrhu na dočasnú ochranu.
+
+*Správny súd v Košiciach, uznesenie [PO-4S/11/2023](https://obcan.justice.sk/content/public/item/3e2bfba0-9415-4d5d-ad33-e6883c3ef0b7) z 27. 7. 2023, ECLI:SK:SpSKE:2023:8023200112.2, výrok na s. 1 a odôvodnenie na s. 3.* · [Karta rozhodnutia](judikatura/SpS-KE-PO-4S-11-2023.md)
+
 ### § 189 — Zrušenie priznaného odkladného účinku
 
 > **§ 189**
@@ -324,6 +370,18 @@ Ustanovenia § 185 až § 189 tak spolu tvoria uzavretý procesný celok upravuj
 **Výklad:**
 
 Ustanovenie otvára oddiel upravujúci jednotlivé formy meritórneho rozhodnutia súdu o všeobecnej správnej žalobe. Ak súd po preskúmaní napadnutého rozhodnutia alebo opatrenia dospeje k záveru, že žaloba nie je dôvodná — teda že žalobné body neobstáli a napadnutý akt je zákonný — žalobu zamietne rozsudkom. Zamietavý rozsudok tak predstavuje potvrdenie zákonnosti preskúmavaného aktu a je logickým protipólom k rozsudku podľa § 191, ktorým súd napadnuté rozhodnutie alebo opatrenie zrušuje.
+
+**Opätovné zamietnutie žaloby po doplnení prieskumu.** Po zrušení prvého rozsudku krajský súd osobitne preskúmal aj námietku chýbajúcej mapy vo verejnej vyhláške. Zistil, že vyhláška oznámila miesto aj časy, keď bolo možné do podkladov nahliadnuť. Za týchto okolností nezistil ukrátenie žalobcu na právach a po preskúmaní ďalších námietok žalobu opätovne zamietol.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 17. 7. 2019, [13S/159/2014](https://obcan.justice.sk/content/public/item/a23daeed-1e6f-4282-ba61-58e4f02e9bae), ECLI:SK:KSTN:2019:3014200580.5.*
+
+**Význam chybného hodnotenia časti podkladov.** Krajský súd v bode 29 vytkol správnym orgánom použitie nepreukázaných informácií. Žalobu zamietol, pretože aj bez nich zostali podľa neho samostatné zákonné dôvody rozhodnutia. V bodoch 24 až 26 vysvetlil význam odsúdenia, posudku a správy z dohľadu pre jednotlivé podmienky vydania zbrojného preukazu.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 12. 9. 2017, [11S/152/2016](https://obcan.justice.sk/content/public/item/461e6236-5520-4afe-9073-f367b4b85734), ECLI:SK:KSTN:2017:3016200519.1.*
+
+**Zdanlivý rozpor v údajoch o zásielkach.** Krajský súd rozlíšil orientačný údaj za jeden kontajner v časti sledovaného obdobia a konečné údaje o dvoch kontajneroch v prílohe určenej pre Slovensko. Rozpor so skutkovými zisteniami nezistil a žalobu zamietol (body 26 a 27).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
 
 ### § 191 — Zrušenie rozhodnutia alebo opatrenia
 
@@ -375,6 +433,14 @@ Odsek 6 zakotvuje záväznosť právneho názoru vysloveného v zrušujúcom roz
   > „Kasačný súd už vo svojej rozhodovacej činnosti uviedol, že vady rozhodnutia (aj odôvodnenia a procesného postupu) správnych orgánov, majúce dopad na zákonnosť rozhodnutí, sú dôvodom na ich zrušenie a nie je prípustné, aby boli odstraňované až v priebehu správneho súdneho konania“
   >
   > „O to viac platí uvedený záver pre kasačné konanie.“
+
+**Rozsah zrušenia musí byť zrejmý z výroku.** Krajský súd v odôvodnení uviedol, že podľa ods. 1 písm. c) zrušil rozhodnutie žalovaného spolu s prvostupňovým rozhodnutím. Výrok zachytával len zrušenie rozhodnutia žalovaného. Kasačný súd v bode 39 označil rozpor za dôvod nepreskúmateľnosti. Chýbajúci súlad nemohol nahradiť vlastným hodnotením.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
+**Dôvod zrušenia protokolu.** V bodoch 59 a 63 súd uznal, že poverenia podľa obsahu už boli dohodami o zmene druhu práce. Vo výroku zrušil protokol v znení dodatku a vec vrátil inšpektorátu viazanému jeho právnym názorom. Ostatné zistenia, napríklad o evidencii pracovného času, tým súd neoznačil za nesprávne.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
 
 ### § 192 — Peňažná moderácia
 

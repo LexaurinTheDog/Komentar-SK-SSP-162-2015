@@ -1,5 +1,7 @@
 # NSS SR 1Svk/19/2024
 
+**Zrušené uznesenie.** Nález Ústavného súdu SR z 31. 8. 2026, [II. ÚS 37/2026](https://www.ustavnysud.sk/docDownload/6b5bc9b4-a526-4137-885a-edc29251962c). Ústavný súd v bodoch 18 a 19 posúdil jednotlivé zásahy ako samostatné. Pri zásahu z 2. februára 2022 preto nebolo možné počítať subjektívnu lehotu od prvého zásahu. Vec vrátil najvyššiemu správnemu súdu na ďalšie konanie a nové rozhodnutie.
+
 | | |
 |---|---|
 | Súd | Najvyšší správny súd Slovenskej republiky |

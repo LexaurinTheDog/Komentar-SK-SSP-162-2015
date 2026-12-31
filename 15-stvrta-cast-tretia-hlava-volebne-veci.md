@@ -422,6 +422,10 @@ Zhodná formulácia ako v predchádzajúcich dieloch.
 
 Na rozdiel od § 275 (registrácia pre NR SR a EP, kde je legitimovaná len politická strana alebo koalícia), tu zákon rozširuje okruh žalobcov aj o nezávislého kandidáta — to zodpovedá odlišnému charakteru komunálnych a regionálnych volieb, kde kandidatúra nezávislých kandidátov (bez politickej príslušnosti) je bežná a zákonom výslovne umožnená.
 
+**Postavenie kandidujúcej politickej strany.** V bodoch 11 a 28 okresný súd pri návrhu na registráciu kandidáta do zastupiteľstva samosprávneho kraja považoval za oprávneného žalobcu dotknutú politickú stranu, ktorá kandidáta uviedla na svojej listine.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
+
 ### § 296 — Žalovaný
 
 > **§ 296**
@@ -431,6 +435,10 @@ Na rozdiel od § 275 (registrácia pre NR SR a EP, kde je legitimovaná len poli
 **Výklad:**
 
 Pasívne legitimovaným je volebná komisia samosprávneho kraja ako orgán, ktorý o nezaregistrovaní kandidáta rozhodol.
+
+**Postavenie komisie v konaní.** V bodoch 12 a 43 okresný súd odlíšil postavenie volebnej komisie ako žalovanej od jej možnosti nadobúdať vlastný majetok. Okolnosť, že vystupovala v konaní ako účastník, sama podľa súdu nezakladala schopnosť uhradiť žalobcovi trovy.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
 
 ### § 297 — Lehota na podanie žaloby
 
@@ -499,6 +507,10 @@ Na rozdiel od piatich dní pri konaniach podľa prvého až tretieho dielu je t�
 **Výklad:**
 
 Rovnako ako pri predchádzajúcich registračných konaniach súd pri dôvodnosti žaloby sám nahradzuje rozhodnutie volebnej komisie a priamo registruje kandidáta.
+
+**Rozhodnutie o registrácii.** Keďže v čase rozhodovania komisie už bola jedna z kolidujúcich listín vzatá späť, súd v bodoch 36 až 39 považoval dôvod nezaregistrovania za nedostatočný. Vo výroku I sám uznesením zaregistroval kandidáta pre príslušný volebný obvod.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
 
 ### § 302 — Doručenie rozhodnutia
 

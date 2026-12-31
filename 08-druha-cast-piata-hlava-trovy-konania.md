@@ -57,6 +57,10 @@ Odsek 1 upravuje inštitút oslobodenia od súdneho poplatku, ktorý sa prizná 
 
 Odsek 2 dáva správnemu súdu právomoc priznané oslobodenie kedykoľvek počas konania odňať, ak sa dodatočne preukáže, že pomery účastníka oslobodenie neodôvodňujú alebo ho neodôvodňovali už od začiatku. Odňatie môže pôsobiť i spätne (ex tunc), čo znamená, že účastník môže byť dodatočne zaviazaný na zaplatenie súdneho poplatku, od ktorého bol pôvodne oslobodený, ak sa preukáže, že podmienky pre oslobodenie neboli splnené. Táto úprava smeruje proti zneužívaniu inštitútu oslobodenia a proti nesprávnemu posúdeniu pomerov v čase podania návrhu.
 
+**Oslobodenie aj pri zastavení konania.** Krajský súd rozhodol aj o žiadosti o oslobodenie. Po posúdení osobných, majetkových a zárobkových pomerov doložených tlačivom priznal žalobcovi oslobodenie v celom rozsahu.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
+
 ### § 167 — Náhrada trov konania medzi žalobcom a žalovaným
 
 > **§ 167**
@@ -82,6 +86,28 @@ Odsek 2 stanovuje výnimku v prospech žalobcu: pri zrušení rozhodnutia orgán
 
 Odsek 3 naopak dáva správnemu súdu diskrečnú právomoc náhradu trov celkom alebo sčasti nepriznať, a to jednak z dôvodov hodných osobitného zreteľa (typický korektívny inštitút umožňujúci zohľadniť okolnosti konkrétneho prípadu), jednak v prípade, že rozhodnutie alebo opatrenie orgánu verejnej správy bolo zrušené z dôvodu podľa § 206 ods. 5 – teda v situácii, ktorú zákon osobitne vyníma z automatického nároku na náhradu trov.
 
+<a name="jud-sk-167-iii-us-128-2023"></a>
+
+**Odsek 3 písm. a). Prečo vznikli trovy kasačného konania?** Najvyšší správny súd žalobcovi nepriznal náhradu trov kasačného konania. Poukázal na to, že žalobcovi už krajský súd priznal trovy a že spor nemusel vzniknúť, keby žalobca oznámil zmenu evidenčného čísla vozidla. Tento výrok o trovách bol následne zrušený.
+
+*NSS SR, rozsudok 5Stk/1/2021 z 26. 10. 2022, ECLI:SK:NSSSR:2022:7020200504.1, bod 34.*
+
+Ústavný súd odlíšil príčinu pôvodného sporu od príčiny ďalších trov. Krajský súd už posúdil aj materiálnu stránku deliktu a zrušil správne rozhodnutie. Až kasačná sťažnosť žalovaného vyvolala ďalšie náklady žalobcu. Túto okolnosť mal kasačný súd zohľadniť pri posudzovaní dôvodov hodných osobitného zreteľa. Ústavný súd zrušil výrok o nepriznaní náhrady trov kasačného konania a vec vrátil na ďalšie konanie.
+
+*ÚS SR, nález [III. ÚS 128/2023](https://www.ustavnysud.sk/docDownload/dae80011-2d45-473d-bb9a-e7f17a21ea5d) z 25. 5. 2023, ECLI:SK:USSR:2023:3.US.128.2023.2, výroky 1 a 2 a body 14 až 16.* · [Karta rozhodnutia](judikatura/US-SR-III-US-128-2023.md)
+
+**Úspech pri žalobe opomenutého účastníka.** Krajský súd považoval žalobkyňu za úspešnú pri dosiahnutí príkazu doručiť jej rozhodnutie správneho orgánu. Už v uznesení, ktorým uložil povinnosť doručenia, jej podľa ods. 1 priznal nárok na náhradu trov (bod 33).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 7. 9. 2016, [6S/162/2014](https://obcan.justice.sk/content/public/item/8ea766a2-ce9d-464a-9fd5-12e931229489), ECLI:SK:KSBA:2016:1014201277.4.*
+
+**Úspech pri zrušení protokolu.** Hoci súd viaceré námietky odmietol ako nedôvodné, protokol v znení dodatku zrušil. V bode 64 vyhodnotil úspech žalobcu ako úplný a priznal plnú náhradu dôvodne vynaložených trov. Podľa výroku mal ich výšku určiť súdny úradník samostatne po právoplatnosti rozsudku.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
+**Výnimka pri úspechu v registračnej veci.** V bode 43 súd považoval za dôvod hodný osobitného zreteľa postavenie volebnej komisie. Hoci mala procesnú subjektivitu, podľa súdu nemohla nadobúdať vlastný majetok a reálne uhradiť vyčíslené trovy. Úspešnému žalobcovi preto náhradu nepriznal.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
+
 ### § 168 — Náhrada trov v prospech žalovaného
 
 > **§ 168**
@@ -102,6 +128,22 @@ Druhá veta zavádza ešte prísnejšie obmedzenie špecificky pre orgány štá
   > „Zdôvodnenie len zrejmou bezúspešnosťou žaloby v takomto prípade neobstojí.“
   >
   > „Úlohou správneho súdu v ďalšom konaní bude na účely rozhodovania o trovách konania dôsledne sa vysporiadať so zákonnou podmienkou „ak to možno spravodlivo požadovať“ uvedenou v ustanovení § 168 SSP, ktorá je imanentnou súčasťou priznania náhrady trov konania žalovanému. Správny súd bude zohľadňovať jednak okolnosti prípadu vrátane jeho zložitosti, resp. náročnosti, a žalobcove pomery najmä sociálne a majetkové.“
+
+**Vyjadrenie úspešného žalovaného k trovám.** Po zamietnutí správnej žaloby krajský súd vychádzal z procesného úspechu žalovaného. Keďže žalovaný výslovne uviedol, že si trovy neuplatňuje, súd mu ich náhradu nepriznal. Výrok tak vychádzal z konkrétneho vyjadrenia účastníka.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 17. 7. 2019, [13S/159/2014](https://obcan.justice.sk/content/public/item/a23daeed-1e6f-4282-ba61-58e4f02e9bae), ECLI:SK:KSTN:2019:3014200580.5.*
+
+**Trovy úspešného správneho orgánu.** Krajský súd žalobu zamietol. V bodoch 30 a 31 zohľadnil, že žalovaný si náhradu neuplatnil a súd nezistil ani spravodlivý dôvod na jej priznanie. Úspech žalovaného tak v tomto prípade neviedol k priznaniu náhrady.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 12. 9. 2017, [11S/152/2016](https://obcan.justice.sk/content/public/item/461e6236-5520-4afe-9073-f367b4b85734), ECLI:SK:KSTN:2017:3016200519.1.*
+
+**Trovy úspešného správneho orgánu.** Po zamietnutí žaloby krajský súd nepriznal žalovanému náhradu trov, keďže nezistil výnimočnosť situácie. Neúspešnému žalobcovi náhradu nepriznal podľa § 167 ods. 1 a contrario (bod 28).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
+
+**Trovy úspešného správcu dane.** Hoci daňový úrad v spore uspel, súd mu náhradu trov nepriznal. V bode 23 vysvetlil, že nezistil okolnosti, za ktorých by bolo spravodlivé žiadať úhradu od žalobcu, ani výnimočné okolnosti.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
 
 ### § 169 — Náhrada trov ďalšieho účastníka, osoby zúčastnenej na konaní a zainteresovanej verejnosti
 
@@ -152,6 +194,22 @@ Prvé dva dôvody (odmietnutie žaloby, zastavenie konania) súvisia s tým, že
   > „Právna úprava náhrady trov konania obsiahnutá v SSP je založená prevažne na princípe procesného úspechu (§ 167 až 169 SSP), kde nárok na náhradu vzniká procesne úspešnému účastníkovi konania (prípadne ďalším účastníkom konania) proti procesne neúspešnému účastníkovi konania. Táto zásada je doplnená osobitnou záujmovou zásadou (§ 170 SSP) a zásadou zavinenia (§ 171 SSP).“
   >
   > „V rámci osobitnej záujmovej zásady právna úprava vylučuje nárok účastníkov konania na náhradu trov konania, ak bolo konanie začaté na základe žaloby prokurátora (§ 170 písm. c) SSP).“
+
+**Trovy po zastavení konania pre prepustenie zo zaistenia.** V bode 7 najvyšší súd viazal rozhodnutie o trovách na zastavenie konania podľa § 99 písm. g). Hoci ústavný súd predtým pôvodný rozsudok zrušil, pri rozhodovaní o trovách správneho súdneho konania najvyšší súd použil písm. b) a náhradu nepriznal žiadnemu účastníkovi.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [10Sžz/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142654), ECLI:SK:NSSR:2017:9014010114.1.*
+
+**Trovy pri zastavení po príkaze na doručenie.** Najvyšší súd v bode 16 potvrdil nepriznanie náhrady trov pri zastavení konania podľa § 179 ods. 4. Pripomenul, že o trovách vzniknutých pred zastavením už krajský súd právoplatne rozhodol v prospech žalobkyne pri uložení povinnosti doručiť jej rozhodnutie.
+
+*NS SR, uznesenie zo dňa 30. 5. 2018, [10Sžak/4/2018](https://obcan.justice.sk/content/public/item/7ca5ac62-5a06-4019-8875-b9f35721165f), ECLI:SK:NSSR:2018:1014201277.3.*
+
+**Dosah skoršieho priznania trov po zastavení konania.** V bode 24 ústavný súd vyložil záver najvyššieho súdu z uznesenia 10 Sžak 4/2018 tak, že skorší právoplatne priznaný nárok pokrýval aj trovy vzniknuté po vydaní uznesenia o doručení až do zastavenia konania. Hoci neskorší výrok o nepriznaní náhrady zostal právoplatný, ústavný súd nezistil reálny zásah do označených práv.
+
+*Ústavný súd SR, uznesenie zo dňa 19. 9. 2018, [II. ÚS 446/2018](https://www.ustavnysud.sk/docDownload/49a2fcb1-3e47-48d1-acb7-b1a27f137d70).*
+
+**Trovy pri odmietnutí pre chýbajúce dôvody.** V bode 11 súd cez § 467 ods. 1 primerane použil písmeno a) a výslovne odkázal aj na § 171 ods. 1 a contrario. Po odmietnutí sťažnosti nepriznal náhradu trov žiadnemu účastníkovi.
+
+*Najvyšší súd SR, uznesenie zo dňa 12. 12. 2018, [8Sžk/37/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133379), ECLI:SK:NSSR:2018:3018200085.1.*
 
 ### § 171 — Náhrada trov pri procesnom zavinení
 
@@ -242,6 +300,14 @@ Odsek 3 stanovuje minimálnu lehotu na zaplatenie náhrady trov konania – najm
   > „Proti takémuto uzneseniu správneho súdu vydanému súdnym úradníkom je v zmysle § 152 ods. 1 SSP prípustná sťažnosť, o ktorej rozhodne správny súd.“
   >
   > „Táto námietka by mala relevanciu len vo vzťahu k výške priznaných trov konania, o ktorej rozhoduje súdny úradník samostatným uznesením vydaným podľa § 175 ods. 2 SSP.“
+
+**Oddelené rozhodnutie o výške náhrady.** V bode 33 krajský súd rozlíšil rozhodovanie o nároku a o jeho výške. Pri uložení povinnosti doručiť rozhodnutie opomenutej účastníčke rozhodol o nároku podľa ods. 1. Určenie výšky náhrady podľa ods. 2 vyhradil samostatnému uzneseniu po právoplatnosti.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 7. 9. 2016, [6S/162/2014](https://obcan.justice.sk/content/public/item/8ea766a2-ce9d-464a-9fd5-12e931229489), ECLI:SK:KSBA:2016:1014201277.4.*
+
+**Otázka jediného rozhodnutia o trovách zostala otvorená.** Sťažovateľka tvrdila, že o náhrade trov malo byť rozhodnuté len raz pri skončení konania. Ústavný súd v bode 24 vysvetlil, že podľa výkladu najvyššieho súdu jej skoršie uznesenie zabezpečilo plnú náhradu. Preto nepovažoval za potrebné vecne vyriešiť námietku o počte a čase rozhodnutí o trovách.
+
+*Ústavný súd SR, uznesenie zo dňa 19. 9. 2018, [II. ÚS 446/2018](https://www.ustavnysud.sk/docDownload/49a2fcb1-3e47-48d1-acb7-b1a27f137d70).*
 
 ### § 176 — Prijímateľ náhrady trov pri zastúpení advokátom
 

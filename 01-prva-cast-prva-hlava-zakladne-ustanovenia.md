@@ -39,6 +39,31 @@ Odsek 1 stanovuje generálnu klauzulu súdnej ochrany v oblasti verejnej správy
 - *NSS SR* [6Ssk/74/2023](https://obcan.justice.sk/content/public/item/6a2372c2-8a69-4780-a286-170c363cdc3e) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-74-2023.md)
   > „Podľa najvyššieho správneho súdu tak z článku 12 ods. 1 základného nariadenia vyplýva subjektívne právo zamestnanca, aby podliehal právnym predpisom štátu, v ktorom zvyčajne vykonáva činnosť jeho zamestnávateľ (t. j. vysielajúceho štátu), ak sú splnené tam uvedené podmienky. Zároveň potom rovnaké subjektívne právo má aj zamestnávateľ tohto zamestnanca, a ochrany tohto subjektívneho práva sa môže domáhať aj správnou žalobou podľa § 2 ods. 2 a § 177 ods. 1 SSP.“
 
+
+<a name="jud-sk-38205ba2efb7b0c2f0c6"></a>
+
+**Judikatúra — § 2**
+
+[Najvyšší správny súd Slovenskej republiky · 2SžNSS/3/2024 · 2024-08-21 · ECLI:SK:NSSSR:2024:9624200069.1](judikatura/3ee0a179f6e1ab98afb8dfb2.md)
+
+**Relevantné odôvodnenie**
+
+> 5. V zmysle vyššie citovaných ustanovení (najmä § 2, § 6 ods. 1 SSP) je zrejmé, že o podávateľovom podaní nie je možné rozhodnúť v správnom súdnictve, nakoľko nejde o vec v oblasti verejnej správy, resp. o prieskum rozhodnutia, opatrenia, nečinnosti alebo iného zásahu orgánu verejnej správy. Obmedzenie osobnej slobody bolo podľa všetkých listín nachádzajúcich sa v spise vykonané zatknutím osoby podľa § 73 ods. 3 Trestného poriadku, a to na základe právoplatných odsudzujúcich rozhodnutí vydaných v trestnom konaní a príkazu na dodanie do výkonu trestu vydaného podľa § 408 ods. 4 Trestného poriadku.
+
+**Význam pre ustanovenie** — Súd podľa § 2 a § 6 ods. 1 SSP vylúčil správny súdny prieskum zatknutia vykonaného na základe rozhodnutí v trestnom konaní.
+
+**Ďalší priebeh konania.** Ústavný súd odmietol sťažnosť proti postupu a uzneseniu najvyššieho správneho súdu ako oneskorene podanú. V bode 10 pripomenul postúpenie veci prokuratúre. O dôvodnosti samotnej námietky pozbavenia slobody v tomto uznesení nerozhodol.
+
+*ÚS SR, uznesenie [II. ÚS 21/2025](https://www.ustavnysud.sk/docDownload/054f0342-e73a-4186-8911-93a46ee8bef3) z 15. 1. 2025, ECLI:SK:USSR:2025:2.US.21.2025.1, výrok 1 a body 9 a 10.*
+
+**Priama väzba na postavenie žalobcu.** Kasačný súd v bodoch 26 až 28 skúmal, do akej vlastnej právnej pozície žalobcu zasahuje postup správneho orgánu. Pri tvrdenom ukrátení na subjektívnom práve požadoval oporu tohto práva v právnom predpise. Pri zaistení zbrojného preukazu sa preto osobitne zaoberal konkrétnou námietkou, že žalobca nemôže vykonávať poľovníctvo (bod 31).
+
+*NS SR, uznesenie zo dňa 22. 1. 2019, [6Sžk/25/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132901), ECLI:SK:NSSR:2019:5015201046.3.*
+
+**Kedy protokol zasahuje do práv zamestnávateľa.** Súd spojil prípustnosť prieskumu s uložením povinností na nápravu, ktorých nesplnenie mohlo viesť k sankcii. Prieskum zistení inšpekcie preto obmedzil na tie, ktoré viedli k uloženiu takýchto povinností.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
 ### § 3 — Vymedzenie pojmov
 
 > **§ 3**
@@ -75,6 +100,10 @@ Toto ustanovenie je „slovníkom" zákona a jeho pochopenie je kľúčové pre 
   > „Vysvetlenie obsiahnuté v predmetnej písomnosti nezakladá, nemení ani nezrušuje žalobcove práva, povinnosti či právom chránené záujmy, ani sa ich priamo nedotýka; žalovaný žalobcu iba informuje o určitých skutočnostiach, čo správne poznamenal už správny súd.“
   >
   > „Potom však z jeho strany bolo správne oprieť svoje odmietajúce uznesenie o ustanovenie § 7 písm. b) SSP, podľa ktorých súdy nepreskúmavajú správne akty, ktoré nemajú povahu rozhodnutia o právach, právom chránených záujmoch alebo povinnostiach osôb.“
+
+**Faktický postup a preskúmateľná listina.** Pri odlíšení iného zásahu súd v bodoch 19 až 21 skúmal účinky oznámenia daňového úradu. Z listiny vyplývalo, že správca dane odvolanie považuje za nepodané. Jej označenie ako oznámenia podľa súdu nebránilo preskúmaniu všeobecnou správnou žalobou.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
 
 ### § 4 — Orgány verejnej správy
 
@@ -147,3 +176,7 @@ Odsek 1 zakotvuje **subsidiárnu aplikáciu Civilného sporového poriadku** (16
   > „V tejto súvislosti nemohol kasačný súd neprihliadať aj na vlastný význam inštitútu protestu prokurátora, resp. súvisiacej správnej žaloby, ktorých účelom je ochrana zákonnosti, a to aj v kontexte ochrany verejného záujmu. Prokurátor ako žalobca v konaniach, v ktorom bol … vydaný napadnutý rozsudok, nesleduje svoje subjektívne práva a subjektívne záujmy, čo podľa názoru najvyššieho správneho súdu ešte viac redukuje priestor pre aplikáciu § 5 ods. 12 SSP v prípade tzv. prokurátorských žalôb.“
 - *NSS SR* [10Asan/2/2020](https://obcan.justice.sk/content/public/item/8fecf2da-bc16-4ae1-b986-fe8f636adf90) — 28. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Asan-2-2020.md)
   > „Kasačný súd pripomína, že s ohľadom na princíp rovnosti účastníkov konania vyjadrený v § 5 ods. 9 SSP, nemôže kasačnú sťažnosť dotvárať a za žalobcu si domýšľať, v čom on vidí namietané porušenie. Podľa § 453 ods. 1 SSP je kasačný súd viazaný podanou kasačnou sťažnosťou.“
+
+**Získanie dôkazu a jeho vykonanie.** V bode 34 súd odlíšil získanie dôkazu porušením cudzích práv od porušenia kogentných pravidiel pri jeho vykonaní súdom. Pri prvej situácii odmietol automatické vylúčenie a v spojení s čl. 3 CSP žiadal posúdiť celý kontext. V samotnej veci však zo zápisnice zistil, že tabak zaistili oprávnení colníci. Záver preto nestál na pripustení nezákonne získaného dôkazu.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*

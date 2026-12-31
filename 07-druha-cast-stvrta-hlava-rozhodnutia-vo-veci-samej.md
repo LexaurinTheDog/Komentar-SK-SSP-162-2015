@@ -57,6 +57,14 @@ Druhý odsek taxatívne vymenúva situácie, v ktorých sa táto viazanosť prel
 - *NSS SR* [1Svk/46/2023](https://obcan.justice.sk/content/public/item/a8dffd71-c46c-4b4d-be83-fca55af4720a) — 15. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-46-2023.md)
   > „Tým, že správny súd na túto argumentáciu bližšie nereagoval, neporušil zákon, pretože v správnom súdnom konaní platí dispozičná a koncentračná zásada a na oneskorene uplatnené žalobné body správny súd neprihliada (§ 134 ods. 1 SSP v spojitosti s § 183 SSP). Zároveň nejde o vadu, na ktorú by mal súd prihliadať ex offo (§ 134 ods. 2 SSP).“
 
+**Hranice prieskumu nadväzujúcich správnych rozhodnutí.** Po vrátení veci súd odlíšil schválenie všeobecných zásad funkčného usporiadania územia od skoršieho právoplatného rozhodnutia o zmene hranice obvodu pozemkových úprav. Žalobca skoršie rozhodnutie včas nenapadol. Podľa súdu sa jeho prieskum neotvoril tým, že z neho správny orgán pri schválení zásad vychádzal.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 17. 7. 2019, [13S/159/2014](https://obcan.justice.sk/content/public/item/a23daeed-1e6f-4282-ba61-58e4f02e9bae), ECLI:SK:KSTN:2019:3014200580.5.*
+
+**Hranice prieskumu evidencie pracovného času.** Súd v bode 60 vysvetlil, že nesúhlas so závermi inšpekcie nevymedzil, v čom inšpektor pochybil pri hodnotení podkladov alebo právnom posúdení. Zamestnávateľ pritom nespochybnil zistenie o vedení spoločnej evidencie s druhým zamestnávateľom.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
 ### § 135 — Rozhodujúci skutkový a právny stav
 
 > **§ 135**
@@ -82,6 +90,10 @@ Druhý odsek stanovuje výnimku pre vymedzené okruhy vecí, kde naopak platí z
   *Poznámka:* Rozhodnutie vychádza zo znenia § 135 ods. 1 účinného do 30. júna 2023, podľa ktorého bol rozhodujúci stav v čase právoplatnosti rozhodnutia orgánu verejnej správy; aktuálne znenie viaže rozhodujúci stav na čas vyhlásenia alebo vydania rozhodnutia.
 - *NSS SR* [6Ssk/113/2023](https://obcan.justice.sk/content/public/item/f18bdba7-ed93-4c94-a112-18528fec9067) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-113-2023.md)
   > „Prejednávaný prípad sa však týka konania o správnych žalobách v sociálnych veciach, konkrétne rozhodovanie Sociálnej poisťovne vo veci predpísania penále. Najvyšší správny súd poznamenáva, že v danom prípade nebola naplnená podmienka v zmysle § 135 ods. 2 SSP, preto bol pre krajský súd záväzný stav v zmysle § 135 ods. 1 SSP, podľa ktorého postupoval správne.“
+
+**Stav v čase rozhodovania o zákaze.** Pri posúdení žiadosti o zákaz pokračovať v daňovej exekúcii súd zohľadnil aj jej zastavenie po podaní žaloby. Ku dňu rozhodovania žalobca nepreukázal, že voči nemu exekúcia ďalej prebieha (body 11, 12 a 19).
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
 
 ### § 136 — Výrok rozhodnutia vo veci samej
 
@@ -148,6 +160,14 @@ Ustanovenie podrobne vymenúva formálne náležitosti písomného vyhotovenia r
 Druhý odsek stanovuje obsahové požiadavky na odôvodnenie, ktoré má sledovať logickú štruktúru — priebeh administratívneho konania, zhrnutie napadnutého rozhodnutia, argumentáciu strán a napokon vlastné posúdenie súdu vrátane väzby na ustálenú rozhodovaciu prax. Osobitne dôležitá je veta o kasačných (zrušujúcich) rozsudkoch — súd je povinný uviesť nielen prečo rozhodnutie ruší, ale aj ako má orgán verejnej správy ďalej postupovať; táto tzv. záväzná inštrukcia je kľúčovým nástrojom usmerňovania ďalšieho postupu administratívy a súčasne prejavom väzby orgánu verejnej správy na právny názor súdu vyslovený v odôvodnení. Požiadavka presvedčivosti odôvodnenia je premietnutím práva na riadne odôvodnené rozhodnutie ako súčasti práva na spravodlivý proces.
 
 Tretí odsek zvýrazňuje osobitnú argumentačnú záťaž súdu vtedy, keď sa odchyľuje od svojej ustálenej judikatúry — musí ísť o dôkladné, kvalifikované odôvodnenie odklonu, čo slúži predvídateľnosti práva a rovnosti účastníkov pred zákonom. Štvrtý odsek upravuje transparentnosť senátneho rozhodovania čo do pomeru hlasov a právo disentujúceho sudcu na zaznamenanie odlišného stanoviska — inštitút, ktorý zvyšuje dôveryhodnosť a kontrolovateľnosť kolegiálneho rozhodovania. Piaty odsek je technickou požiadavkou na členenie odôvodnenia číslovanými odsekmi, čo uľahčuje citovanie a orientáciu v rozsudku, najmä v nadväzujúcich konaniach (porov. § 140).
+
+**Rozsah odpovede na žalobné námietky vo veci zaistenia.** Sťažovateľ vytýkal krajskému súdu, že nevysvetlil potrebu ďalšieho zisťovania skutočností pre azylové konanie. V bodoch 29 až 31 kasačný súd rozlíšil argument rozhodujúci pre výsledok a argument bez významu pre rozhodnutie. Po preskúmaní odpovedí krajského súdu nezistil, že by niektorá podstatná žalobná námietka zostala bez odpovede.
+
+*NS SR, rozsudok zo dňa 21. 11. 2019, [1Szak/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128396), ECLI:SK:NSSR:2019:7019200748.1.*
+
+**Zameranie odôvodnenia na žalobný bod.** Rozsiahly opis daňovej kontroly nevysvetľoval, prečo bolo možné odvolanie prerokovať bez výzvy na odstránenie nedostatkov. Práve tento procesný postup žalobca napadol. Najvyšší súd vytkol aj chýbajúce zhrnutie vyjadrenia žalovaného podľa odseku 2 (body 170 až 172).
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 7. 2020, [4Sžfk/32/2019](https://obcan.justice.sk/content/public/item/aaecbfab-4a27-4f89-883c-85492ce64308), ECLI:SK:NSSR:2020:8017200712.1.*
 
 ### § 140 — Odkaz na totožný rozsudok
 

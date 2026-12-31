@@ -1,8 +1,8 @@
 # Judikatúra citovaná v komentári (SSP-162-2015)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 171 rozhodnutí, 181 citácií pri 95 z 536 komentovaných ustanovení.
+Pôvodný výber obsahuje rozhodnutia citované v komentári — 171 rozhodnutí, 181 citácií pri 95 z 536 komentovaných ustanovení.
 
-**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+**Metóda pôvodného výberu:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 171 rozhodnutí
 | NSS SR | [1Svk/1/2025](NSS-SR-1Svk-1-2025.md) | 23. 10. 2025 | rozsudok | § 4 | [NSS-SR-1Svk-1-2025.md](NSS-SR-1Svk-1-2025.md) |
 | NSS SR | [1Svk/11/2024](NSS-SR-1Svk-11-2024.md) | 30. 9. 2024 | uznesenie | § 445 | [NSS-SR-1Svk-11-2024.md](NSS-SR-1Svk-11-2024.md) |
 | NSS SR | [1Svk/11/2025](NSS-SR-1Svk-11-2025.md) | 26. 11. 2025 | uznesenie | § 170; § 171 | [NSS-SR-1Svk-11-2025.md](NSS-SR-1Svk-11-2025.md) |
-| NSS SR | [1Svk/19/2024](NSS-SR-1Svk-19-2024.md) | 26. 6. 2025 | uznesenie | § 252 | [NSS-SR-1Svk-19-2024.md](NSS-SR-1Svk-19-2024.md) |
+| NSS SR | [1Svk/19/2024](NSS-SR-1Svk-19-2024.md) | 26. 6. 2025 | **zrušené uznesenie** (II. ÚS 37/2026) | § 252 | [NSS-SR-1Svk-19-2024.md](NSS-SR-1Svk-19-2024.md) |
 | NSS SR | [1Svk/21/2025](NSS-SR-1Svk-21-2025.md) | 29. 1. 2026 | rozsudok | § 42 | [NSS-SR-1Svk-21-2025.md](NSS-SR-1Svk-21-2025.md) |
 | NSS SR | [1Svk/22/2024](NSS-SR-1Svk-22-2024.md) | 21. 2. 2025 | uznesenie | § 175; § 65 | [NSS-SR-1Svk-22-2024.md](NSS-SR-1Svk-22-2024.md) |
 | NSS SR | [1Svk/32/2024](NSS-SR-1Svk-32-2024.md) | 25. 4. 2025 | uznesenie | § 183 | [NSS-SR-1Svk-32-2024.md](NSS-SR-1Svk-32-2024.md) |
@@ -188,6 +188,44 @@ Výber citácií z odôvodnení. Číslo strany odkazuje na PDF súdu. Použite�
 | [§ 167](../08-druha-cast-piata-hlava-trovy-konania.md#jud-sk-130625) | [7Sžsk/9/2018](NS-SR-7Sžsk-9-2018.md) | 2019-06-26 | [PDF, s. 9](https://www.nsud.sk/data/att/421/523357.9f587a.pdf#page=9) |
 | [§ 179](../09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md#jud-sk-133755) | [7Sžsk/14/2017](NS-SR-7Sžsk-14-2017.md) | 2018-11-27 | [PDF, s. 8](https://www.nsud.sk/data/att/d5a/534558.21cc70.pdf#page=8) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (111):** § 10, § 21, § 79, § 83, § 86, § 130, § 137, § 139, § 190, § 220a, § 241a, § 264, § 265, § 266, § 267, Náležitosti žaloby (§ 268 – § 269), § 268, § 269, Rozhodnutie o žalobe (§ 270 – § 272), § 270, § 271, § 272, § 274, § 277, Náležitosti žaloby (§ 278 – § 279), § 278, § 279, Rozhodnutie o žalobe (§ 280 – § 282), § 280, § 281, § 282, § 293, § 294, § 295, § 296, § 297, Náležitosti žaloby (§ 298 – § 299), § 298, § 299, Rozhodnutie o žalobe (§ 300 – § 302), § 300, § 301, § 302, § 326, § 327, § 328, § 329, § 330, § 331, § 332, § 333, § 368, § 369, § 370, § 371, § 372, § 373, § 374, § 376, § 377, § 378, § 379, § 380, § 381, § 382, § 383, § 387, § 392, § 393, § 394, § 395, § 396, § 397, § 398, § 399, § 400, § 401, § 403, § 405, § 406, § 408, § 411a, § 411b, § 411c, § 411d, § 411e, § 411f, § 411g, § 411h, § 411i, § 411j, § 417, § 421, § 422, § 423, § 424, § 425, § 427, § 428, § 429, § 457, § 458, § 461, § 463, § 482, § 485, § 486, § 487, § 490, § 493g, § 494
+**Judikatúra priamo v texte komentára**
+
+[§ 139](../07-druha-cast-stvrta-hlava-rozhodnutia-vo-veci-samej.md#-139--n%C3%A1le%C5%BEitosti-p%C3%ADsomn%C3%A9ho-vyhotovenia-a-od%C3%B4vodnenia-rozsudku), [§ 190](../09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md#-190--zamietnutie-%C5%BEaloby-rozhodnutie-o-spr%C3%A1vnej-%C5%BEalobe), [§ 461](../19-piata-cast-prva-hlava-kasacna-staznost.md#-461--zamietnutie-kasa%C4%8Dnej-s%C5%A5a%C5%BEnosti)
+
+**Ustanovenia bez judikatúry v pôvodnom výbere (111):** § 10, § 21, § 79, § 83, § 86, § 130, § 137, § 139, § 190, § 220a, § 241a, § 264, § 265, § 266, § 267, Náležitosti žaloby (§ 268 – § 269), § 268, § 269, Rozhodnutie o žalobe (§ 270 – § 272), § 270, § 271, § 272, § 274, § 277, Náležitosti žaloby (§ 278 – § 279), § 278, § 279, Rozhodnutie o žalobe (§ 280 – § 282), § 280, § 281, § 282, § 293, § 294, § 295, § 296, § 297, Náležitosti žaloby (§ 298 – § 299), § 298, § 299, Rozhodnutie o žalobe (§ 300 – § 302), § 300, § 301, § 302, § 326, § 327, § 328, § 329, § 330, § 331, § 332, § 333, § 368, § 369, § 370, § 371, § 372, § 373, § 374, § 376, § 377, § 378, § 379, § 380, § 381, § 382, § 383, § 387, § 392, § 393, § 394, § 395, § 396, § 397, § 398, § 399, § 400, § 401, § 403, § 405, § 406, § 408, § 411a, § 411b, § 411c, § 411d, § 411e, § 411f, § 411g, § 411h, § 411i, § 411j, § 417, § 421, § 422, § 423, § 424, § 425, § 427, § 428, § 429, § 457, § 458, § 461, § 463, § 482, § 485, § 486, § 487, § 490, § 493g, § 494
 
 Ďalších 326 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+
+## Doplňujúca judikatúra
+
+| Ustanovenie | Spisová značka | Dátum | Zdroj |
+|---|---|---|---|
+| [§ 2](../01-prva-cast-prva-hlava-zakladne-ustanovenia.md#jud-sk-38205ba2efb7b0c2f0c6) | [2SžNSS/3/2024](3ee0a179f6e1ab98afb8dfb2.md) | 2024-08-21 | ECLI:SK:NSSSR:2024:9624200069.1 |
+| [§ 2](../01-prva-cast-prva-hlava-zakladne-ustanovenia.md#jud-sk-38205ba2efb7b0c2f0c6) | [II. ÚS 21/2025](3ee0a179f6e1ab98afb8dfb2.md) | 2025-01-15 | ECLI:SK:USSR:2025:2.US.21.2025.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-6svk-18-2023) | [6Svk/18/2023](NSS-SR-6Svk-18-2023.md) | 2025-05-29 | ECLI:SK:NSSSR:2025:4019200596.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-sufix) | [II. ÚS 286/2026](SSP-56-sufix.md) | 2026-10-14 | ECLI:SK:USSR:2026:2.US.286.2026.2 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-sufix) | [3Sfk/9/2025](SSP-56-sufix.md) · zrušené nálezom II. ÚS 286/2026 | 2025-11-25 | ECLI:SK:NSSSR:2025:2023200087.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-prilohy) | [5Asan/21/2020](SSP-56-prilohy.md) | 2022-01-26 | ECLI:SK:NSSSR:2022:2020200079.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-prilohy) | [I. ÚS 446/2022](SSP-56-prilohy.md) | 2022-08-17 | ECLI:SK:USSR:2022:1.US.446.2022.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-sobota) | [2Sžrk/3/2020](SSP-56-sobota.md) | 2022-05-25 | ECLI:SK:NSSSR:2022:5019200742.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-sobota) | [2Sžrk/3/2020](SSP-56-sobota.md) · opravné uznesenie | 2022-07-28 | ECLI:SK:NSSSR:2022:5019200742.2 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-odpustenie) | [6Sžik/5/2020](SSP-56-odpustenie.md) | 2021-11-29 | ECLI:SK:NSSSR:2021:1015200869.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-overenie) | [3Sžk/9/2018](SSP-56-overenie.md) | 2019-03-27 | ECLI:SK:NSSR:2019:6017200186.1 |
+| [§ 56](../04b-druha-cast-prva-hlava-b.md#jud-sk-56-overenie) | [IV. ÚS 430/2018](SSP-56-overenie.md) | 2018-08-01 | ECLI:SK:USSR:2018:4.US.430.2018.1 |
+
+## Preukázanie zastúpenia a odstránenie vád
+
+- NSS SR, [5Svk/12/2024](NSS-SR-5Svk-12-2024.md), 11. 7. 2025 · [§ 49](../04a-druha-cast-prva-hlava-a.md#jud-sk-49-zastupenie-4523572)
+- NSS SR, [5Svk/12/2024](NSS-SR-5Svk-12-2024.md), 11. 7. 2025 · [§ 25](../04a-druha-cast-prva-hlava-a.md#jud-sk-25-zastupenie-4523572)
+- NSS SR, [5Sfk/43/2025](NSS-SR-5Sfk-43-2025.md), 26. 3. 2026 · [§ 49](../04a-druha-cast-prva-hlava-a.md#jud-sk-49-zastupenie-4629803)
+- NSS SR, [5Sfk/43/2025](NSS-SR-5Sfk-43-2025.md), 26. 3. 2026 · [§ 59](../04b-druha-cast-prva-hlava-b.md#jud-sk-59-zastupenie-4629803)
+
+## Odkladný účinok pri stavebných povoleniach
+
+- Správny súd v Košiciach, [PO-8S/20/2023](SpS-KE-PO-8S-20-2023.md), 31. 7. 2023 · [§ 185](../09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md#jud-sk-185-odklad-1506104)
+- Správny súd v Košiciach, [PO-4S/11/2023](SpS-KE-PO-4S-11-2023.md), 27. 7. 2023 · [§ 185](../09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md#jud-sk-185-odklad-1602058)
+- Správny súd v Košiciach, [PO-4S/11/2023](SpS-KE-PO-4S-11-2023.md), 27. 7. 2023 · [§ 188](../09-tretia-cast-prva-hlava-vseobecna-sprava-zaloba.md#jud-sk-188-odklad-1602058)
+
+## Dôvody nepriznania trov kasačného konania
+
+- ÚS SR, [III. ÚS 128/2023](US-SR-III-US-128-2023.md) · [§ 167](../08-druha-cast-piata-hlava-trovy-konania.md#jud-sk-167-iii-us-128-2023)

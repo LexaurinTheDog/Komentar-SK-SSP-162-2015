@@ -51,6 +51,62 @@ Osobitná požiadavka sa kladie na podania kolektívnych orgánov, ku ktorým mu
 
 Odsek 3 upravuje technickú náležitosť počtu rovnopisov pri listinných podaniach tak, aby každý účastník konania aj súd disponovali vlastným exemplárom vrátane príloh. Nesplnenie tejto povinnosti nemá za následok neúčinnosť podania, ale len prenesenie nákladov na zhotovenie kópií na toho, kto podanie urobil.
 
+<a name="jud-sk-6svk-18-2023"></a>
+
+**Kasačná sťažnosť v prílohe elektronickej správy (§ 56 ods. 1 a 2).** Sprievodný list podpísaný kvalifikovaným elektronickým podpisom označoval napadnutý rozsudok a dátum jeho doručenia. Sťažovateľ v ňom výslovne uviedol, že podáva kasačnú sťažnosť. V zozname príloh ju označil ako prvú prílohu. V tej istej správe odoslanej z jeho elektronickej schránky bol aj sken sťažnosti podpísanej na papieri. Obsahoval sťažnostné body.
+
+Najvyšší správny súd považoval identifikáciu sťažovateľa a autenticitu podania za dostatočne zabezpečené. Chýbajúci samostatný elektronický podpis prílohy za týchto okolností nebol dôvodom na neprihliadnutie na sťažnosť. Súd ju vecne preskúmal, napadnutý rozsudok zrušil a vec vrátil na ďalšie konanie. Pri odlíšení veci II. ÚS 442/2021 zdôraznil obsah autorizovaného listu a podobu pripojeného súboru.
+
+*NSS SR, rozsudok 6Svk/18/2023 z 29. 5. 2025, ECLI:SK:NSSSR:2025:4019200596.1, výrok a body 22 až 29.* · [Karta rozhodnutia](judikatura/NSS-SR-6Svk-18-2023.md)
+
+<a name="jud-sk-56-sufix"></a>
+
+**Nesprávna prípona súboru a prístup k súdu.** Ústavný súd zrušil uznesenie 3Sfk/9/2025. Preskúmaním štruktúry včas doručeného podania zistil, že súbor napriek nesprávnej prípone obsahoval predpísaný dokument PDF. Jeho obsah sa dal zistiť technicky aj časovo nenáročným úkonom. Odmietnutie žaloby z tohto dôvodu bolo podľa ústavného súdu príliš formalistické. Najvyšší správny súd mal o kasačnej sťažnosti znova rozhodnúť s prihliadnutím na obsah žaloby.
+
+V zrušenom uznesení najvyšší správny súd vychádzal z technickej nemožnosti zistiť obsah súboru a overiť zhodu s neskorším podaním. Práve tento skutkový predpoklad pri ústavnom prieskume neobstál. Treba preto rozlíšiť nesprávnu príponu čitateľného súboru od chýbajúcej autorizácie.
+
+*ÚS SR, nález [II. ÚS 286/2026](https://www.ustavnysud.sk/docDownload/de51a747-6877-43da-a17b-c0dcdec640c9) zo dňa 14. 10. 2026, ECLI:SK:USSR:2026:2.US.286.2026.2, výroky 1 až 3 a body 15 až 19.*
+
+*NSS SR, zrušené uznesenie [3Sfk/9/2025](https://obcan.justice.sk/content/public/item/9a2898aa-2c54-40b2-9c39-4d0959fd8f74) zo dňa 25. 11. 2025, ECLI:SK:NSSSR:2025:2023200087.1, body 19 až 22.* · [Karta](judikatura/SSP-56-sufix.md)
+
+<a name="jud-sk-56-prilohy"></a>
+
+**Čo chýbalo v elektronickej správe.** V prípade 5Asan/21/2020 chýbala v podaní cez portál samotná správna žaloba. Následný e-mail obsahoval žalobu bez autorizácie. V desaťdňovej lehote ju sťažovateľ nedoručil v predpísanej forme. Najvyšší správny súd rozlíšil neúplné podanie cez portál a neautorizovaný e-mail. Na e-mail súd neprihliadal a nemusel vyzývať na jeho doplnenie. Kasačnú sťažnosť zamietol.
+
+Ústavný súd odmietol ústavnú sťažnosť ako zjavne neopodstatnenú. Poukázal aj na to, že nesprávna aplikácia § 25 ods. 1 zákona o e-Governmente krajským súdom vzhľadom na § 56 ods. 1 a 2 SSP neovplyvnila vecnú správnosť jeho uznesenia.
+
+*NSS SR, uznesenie [5Asan/21/2020](https://obcan.justice.sk/content/public/item/61f691a6-6180-43e1-854a-247b7e1b1d97) zo dňa 26. 1. 2022, ECLI:SK:NSSSR:2022:2020200079.1, výrok a body 24 až 26 a 37 až 40.*
+
+*ÚS SR, uznesenie [I. ÚS 446/2022](https://www.ustavnysud.sk/docDownload/5dbc1acf-a9a6-4481-a0c1-fd0c605eaf6a) zo dňa 17. 8. 2022, ECLI:SK:USSR:2022:1.US.446.2022.1, výrok a body 19 až 24.* · [Karta](judikatura/SSP-56-prilohy.md)
+
+<a name="jud-sk-56-sobota"></a>
+
+**Ak desiaty deň pripadne na sobotu.** Najvyšší správny súd označil desaťdňovú lehotu za hmotnoprávnu, ale na výpočet jej konca použil § 69 SSP. Namiesto soboty 30. novembra 2019 bol posledným dňom pondelok 2. decembra 2019. Doplnené podanie už vtedy bolo v dispozičnej sfére súdu. Samotné odovzdanie na poštovú prepravu v posledný deň by podľa tohto výkladu nestačilo.
+
+Uznesenie krajského súdu bolo zrušené a vec sa mu vrátila. Opravné uznesenie spresnilo v záhlaví aj vo výroku označenie zrušeného uznesenia na 30S/169/2019-77.
+
+*NSS SR, uznesenie [2Sžrk/3/2020](https://obcan.justice.sk/content/public/item/b237288b-6389-4290-b84b-644d6541beab) zo dňa 25. 5. 2022, ECLI:SK:NSSSR:2022:5019200742.1, body 14 až 19.*
+
+*NSS SR, opravné uznesenie [2Sžrk/3/2020](https://obcan.justice.sk/content/public/item/8758471e-5155-43c3-bf34-ae8fa88e0caf) zo dňa 28. 7. 2022, ECLI:SK:NSSSR:2022:5019200742.2, výroky I a II.* · [Karta](judikatura/SSP-56-sobota.md)
+
+<a name="jud-sk-56-odpustenie"></a>
+
+**Odpustenie zmeškania a výpočet lehoty.** V konaní 6Sžik/5/2020 najvyšší správny súd odlíšil otázku, či možno zmeškanie lehoty vôbec odpustiť, od posúdenia dôvodov omeškania. Podľa súdu sa § 70 SSP uplatňuje iba na procesné lehoty. Lehotu na dodatočné doručenie podľa § 56 ods. 2 vyhodnotil ako hmotnoprávnu. Pri márnom uplynutí sa na pôvodné podanie hľadí, ako keby nebolo podané.
+
+Kasačnú sťažnosť zamietol. Výrok krajského súdu považoval za vecne správny, no korigoval jeho dôvody. Otázku použiteľnosti § 70 bolo treba posúdiť pred skúmaním ospravedlniteľného dôvodu.
+
+*NSS SR, uznesenie [6Sžik/5/2020](https://obcan.justice.sk/content/public/item/0289c85d-36dd-4de8-865d-b7cba0c917e8) zo dňa 29. 11. 2021, ECLI:SK:NSSSR:2021:1015200869.1, výrok a body 16 až 19.* · [Karta](judikatura/SSP-56-odpustenie.md)
+
+<a name="jud-sk-56-overenie"></a>
+
+**Keď podateľňa neoznámi výsledok overenia podpisu.** Pri uplatnení § 56 ods. 2 treba rozlíšiť výzvu na dodatočné doručenie podania od oznámenia výsledku overenia podpisu. V spise 24S/65/2017 údaj o platnosti podpisu chýbal vo výsledku overenia aj na doručenke. Zástupkyňa žalobcu sa o probléme dozvedela až po uplynutí lehoty na podanie žaloby. Najvyšší súd za týchto okolností považoval odmietnutie žaloby pre oneskorenosť za odopretie prístupu k súdu. Uznesenie krajského súdu z 23. januára 2018 zrušil a vec mu vrátil. Podporne prihliadol aj na to, že súd podanie s pečiatkou a podpisom vytlačil a zástupkyňa následne predložila zhodný originál.
+
+Skoršie uznesenie ústavného súdu sa týkalo oznámenia zo 7. novembra 2017 o prešetrení postupu pri overovaní podpisu. Ústavný súd poukázal na preverenie námietky technického zlyhania a na zistenie o nesprávnom formáte podpisu. Vybavenie žiadosti o prešetrenie považoval z hľadiska čl. 6 ods. 1 dohovoru za administratívny postup. Sťažnosť odmietol ako zjavne neopodstatnenú. O zákonnosti neskoršieho odmietnutia žaloby v tomto konaní nerozhodoval.
+
+*NS SR, uznesenie [3Sžk/9/2018](https://obcan.justice.sk/content/public/item/14402ee7-8f0f-4209-8b9f-fe95e59256f1) zo dňa 27. 3. 2019, ECLI:SK:NSSR:2019:6017200186.1, výrok a body 1 až 2, 10 až 18.*
+
+*ÚS SR, uznesenie [IV. ÚS 430/2018](https://www.ustavnysud.sk/docDownload/c156f0f6-dd20-4733-97bb-a6b405fb9c9d) zo dňa 1. 8. 2018, ECLI:SK:USSR:2018:4.US.430.2018.1, výrok a body 20 až 22, 26 až 28.* · [Karta](judikatura/SSP-56-overenie.md)
+
 ## Všeobecné náležitosti podania
 
 ### § 57 — Všeobecné náležitosti podania
@@ -129,6 +185,18 @@ Ak sa vada v určenej lehote neodstráni, správny súd podanie uznesením odmie
   >
   > „V tejto súvislosti kasačný súd upriamuje pozornosť na to, že posudzovanie náležitostí procesných úkonov účastníkov konania nemôže podliehať prílišnému formalizmu, aby neboli porušené ich základné práva (podobne napr. nález Ústavného súdu Slovenskej republiky, sp. zn. IV. ÚS 192/08, z 28. augusta 2008).“
 
+<a name="jud-sk-59-zastupenie-4629803"></a>
+
+**Obsah výzvy a záznam o telefonáte.** Po predložení splnomocnenia pre iné zdaňovacie obdobia bolo podľa väčšiny senátu potrebné označiť konkrétnu vadu, určiť primeranú lehotu na nápravu a poučiť o následkoch. Súd odkázal na § 59 SSP, prípadne na § 161 ods. 3 CSP v spojení s § 25 SSP. Telefonický kontakt s kanceláriou pripustil. Zo záznamu však nevedel zistiť, s kým súd hovoril a či oznámil lehotu a poučenie. Senát pomerom hlasov 2 ku 1 zrušil uznesenie a vec vrátil.
+
+*NSS SR, uznesenie [5Sfk/43/2025](https://obcan.justice.sk/content/public/item/6cd90cb3-3d48-43ca-9c27-ec5191d359b7) z 26. 3. 2026, ECLI:SK:NSSSR:2026:1022200517.1, body 26 až 30 a 32.* · [Karta rozhodnutia](judikatura/NSS-SR-5Sfk-43-2025.md)
+
+**Odlišné stanovisko Petra Macha (body 15 až 21 a 24 až 26).** Sudca zdôraznil povinnosť pripojiť splnomocnenie už k žalobe. Výzvu dostali žalobca aj kancelária. Podľa jeho názoru súd mohol pokračovať v odstraňovaní vady, no po neúspešnej výzve nemal povinnosť tento postup opakovať. Navrhol kasačnú sťažnosť zamietnuť.
+
+**Vada brániaca pokračovaniu.** Podľa bodov 3, 4 a 8 žalobca ani po výzve neupravil návrh výroku. Súd vysvetlil, prečo bez neho nemohol ďalej konať, a podanie odmietol podľa odseku 3. Neskoršia výzva na doplnenie kasačnej sťažnosti v tej istej veci sa týkala iného podania.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 10. 9. 2018, [13S/35/2018](https://obcan.justice.sk/content/public/item/10e6a667-34e0-43a0-8431-b44303519f0d), ECLI:SK:KSTN:2018:3018200230.2.*
+
 ### § 60
 
 > **§ 60**
@@ -184,6 +252,10 @@ Zmenená žaloba sa musí doručiť ostatným účastníkom konania a osobám z�
 - *NSS SR* [7Svk/4/2021](https://obcan.justice.sk/content/public/item/7cd81c73-2b5f-4691-970c-e9a1bf46d3aa) — 27. 10. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-4-2021.md)
   > „Na záver kasačný súd poznamenáva, že postup správneho súdu, pokiaľ predlžoval žalobcovi lehotu na opravu žaloby aj po uplynutí zákonnej lehoty na podanie správnej žaloby bol nadbytočný, pretože aj v prípade pokiaľ by správna žaloba bola doplnená v sudcovských lehotách na odstránenie vád žaloby, avšak bola by doplnená po uplynutí zákonnej lehoty na podanie správne žaloby, na takto doplnené žalobné body by v zmysle § 62 ods. 1 SSP nebolo možné prihliadnuť.“
 
+**Rozšírenie dôvodov v replike.** V bode 53 súd posúdil pôvodnú námietku o prerokovaní dodatku k protokolu. V bode 62 od nej odlíšil neskoršiu argumentáciu založenú na obsahovej odlišnosti dodatku a protokolu. Tú posúdil ako rozšírenie dôvodov po uplynutí lehoty a vecne sa ňou nezaoberal.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
 ### § 63 — Späťvzatie žaloby
 
 > **§ 63**
@@ -232,6 +304,10 @@ Pri kolízii príslušnosti viacerých senátov alebo sudcov toho istého súdu 
   > „Kasačný súd primárne poukazuje na skutočnosť, že spojenie vecí na spoločné konanie na základe § 65 ods. 1 SSP je fakultatívnym procesným inštitútom, k využitiu ktorého správny súd môže ale nemusí pristúpiť. K spojeniu vecí dochádza na základe uznesenia správneho súdu, ktorým sa upravuje vedenie konania, a proti ktorému kasačná sťažnosť nie je prípustná (§ 439 ods. 2 písm. a/ SSP).“
 - *NSS SR* [8Sžfk/60/2020](https://obcan.justice.sk/content/public/item/4d950709-e633-42f7-b2fa-55fc6d05adce) — 30. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sžfk-60-2020.md)
   > „Kasačný súd konštatuje, že za predpokladu, že krajský súd chce pristúpiť k postupu podľa 65 ods. 1 SSP, jedná sa o fakultatívne spojenie vecí, na aplikáciu ktorého musí ísť o procesnú situáciu, kedy sa veci začali na správnom súde na základe samostatnej žaloby a skutkovo spolu súvisia alebo veci sa začali na správnom súde na základe samostatných žalôb a tieto sa týkajú tých istých účastníkov konania (napr. žalobca napáda viacerými žalobami nie totožné rozhodnutia alebo opatrenia toho istého orgánu verejnej správy). Spoločným kritériom, na ktoré musí konajúci súd zároveň prihliadnuť, je hospodárnosť konania. Zároveň podľa § 65 ods. 2 SSP platí, že pri podaní viacerých súvisiacich žalôb je žalobca povinný označiť ich súvislosť a vzájomný vzťah, a to aj vtedy, ak ich spojenie nežiada.“
+
+**Vhodnosť spoločného konania.** Najvyšší súd odporučil samostatné prejednanie žalôb. Každá smerovala proti osobitnému rozhodnutiu s vlastným administratívnym spisom. Pri skutkovej a právnej zložitosti vecí videl riziko procesnej chyby najmä tam, kde by jednotlivé žaloby vyžadovali rozdielny procesný postup (bod 174).
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 7. 2020, [4Sžfk/32/2019](https://obcan.justice.sk/content/public/item/aaecbfab-4a27-4f89-883c-85492ce64308), ECLI:SK:NSSR:2020:8017200712.1.*
 
 ### § 66 — Vylúčenie veci
 
@@ -297,6 +373,10 @@ Odsek 6 upravuje zachovanie lehoty — postačuje, ak sa v posledný deň lehoty
 
 - *NSS SR* [7Svk/12/2023](https://obcan.justice.sk/content/public/item/e02f2b1e-491c-404b-a0f0-e779195a36f1) — 16. 8. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-12-2023.md)
   > „Vychádzajúc zo skutkových zistení daného prípadu a z citovanej právnej úpravy pokiaľ žalobca podal žalobu elektronicky s elektronickým podpisom dňa 11.6.2020, podal žalobu v lehote určenej zákonom, keďže žalobca podanie žaloby odovzdal elektronickou poštou v súlade s právnou úpravou ustanovenou v § 69 ods.6 SSP. Z uvedeného dôvodu pre včasnosť podania žaloby nie je rozhodujúca skutočnosť, kedy žaloba bola elektronickou poštou doručená súdu“
+
+**Mesačná lehota s koncom v sobotu.** Rozsudok bol zástupkyni doručený 6. júla 2016. Číselne zhodný deň 6. augusta pripadol na sobotu. Podľa bodu 14 tak posledným dňom lehoty bol pondelok 8. augusta. Odovzdanie zásielky na poštovú prepravu 23. augusta už lehotu nezachovalo.
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 5. 2018, [7Sžk/13/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=137063), ECLI:SK:NSSR:2018:1015202094.1.*
 
 ### § 70
 
